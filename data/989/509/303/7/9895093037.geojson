@@ -9,7 +9,20 @@
     "geom:bbox":"-100.18778,25.62944,-100.18778,25.62944",
     "geom:latitude":25.62944,
     "geom:longitude":-100.18778,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"031",
+    "gn:asciiname":"Jardines de la Silla",
+    "gn:country_code":"MX",
+    "gn:dem":512,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":8858088,
+    "gn:latitude":25.62944,
+    "gn:longitude":-100.18778,
+    "gn:modification_date":"2024-07-01",
+    "gn:name":"Jardines de la Silla",
     "gn:population":53742,
+    "gn:timezone":"America/Monterrey",
     "iso:country":"MX",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 102078677 (Ju\u00e1rez), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 8858088: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/8858088"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895093037,
-    "wof:lastmodified":1795747434,
+    "wof:lastmodified":1795932936,
     "wof:name":"Jardines de la Silla",
     "wof:parent_id":102078677,
     "wof:placetype":"locality",
