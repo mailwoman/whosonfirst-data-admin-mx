@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.4644,21.31671,-99.4244,21.35671",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8470877585198: \"2d85e058-7a25-4e47-a73f-d786cd48ee23\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3825500
+        "gn:id":3825500,
+        "ovtr:id":"2d85e058-7a25-4e47-a73f-d786cd48ee23"
     },
     "wof:country":"MX",
     "wof:geomhash":"36d8ac7a35517a589f5550528ce96d65",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259948483,
-    "wof:lastmodified":1566638501,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Mohonera",
     "wof:parent_id":102077085,
     "wof:placetype":"locality",

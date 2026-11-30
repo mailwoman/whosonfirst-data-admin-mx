@@ -27,6 +27,12 @@
     "lbl:bbox":"-97.91389,17.28083,-97.87389,17.32083",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8893178057329: \"e9a1175b-c071-422a-895c-1db25fa618e0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8880392
+        "gn:id":8880392,
+        "ovtr:id":"e9a1175b-c071-422a-895c-1db25fa618e0"
     },
     "wof:country":"MX",
     "wof:geomhash":"64960d7092873031d4da70d0ea9277f9",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1277151085,
-    "wof:lastmodified":1566623899,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yucunani",
     "wof:parent_id":102076781,
     "wof:placetype":"locality",

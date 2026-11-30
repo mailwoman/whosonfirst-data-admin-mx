@@ -10,10 +10,31 @@
     "geom:latitude":19.251237,
     "geom:longitude":-99.095335,
     "gn:id":"3514450,6697745",
+    "gn:population":442178,
     "iso:country":"MX",
     "lbl:latitude":19.254115,
     "lbl:longitude":-99.110634,
     "lbl:max_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3514450: \"Xochimilco\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/3514450"
+        },
+        {
+            "citation":"GeoNames row 3514450: \"442178\"",
+            "property":"wof:population",
+            "url":"https://www.geonames.org/3514450"
+        },
+        {
+            "citation":"Mailwoman gazetteer row admin-global-priority.db concordances (id=102073731, other_source='wd:id'): \"Q643026\"",
+            "property":"wof:concordances"
+        },
+        {
+            "citation":"Mailwoman gazetteer row admin-global-priority.db ancestors (id=890535775, ancestor_id=857683023, ancestor_placetype='locality'): \"857683023\"",
+            "property":"wof:parent_id"
+        }
+    ],
     "mps:latitude":19.254115,
     "mps:longitude":-99.110634,
     "mz:hierarchy_label":1,
@@ -158,26 +179,22 @@
     "src:geom":"quattroshapes",
     "src:geom_alt":[],
     "src:lbl_centroid":"mapshaper",
+    "src:population":"geonames",
     "wof:belongsto":[
-        85686515,
-        102191575,
         85633293,
-        102073731,
-        857683023,
-        102073737
+        85686515,
+        102073737,
+        102191575,
+        857683023
     ],
     "wof:breaches":[],
-    "wof:concordances":{},
+    "wof:concordances":{
+        "gn:id":3514450,
+        "wd:id":"Q643026"
+    },
     "wof:country":"MX",
     "wof:geomhash":"1d55b106d4fd02e378bd3777057ff083",
     "wof:hierarchy":[
-        {
-            "borough_id":890535775,
-            "continent_id":102191575,
-            "country_id":85633293,
-            "county_id":102073731,
-            "region_id":85686515
-        },
         {
             "borough_id":890535775,
             "continent_id":102191575,
@@ -188,10 +205,12 @@
         }
     ],
     "wof:id":890535775,
-    "wof:lastmodified":1625076512,
+    "wof:lastmodified":1796066469,
     "wof:name":"Xochimilco",
-    "wof:parent_id":-1,
+    "wof:parent_id":857683023,
     "wof:placetype":"borough",
+    "wof:population":442178,
+    "wof:population_rank":10,
     "wof:repo":"whosonfirst-data-admin-mx",
     "wof:superseded_by":[],
     "wof:supersedes":[

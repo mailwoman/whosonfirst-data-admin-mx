@@ -27,6 +27,12 @@
     "lbl:bbox":"-97.51638,19.89353,-97.47638,19.93353",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8925878910137: \"aaa26c51-61c7-4058-a4bf-1dcec25d0c3c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3818643
+        "gn:id":3818643,
+        "ovtr:id":"aaa26c51-61c7-4058-a4bf-1dcec25d0c3c"
     },
     "wof:country":"MX",
     "wof:geomhash":"cf9763a010557e9364bf86ea6f6b77ac",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1343425153,
-    "wof:lastmodified":1566619034,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Agustin Chachaltzin",
     "wof:parent_id":102078395,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.53417,20.26417,-98.49417,20.30417",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8641559818792: \"8a92d025-fb30-4da4-896a-c96ea82ad4b8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8917534
+        "gn:id":8917534,
+        "ovtr:id":"8a92d025-fb30-4da4-896a-c96ea82ad4b8"
     },
     "wof:country":"MX",
     "wof:geomhash":"6801d2342cdd6df225e381658119f54f",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226126087,
-    "wof:lastmodified":1566641118,
+    "wof:lastmodified":1796066469,
     "wof:name":"Barranca del Xuchil",
     "wof:parent_id":102078499,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.5075,21.22253,-98.4675,21.26253",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8650146020466: \"bbb5b9b8-80ba-452b-a7e1-1048f9851204\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8722437
+        "gn:id":8722437,
+        "ovtr:id":"bbb5b9b8-80ba-452b-a7e1-1048f9851204"
     },
     "wof:country":"MX",
     "wof:geomhash":"211ec856489457a80d50bdf47c2d4d30",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1209089971,
-    "wof:lastmodified":1566625564,
+    "wof:lastmodified":1796066469,
     "wof:name":"Candelactla",
     "wof:parent_id":85633293,
     "wof:placetype":"locality",

@@ -18,6 +18,12 @@
     "lbl:longitude":-110.42015,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8881219379742: \"7c24aac7-5510-4bd3-b5a0-639c156c7a77\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":6948083,
+        "ovtr:id":"7c24aac7-5510-4bd3-b5a0-639c156c7a77",
         "qs_pg:id":653168
     },
     "wof:country":"MX",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1125878277,
-    "wof:lastmodified":1566634004,
+    "wof:lastmodified":1796066469,
     "wof:name":"Los Horcones (Walden Two)",
     "wof:parent_id":102074411,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-92.73694,16.71583,-92.69694,16.75583",
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8737986855096: \"2c48b7e7-ff35-4811-a4ac-153e2c7a3421\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8859718
+        "gn:id":8859718,
+        "ovtr:id":"2c48b7e7-ff35-4811-a4ac-153e2c7a3421"
     },
     "wof:country":"MX",
     "wof:geomhash":"9b78e4a60fe1990e4ece3ca1339f4d90",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343759917,
-    "wof:lastmodified":1566619226,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bochojbo Alto",
     "wof:parent_id":102075645,
     "wof:placetype":"locality",

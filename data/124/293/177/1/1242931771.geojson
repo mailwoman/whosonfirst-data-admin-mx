@@ -27,6 +27,12 @@
     "lbl:bbox":"-100.35435,20.42833,-100.31435,20.46833",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8033679737724: \"a425534b-279a-4f1b-b430-1237992c577e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8864584
+        "gn:id":8864584,
+        "ovtr:id":"a425534b-279a-4f1b-b430-1237992c577e"
     },
     "wof:country":"MX",
     "wof:geomhash":"49c92e6221ee0304660060de76c97d8a",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242931771,
-    "wof:lastmodified":1566635208,
+    "wof:lastmodified":1796066469,
     "wof:name":"Puerta del Tepozan",
     "wof:parent_id":102077117,
     "wof:placetype":"locality",

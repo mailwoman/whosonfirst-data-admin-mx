@@ -27,6 +27,12 @@
     "lbl:bbox":"-88.8531,18.98839,-88.8131,19.02839",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8533329108683: \"6acff7de-549d-470b-8bf1-ca7939bc80db\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3823204
+        "gn:id":3823204,
+        "ovtr:id":"6acff7de-549d-470b-8bf1-ca7939bc80db"
     },
     "wof:country":"MX",
     "wof:geomhash":"c3b91f47e4a183c02f41e1934bc925d6",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293447925,
-    "wof:lastmodified":1566622457,
+    "wof:lastmodified":1796066469,
     "wof:name":"Otilio Montano",
     "wof:parent_id":102079235,
     "wof:placetype":"locality",

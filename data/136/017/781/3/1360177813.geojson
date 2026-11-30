@@ -27,6 +27,12 @@
     "lbl:bbox":"-91.99611,15.79028,-91.95611,15.83028",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8306714964073: \"9fe3aa6d-5a1a-4ced-8637-b1441a314c0f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8890004
+        "gn:id":8890004,
+        "ovtr:id":"9fe3aa6d-5a1a-4ced-8637-b1441a314c0f"
     },
     "wof:country":"MX",
     "wof:geomhash":"8cf8b6c515572c7f968f788ca8f6bd5a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1360177813,
-    "wof:lastmodified":1566631985,
+    "wof:lastmodified":1796066469,
     "wof:name":"Marcha Campesina",
     "wof:parent_id":102075575,
     "wof:placetype":"locality",

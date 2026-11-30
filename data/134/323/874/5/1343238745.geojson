@@ -27,6 +27,12 @@
     "lbl:bbox":"-100.64932,18.34796,-100.60932,18.38796",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8973401997526: \"7a079f72-aff2-46a7-9c2b-819c21070c70\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4027160
+        "gn:id":4027160,
+        "ovtr:id":"7a079f72-aff2-46a7-9c2b-819c21070c70"
     },
     "wof:country":"MX",
     "wof:geomhash":"e750cef0dd4de4f50f70759539a1fe05",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1343238745,
-    "wof:lastmodified":1566617830,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jario Pantoja",
     "wof:parent_id":102073939,
     "wof:placetype":"locality",

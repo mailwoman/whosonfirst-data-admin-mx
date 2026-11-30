@@ -27,6 +27,12 @@
     "lbl:bbox":"-103.0837,22.38005,-103.0437,22.42005",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8004550367088: \"53697d88-94d2-4eb3-8592-807e7a76b6ec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3972320
+        "gn:id":3972320,
+        "ovtr:id":"53697d88-94d2-4eb3-8592-807e7a76b6ec"
     },
     "wof:country":"MX",
     "wof:geomhash":"df873c608ae5b3a23bf53cd656bf33aa",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1225993301,
-    "wof:lastmodified":1566640561,
+    "wof:lastmodified":1796066469,
     "wof:name":"Capulin de las Salinas",
     "wof:parent_id":102075421,
     "wof:placetype":"locality",

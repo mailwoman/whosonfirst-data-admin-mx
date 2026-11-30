@@ -27,6 +27,12 @@
     "lbl:bbox":"-91.94639,17.30583,-91.90639,17.34583",
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8876932980455: \"807404f6-7aa4-4268-b78a-132d8ec0e70b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8859534
+        "gn:id":8859534,
+        "ovtr:id":"807404f6-7aa4-4268-b78a-132d8ec0e70b"
     },
     "wof:country":"MX",
     "wof:geomhash":"d823b51403cf431d1c6cf984a63d6064",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259576353,
-    "wof:lastmodified":1566638122,
+    "wof:lastmodified":1796066469,
     "wof:name":"Profresor Roberto Barrios",
     "wof:parent_id":102075717,
     "wof:placetype":"locality",

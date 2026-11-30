@@ -27,6 +27,12 @@
     "lbl:bbox":"-107.63412,28.08725,-107.59412,28.12725",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8538791912979: \"11fb58e2-e570-4f16-81b2-ea19b76a7936\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3995068
+        "gn:id":3995068,
+        "ovtr:id":"11fb58e2-e570-4f16-81b2-ea19b76a7936"
     },
     "wof:country":"MX",
     "wof:geomhash":"1e50a34381f9b1b22e0ae85ceb7a33ee",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276759657,
-    "wof:lastmodified":1566622715,
+    "wof:lastmodified":1796066469,
     "wof:name":"Natahuachi",
     "wof:parent_id":102075333,
     "wof:placetype":"locality",

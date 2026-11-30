@@ -28,6 +28,12 @@
     "lbl:bbox":"-112.43215,30.572,-112.39215,30.612",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8617444558300: \"e441d973-405e-45e4-b7f6-abfca3a1b533\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3971584
+        "gn:id":3971584,
+        "ovtr:id":"e441d973-405e-45e4-b7f6-abfca3a1b533"
     },
     "wof:country":"MX",
     "wof:geomhash":"bd1638a33637f1f6d5358a6b15c5c0af",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209964393,
-    "wof:lastmodified":1566625409,
+    "wof:lastmodified":1796066469,
     "wof:name":"Josefa Ortiz de Domiguez",
     "wof:parent_id":102074357,
     "wof:placetype":"locality",

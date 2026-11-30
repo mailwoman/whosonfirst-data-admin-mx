@@ -30,6 +30,13 @@
     "lbl:longitude":-103.223478,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 4012605: \"Coyula\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/4012605"
+        }
+    ],
     "mps:latitude":20.656121,
     "mps:longitude":-103.223478,
     "mz:hierarchy_label":1,
@@ -61,7 +68,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4012606,
+        "gn:id":4012605,
         "gp:id":117590,
         "qs_pg:id":848461
     },
@@ -85,7 +92,7 @@
         }
     ],
     "wof:id":101997869,
-    "wof:lastmodified":1706240407,
+    "wof:lastmodified":1796066469,
     "wof:name":"Coyula",
     "wof:parent_id":102074765,
     "wof:placetype":"locality",

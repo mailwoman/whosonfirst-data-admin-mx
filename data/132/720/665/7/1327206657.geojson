@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.72513,20.14677,-99.68513,20.18677",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8595376891718: \"46954d82-c200-4f99-8c4f-52986593e99b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3519242
+        "gn:id":3519242,
+        "ovtr:id":"46954d82-c200-4f99-8c4f-52986593e99b"
     },
     "wof:country":"MX",
     "wof:geomhash":"1ad7b76cc3e34154ee22a933f7ca6301",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1327206657,
-    "wof:lastmodified":1566615213,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Francisco Acaxuchitlaltongo",
     "wof:parent_id":102074079,
     "wof:placetype":"locality",

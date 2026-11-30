@@ -27,6 +27,12 @@
     "lbl:bbox":"-103.45318,27.03441,-103.41318,27.07441",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8390647556627: \"cedbcefc-c85a-44c5-9ddd-1446c1de5ff4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8888981
+        "gn:id":8888981,
+        "ovtr:id":"cedbcefc-c85a-44c5-9ddd-1446c1de5ff4"
     },
     "wof:country":"MX",
     "wof:geomhash":"84d2ad9eaee0575c6d781f4ed3850c66",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343655061,
-    "wof:lastmodified":1566616437,
+    "wof:lastmodified":1796066469,
     "wof:name":"Guadalupe del Rey",
     "wof:parent_id":102078825,
     "wof:placetype":"locality",

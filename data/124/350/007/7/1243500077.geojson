@@ -27,6 +27,12 @@
     "lbl:bbox":"-96.93361,18.52611,-96.89361,18.56611",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8307067243502: \"1d9ddc2c-dac5-47ad-a4d2-cb7ba8fe7b74\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8870584
+        "gn:id":8870584,
+        "ovtr:id":"1d9ddc2c-dac5-47ad-a4d2-cb7ba8fe7b74"
     },
     "wof:country":"MX",
     "wof:geomhash":"6e5ab4532903d80fc880ba445fbb686e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243500077,
-    "wof:lastmodified":1566635718,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ochitla",
     "wof:parent_id":102077819,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-104.96972,27.03749,-104.92972,27.07749",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8445777000480: \"1c17cbb6-95c7-4397-8a42-487dc85f26bf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -66,7 +72,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4007115
+        "gn:id":4007115,
+        "ovtr:id":"1c17cbb6-95c7-4397-8a42-487dc85f26bf"
     },
     "wof:country":"MX",
     "wof:geomhash":"2c711324f34f935cd17ea2b3838b5b35",
@@ -80,7 +87,7 @@
         }
     ],
     "wof:id":1243476017,
-    "wof:lastmodified":1566635514,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Triunfo",
     "wof:parent_id":102075293,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-109.72913,26.82917,-109.68913,26.86917",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8577185346389: \"64f9b03b-97ed-4fc9-b120-d61fa4dce010\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8769172
+        "gn:id":8769172,
+        "ovtr:id":"64f9b03b-97ed-4fc9-b120-d61fa4dce010"
     },
     "wof:country":"MX",
     "wof:geomhash":"ade5983582931f9371811ff0bd38cfd1",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1242921175,
-    "wof:lastmodified":1566634959,
+    "wof:lastmodified":1796066469,
     "wof:name":"Samicarit",
     "wof:parent_id":102074349,
     "wof:placetype":"locality",

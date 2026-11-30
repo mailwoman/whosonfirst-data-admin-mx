@@ -14,6 +14,13 @@
     "lbl:longitude":-99.576589,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 8858087: \"San Salvador Tizatlalli\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/8858087"
+        }
+    ],
     "mps:latitude":19.265109,
     "mps:longitude":-99.576589,
     "mz:hierarchy_label":1,
@@ -42,7 +49,9 @@
         102074113
     ],
     "wof:breaches":[],
-    "wof:concordances":{},
+    "wof:concordances":{
+        "gn:id":8858087
+    },
     "wof:country":"MX",
     "wof:geomhash":"293c05290db58f29e8e6a477a6fd8403",
     "wof:hierarchy":[
@@ -55,7 +64,7 @@
         }
     ],
     "wof:id":101992517,
-    "wof:lastmodified":1566632696,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Salvador Tizatlalli",
     "wof:parent_id":102074113,
     "wof:placetype":"locality",

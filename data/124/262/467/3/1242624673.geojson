@@ -27,6 +27,12 @@
     "lbl:bbox":"-97.7077,25.99123,-97.6677,26.03123",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8655750287805: \"48b289ff-afeb-44cf-b6aa-6f42855de375\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -69,7 +75,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3514664
+        "gn:id":3514664,
+        "ovtr:id":"48b289ff-afeb-44cf-b6aa-6f42855de375"
     },
     "wof:country":"MX",
     "wof:geomhash":"1c91efd4f178752c7870e93511e3df2f",
@@ -83,7 +90,7 @@
         }
     ],
     "wof:id":1242624673,
-    "wof:lastmodified":1566636505,
+    "wof:lastmodified":1796066469,
     "wof:name":"Villa Nueva",
     "wof:parent_id":102078961,
     "wof:placetype":"locality",

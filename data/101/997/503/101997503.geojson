@@ -15,6 +15,12 @@
     "lbl:longitude":-102.657223,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8578575506864: \"347183ca-ae7a-4d77-9116-7a2eab1b1bfd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":20.112856,
     "mps:longitude":-102.657223,
     "mz:hierarchy_label":1,
@@ -78,6 +84,7 @@
         "fct:id":"01b99f76-8f76-11e1-848f-cfd5bf3ef515",
         "gn:id":3980390,
         "gp:id":55909831,
+        "ovtr:id":"347183ca-ae7a-4d77-9116-7a2eab1b1bfd",
         "qs_pg:id":1047488,
         "wd:id":"Q7920663",
         "wk:page":"Venustiano Carranza, Michoac\u00e1n"
@@ -97,7 +104,7 @@
     "wof:lang":[
         "spa"
     ],
-    "wof:lastmodified":1566632439,
+    "wof:lastmodified":1796066469,
     "wof:name":"Venustiano Carranza",
     "wof:parent_id":102075101,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.525,20.56154,-99.485,20.60154",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8584752622208: \"79ef6c02-4727-401e-ba7d-96ce405b125c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3518969
+        "gn:id":3518969,
+        "ovtr:id":"79ef6c02-4727-401e-ba7d-96ce405b125c"
     },
     "wof:country":"MX",
     "wof:geomhash":"7cb7e28b0e3ddfd5b797c99b2d1125c1",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1226733423,
-    "wof:lastmodified":1566639659,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Jose del Desierto",
     "wof:parent_id":102078587,
     "wof:placetype":"locality",

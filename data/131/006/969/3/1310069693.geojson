@@ -26,6 +26,12 @@
     "lbl:bbox":"-98.41502,19.16549,-98.37502,19.20549",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8685895469394: \"4af4d2a1-a1f5-429d-b22d-88bfe2fae65a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11439026
+        "gn:id":11439026,
+        "ovtr:id":"4af4d2a1-a1f5-429d-b22d-88bfe2fae65a"
     },
     "wof:country":"MX",
     "wof:geomhash":"fd1fa37460deb6c19809f46b9fc1d019",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310069693,
-    "wof:lastmodified":1566630461,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dos Potrillos",
     "wof:parent_id":102078149,
     "wof:placetype":"locality",

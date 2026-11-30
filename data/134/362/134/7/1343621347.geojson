@@ -27,6 +27,12 @@
     "lbl:bbox":"-97.16111,18.70861,-97.12111,18.74861",
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8653633170821: \"e35b549b-fa2d-4446-988f-4b4d42ed996d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8859802
+        "gn:id":8859802,
+        "ovtr:id":"e35b549b-fa2d-4446-988f-4b4d42ed996d"
     },
     "wof:country":"MX",
     "wof:geomhash":"f14b74273b1336c2e763b11214b57f3b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343621347,
-    "wof:lastmodified":1566616474,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tlatzala",
     "wof:parent_id":102077705,
     "wof:placetype":"locality",

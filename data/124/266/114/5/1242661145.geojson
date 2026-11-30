@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.22608,20.35219,-98.18608,20.39219",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8043005073474: \"de42dd8d-0ff8-49b7-a8d6-354aebb74a7b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3813867
+        "gn:id":3813867,
+        "ovtr:id":"de42dd8d-0ff8-49b7-a8d6-354aebb74a7b"
     },
     "wof:country":"MX",
     "wof:geomhash":"a45865c4238361fa271227fd19b9d6bb",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1242661145,
-    "wof:lastmodified":1566635015,
+    "wof:lastmodified":1796066469,
     "wof:name":"Xuthi",
     "wof:parent_id":102078557,
     "wof:placetype":"locality",

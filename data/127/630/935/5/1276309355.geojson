@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.73108,18.65253,-99.69108,18.69253",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8491016302801: \"d9dd798a-400b-4f71-aa8d-984161b49190\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3821405
+        "gn:id":3821405,
+        "ovtr:id":"d9dd798a-400b-4f71-aa8d-984161b49190"
     },
     "wof:country":"MX",
     "wof:geomhash":"083417c128448f5de9e3df8a90123fd4",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276309355,
-    "wof:lastmodified":1566624748,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buena Vista del Aguila",
     "wof:parent_id":102073933,
     "wof:placetype":"locality",

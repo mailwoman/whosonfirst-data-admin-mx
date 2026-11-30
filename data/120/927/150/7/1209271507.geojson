@@ -27,6 +27,12 @@
     "lbl:bbox":"-107.70403,25.24172,-107.66403,25.28172",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8119605946691: \"cab61b7f-7be5-4d29-9700-866fe36a18b2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4000737
+        "gn:id":4000737,
+        "ovtr:id":"cab61b7f-7be5-4d29-9700-866fe36a18b2"
     },
     "wof:country":"MX",
     "wof:geomhash":"f6579e8d7c2a21a50313219579047e7a",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1209271507,
-    "wof:lastmodified":1566627036,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Poma",
     "wof:parent_id":85633293,
     "wof:placetype":"locality",

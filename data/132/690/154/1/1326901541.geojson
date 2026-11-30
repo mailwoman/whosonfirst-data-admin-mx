@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.44371,20.54075,-99.40371,20.58075",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8717865808099: \"7bbfa7a6-89aa-4e03-871c-0856142763bc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3520886
+        "gn:id":3520886,
+        "ovtr:id":"7bbfa7a6-89aa-4e03-871c-0856142763bc"
     },
     "wof:country":"MX",
     "wof:geomhash":"0f615a6aed05428810cf64387d862ec6",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1326901541,
-    "wof:lastmodified":1566614669,
+    "wof:lastmodified":1796066469,
     "wof:name":"Quitandeje",
     "wof:parent_id":102078555,
     "wof:placetype":"locality",

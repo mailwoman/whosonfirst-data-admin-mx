@@ -27,6 +27,12 @@
     "lbl:bbox":"-92.05203,17.10041,-92.01203,17.14041",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8271792014448: \"177ec6d8-5ebd-4e2a-9a4f-5ae5c4bea76a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3815662
+        "gn:id":3815662,
+        "ovtr:id":"177ec6d8-5ebd-4e2a-9a4f-5ae5c4bea76a"
     },
     "wof:country":"MX",
     "wof:geomhash":"b7d05392fbbabf67b852cb6c000e5c5e",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226535491,
-    "wof:lastmodified":1566641677,
+    "wof:lastmodified":1796066469,
     "wof:name":"Guadalupe Paxilja",
     "wof:parent_id":102075577,
     "wof:placetype":"locality",

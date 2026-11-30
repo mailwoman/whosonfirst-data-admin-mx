@@ -27,6 +27,12 @@
     "lbl:bbox":"-103.26651,24.97951,-103.22651,25.01951",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8369602497620: \"40be81d3-1e72-4258-ab0c-c55c3503f280\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4017405
+        "gn:id":4017405,
+        "ovtr:id":"40be81d3-1e72-4258-ab0c-c55c3503f280"
     },
     "wof:country":"MX",
     "wof:geomhash":"5ca90f08612fa081291e963542685143",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1326623415,
-    "wof:lastmodified":1566614740,
+    "wof:lastmodified":1796066469,
     "wof:name":"Barrial de Guadalupe",
     "wof:parent_id":102078789,
     "wof:placetype":"locality",

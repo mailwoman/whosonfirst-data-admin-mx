@@ -27,6 +27,12 @@
     "lbl:bbox":"-95.09385,18.50054,-95.05385,18.54054",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8564807398994: \"707f256b-c603-448d-ae9b-77ef8b0b9dfe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8650600
+        "gn:id":8650600,
+        "ovtr:id":"707f256b-c603-448d-ae9b-77ef8b0b9dfe"
     },
     "wof:country":"MX",
     "wof:geomhash":"921024122d868879dfd805597c0ac1ab",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1225890259,
-    "wof:lastmodified":1566640463,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mario Sauza",
     "wof:parent_id":102077453,
     "wof:placetype":"locality",

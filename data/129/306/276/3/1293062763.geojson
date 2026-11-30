@@ -27,6 +27,12 @@
     "lbl:bbox":"-96.09477,16.71035,-96.05477,16.75035",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8885512112454: \"a7aca7c5-cc98-4736-85ea-353c656ca5c5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3801707
+        "gn:id":3801707,
+        "ovtr:id":"a7aca7c5-cc98-4736-85ea-353c656ca5c5"
     },
     "wof:country":"MX",
     "wof:geomhash":"43f39b27087f853b08119f44cf90a49c",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293062763,
-    "wof:lastmodified":1566620159,
+    "wof:lastmodified":1796066469,
     "wof:name":"Romadito",
     "wof:parent_id":102076517,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.36637,21.04398,-98.32637,21.08398",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8076169222006: \"55aad838-5e9c-4181-ae70-23c016f52415\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3813372
+        "gn:id":3813372,
+        "ovtr:id":"55aad838-5e9c-4181-ae70-23c016f52415"
     },
     "wof:country":"MX",
     "wof:geomhash":"de724a6c6a86313ab2c8fbe6133c6ac4",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226513445,
-    "wof:lastmodified":1566639996,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tenexco Uno",
     "wof:parent_id":102078483,
     "wof:placetype":"locality",

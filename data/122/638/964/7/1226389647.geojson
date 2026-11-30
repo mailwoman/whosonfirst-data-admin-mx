@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.9858,23.28762,-98.9458,23.32762",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8249784822315: \"fc810b6f-6899-4af5-a4b9-18d76a00f74c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8686316
+        "gn:id":8686316,
+        "ovtr:id":"fc810b6f-6899-4af5-a4b9-18d76a00f74c"
     },
     "wof:country":"MX",
     "wof:geomhash":"bd3f20f29fe4991c32532a498c2d6ff1",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226389647,
-    "wof:lastmodified":1566641753,
+    "wof:lastmodified":1796066469,
     "wof:name":"Porvenir del Campesino",
     "wof:parent_id":102078887,
     "wof:placetype":"locality",

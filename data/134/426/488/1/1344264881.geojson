@@ -27,6 +27,12 @@
     "lbl:bbox":"-116.84737,32.33169,-116.80737,32.37169",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8933002647614: \"04c85241-31d9-4bd7-a227-cf09fae1e80b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -343,7 +349,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3983573
+        "gn:id":3983573,
+        "ovtr:id":"04c85241-31d9-4bd7-a227-cf09fae1e80b"
     },
     "wof:country":"MX",
     "wof:geomhash":"42a05594ae29645c7421a4fd5911a00c",
@@ -357,7 +364,7 @@
         }
     ],
     "wof:id":1344264881,
-    "wof:lastmodified":1566618653,
+    "wof:lastmodified":1796066469,
     "wof:name":"Santo Domingo",
     "wof:parent_id":102074501,
     "wof:placetype":"locality",

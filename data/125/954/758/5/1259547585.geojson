@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.12069,20.22253,-98.08069,20.26253",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8520384104063: \"0a2be184-3b17-4fb3-9a6b-d25400ecadf7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3818597
+        "gn:id":3818597,
+        "ovtr:id":"0a2be184-3b17-4fb3-9a6b-d25400ecadf7"
     },
     "wof:country":"MX",
     "wof:geomhash":"744f03d2bafb267fe90c16960841f950",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1259547585,
-    "wof:lastmodified":1566637226,
+    "wof:lastmodified":1796066469,
     "wof:name":"Icxotitla",
     "wof:parent_id":102078205,
     "wof:placetype":"locality",

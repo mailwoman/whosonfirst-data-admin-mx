@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.0691,20.79988,-98.0291,20.83988",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8992516705005: \"3d89819a-3b18-44b5-8b04-cebec8939a2b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8722784
+        "gn:id":8722784,
+        "ovtr:id":"3d89819a-3b18-44b5-8b04-cebec8939a2b"
     },
     "wof:country":"MX",
     "wof:geomhash":"8c50dd5cc1923287c732f4f1ea09ee2f",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310264485,
-    "wof:lastmodified":1566630858,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pitzacali",
     "wof:parent_id":102077563,
     "wof:placetype":"locality",

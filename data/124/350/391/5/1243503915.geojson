@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.01361,20.50167,-97.97361,20.54167",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8803606904226: \"3d5942d0-e91b-4da4-8b08-9a6d9fe1ad7f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8878691
+        "gn:id":8878691,
+        "ovtr:id":"3d5942d0-e91b-4da4-8b08-9a6d9fe1ad7f"
     },
     "wof:country":"MX",
     "wof:geomhash":"5336934a22e10cbc21bc0c8f80c8f630",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243503915,
-    "wof:lastmodified":1566635707,
+    "wof:lastmodified":1796066469,
     "wof:name":"Acatipan",
     "wof:parent_id":102077563,
     "wof:placetype":"locality",

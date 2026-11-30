@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.09263,19.17408,-99.05263,19.21408",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8416217384362: \"0c203003-8ac4-483e-be51-4659bd305ef1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8879559
+        "gn:id":8879559,
+        "ovtr:id":"0c203003-8ac4-483e-be51-4659bd305ef1"
     },
     "wof:country":"MX",
     "wof:geomhash":"c45b408b15816663a71df26a0101ed4d",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293085039,
-    "wof:lastmodified":1566620085,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pitucaltitla",
     "wof:parent_id":102073763,
     "wof:placetype":"locality",

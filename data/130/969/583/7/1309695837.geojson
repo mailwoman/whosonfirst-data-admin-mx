@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.71921,21.05818,-98.67921,21.09818",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8223775137816: \"e33dcd3a-31cd-49e4-836f-4ee9183d1822\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9096366
+        "gn:id":9096366,
+        "ovtr:id":"e33dcd3a-31cd-49e4-836f-4ee9183d1822"
     },
     "wof:country":"MX",
     "wof:geomhash":"ed0e293ec15dff175bef757c4e1993d7",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1309695837,
-    "wof:lastmodified":1566633585,
+    "wof:lastmodified":1796066469,
     "wof:name":"Quimixtla Ula",
     "wof:parent_id":102078565,
     "wof:placetype":"locality",

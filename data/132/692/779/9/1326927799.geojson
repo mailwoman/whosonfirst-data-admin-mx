@@ -27,6 +27,12 @@
     "lbl:bbox":"-107.90736,29.74545,-107.86736,29.78545",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8221679705435: \"c5dc21c6-9f05-4f1c-bdcc-8786f47451c2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3974647
+        "gn:id":3974647,
+        "ovtr:id":"c5dc21c6-9f05-4f1c-bdcc-8786f47451c2"
     },
     "wof:country":"MX",
     "wof:geomhash":"369dbcfe2bcabff840bb81cf8ecec7d6",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1326927799,
-    "wof:lastmodified":1566613587,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Jose de Ermita",
     "wof:parent_id":102075337,
     "wof:placetype":"locality",

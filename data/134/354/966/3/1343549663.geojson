@@ -27,6 +27,12 @@
     "lbl:bbox":"-104.4981,23.82671,-104.4581,23.86671",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8545558963894: \"dbcdf870-e26d-4e97-8579-b70bd62742b1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3978260
+        "gn:id":3978260,
+        "ovtr:id":"dbcdf870-e26d-4e97-8579-b70bd62742b1"
     },
     "wof:country":"MX",
     "wof:geomhash":"42b4b08465ca09a1aa9dc77a2cd4823a",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343549663,
-    "wof:lastmodified":1566616592,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tomas Urbina",
     "wof:parent_id":102075159,
     "wof:placetype":"locality",

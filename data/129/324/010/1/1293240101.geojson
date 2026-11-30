@@ -27,6 +27,12 @@
     "lbl:bbox":"-108.93248,26.80709,-108.89248,26.84709",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8826753241235: \"34050d4c-4998-4314-8cc4-ea7ba6b61543\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3970453
+        "gn:id":3970453,
+        "ovtr:id":"34050d4c-4998-4314-8cc4-ea7ba6b61543"
     },
     "wof:country":"MX",
     "wof:geomhash":"e4228fd578af87dbb579924076bc0ed0",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293240101,
-    "wof:lastmodified":1566620680,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rancheria",
     "wof:parent_id":102074447,
     "wof:placetype":"locality",

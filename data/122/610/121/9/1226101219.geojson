@@ -27,6 +27,12 @@
     "lbl:bbox":"-96.80194,17.03167,-96.76194,17.07167",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8077292206540: \"d0ea5046-f873-41e9-aebf-85938b4d4cc7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8869845
+        "gn:id":8869845,
+        "ovtr:id":"d0ea5046-f873-41e9-aebf-85938b4d4cc7"
     },
     "wof:country":"MX",
     "wof:geomhash":"9aba4dec17b262aed1aa433834cfda26",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226101219,
-    "wof:lastmodified":1566639353,
+    "wof:lastmodified":1796066469,
     "wof:name":"Montealban",
     "wof:parent_id":102076027,
     "wof:placetype":"locality",

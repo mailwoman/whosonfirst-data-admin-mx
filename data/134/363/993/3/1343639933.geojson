@@ -27,6 +27,12 @@
     "lbl:bbox":"-106.98372,25.54163,-106.94372,25.58163",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8245041027777: \"f825e09e-bdd6-45e0-83e1-de9b304d5344\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8934474
+        "gn:id":8934474,
+        "ovtr:id":"f825e09e-bdd6-45e0-83e1-de9b304d5344"
     },
     "wof:country":"MX",
     "wof:geomhash":"8f38739fd89c856a519396847ca89886",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343639933,
-    "wof:lastmodified":1566616952,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mesa del Corral de Piedra",
     "wof:parent_id":102075133,
     "wof:placetype":"locality",

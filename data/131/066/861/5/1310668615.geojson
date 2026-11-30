@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.86861,21.66889,-98.82861,21.70889",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8555488980346: \"209d64fb-46ec-45d5-bd3c-5a92c4f70dbb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8866974
+        "gn:id":8866974,
+        "ovtr:id":"209d64fb-46ec-45d5-bd3c-5a92c4f70dbb"
     },
     "wof:country":"MX",
     "wof:geomhash":"4b837b230ae656677f54a151e345810d",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310668615,
-    "wof:lastmodified":1566631004,
+    "wof:lastmodified":1796066469,
     "wof:name":"Agualoja",
     "wof:parent_id":102077165,
     "wof:placetype":"locality",

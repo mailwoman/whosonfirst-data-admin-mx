@@ -27,6 +27,12 @@
     "lbl:bbox":"-104.48278,23.84917,-104.44278,23.88917",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8777232638727: \"02351098-7cb8-457d-8240-5faf017a6631\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8864367
+        "gn:id":8864367,
+        "ovtr:id":"02351098-7cb8-457d-8240-5faf017a6631"
     },
     "wof:country":"MX",
     "wof:geomhash":"b88464baef624fdabc5016a42bc39b9a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226330573,
-    "wof:lastmodified":1566639873,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Francisco del Manzanal",
     "wof:parent_id":102075159,
     "wof:placetype":"locality",

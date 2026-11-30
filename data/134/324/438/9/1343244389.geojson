@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.45083,19.10472,-99.41083,19.14472",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8093329370178: \"053f35c5-34fe-46e4-a017-cc27e8ed1e92\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8861188
+        "gn:id":8861188,
+        "ovtr:id":"053f35c5-34fe-46e4-a017-cc27e8ed1e92"
     },
     "wof:country":"MX",
     "wof:geomhash":"37effd7b4b7c3045623c509fff1f37cb",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343244389,
-    "wof:lastmodified":1566617798,
+    "wof:lastmodified":1796066469,
     "wof:name":"Antlantlacpac",
     "wof:parent_id":102074019,
     "wof:placetype":"locality",

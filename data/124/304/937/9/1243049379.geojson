@@ -27,6 +27,12 @@
     "lbl:bbox":"-102.72778,20.11138,-102.68778,20.15138",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8614886801276: \"665945a7-24ff-4d4a-8441-b0faf8be81ca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4014803
+        "gn:id":4014803,
+        "ovtr:id":"665945a7-24ff-4d4a-8441-b0faf8be81ca"
     },
     "wof:country":"MX",
     "wof:geomhash":"93fd3c7b1a5440d30ab6d78f9733c877",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243049379,
-    "wof:lastmodified":1566635812,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cerrito de Pescadores (El Tepetate)",
     "wof:parent_id":102075101,
     "wof:placetype":"locality",

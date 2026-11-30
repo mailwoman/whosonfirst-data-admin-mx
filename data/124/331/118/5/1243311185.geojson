@@ -27,6 +27,12 @@
     "lbl:bbox":"-113.80076,32.09604,-113.76076,32.13604",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8123145705947: \"7b5292ae-17ac-4a1d-a144-972c8358ae66\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3971755
+        "gn:id":3971755,
+        "ovtr:id":"7b5292ae-17ac-4a1d-a144-972c8358ae66"
     },
     "wof:country":"MX",
     "wof:geomhash":"a04891c9883d38127a50a5d4f8ff68fe",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1243311185,
-    "wof:lastmodified":1566634389,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mina del Desierto",
     "wof:parent_id":102074497,
     "wof:placetype":"locality",

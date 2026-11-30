@@ -27,6 +27,12 @@
     "lbl:bbox":"-109.48852,27.19003,-109.44852,27.23003",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8145423976276: \"b73714af-9f02-4be3-9570-ae24d897485a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4017097
+        "gn:id":4017097,
+        "ovtr:id":"b73714af-9f02-4be3-9570-ae24d897485a"
     },
     "wof:country":"MX",
     "wof:geomhash":"1bc4a331cf325857100780a17a138357",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1242625159,
-    "wof:lastmodified":1566636517,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bibajimari",
     "wof:parent_id":102074345,
     "wof:placetype":"locality",

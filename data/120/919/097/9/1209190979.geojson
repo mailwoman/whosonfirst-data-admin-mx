@@ -26,6 +26,12 @@
     "lbl:bbox":"-98.31029,17.41043,-98.27029,17.45043",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8354982301778: \"9caf9353-bc7c-4ceb-93fa-feafd08f7f29\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3533141
+        "gn:id":3533141,
+        "ovtr:id":"9caf9353-bc7c-4ceb-93fa-feafd08f7f29"
     },
     "wof:country":"MX",
     "wof:geomhash":"372df9a700cfaa9882d0dd029344c90d",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209190979,
-    "wof:lastmodified":1566627298,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ahuajutla",
     "wof:parent_id":85633293,
     "wof:placetype":"locality",

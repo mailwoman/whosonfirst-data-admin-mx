@@ -27,6 +27,12 @@
     "lbl:bbox":"-91.50972,16.11944,-91.46972,16.15944",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8611374295964: \"3dd14f2a-72e4-4f87-88f1-e9c875059bd7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8865465
+        "gn:id":8865465,
+        "ovtr:id":"3dd14f2a-72e4-4f87-88f1-e9c875059bd7"
     },
     "wof:country":"MX",
     "wof:geomhash":"0a5e15c9e332d25dd01afa2a829cbfd4",
@@ -48,7 +55,7 @@
         }
     ],
     "wof:id":1209099317,
-    "wof:lastmodified":1566625094,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ojo de Agua (Anexo Nuevo San Juan Chamula)",
     "wof:parent_id":85633293,
     "wof:placetype":"locality",

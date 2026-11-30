@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.44278,19.10722,-99.40278,19.14722",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8632311322213: \"d5ae44ad-c3e0-4fc4-a11e-c300e60fa54e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8862054
+        "gn:id":8862054,
+        "ovtr:id":"d5ae44ad-c3e0-4fc4-a11e-c300e60fa54e"
     },
     "wof:country":"MX",
     "wof:geomhash":"ffe044771a025dc4de3f879fd9a8fd4e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1360058107,
-    "wof:lastmodified":1566632174,
+    "wof:lastmodified":1796066469,
     "wof:name":"Metztitla",
     "wof:parent_id":102074019,
     "wof:placetype":"locality",

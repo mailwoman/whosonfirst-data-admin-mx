@@ -27,6 +27,12 @@
     "lbl:bbox":"-104.46327,22.38032,-104.42327,22.42032",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8391772389902: \"41596a79-299a-4643-ac9d-d99ed35057c3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8940944
+        "gn:id":8940944,
+        "ovtr:id":"41596a79-299a-4643-ac9d-d99ed35057c3"
     },
     "wof:country":"MX",
     "wof:geomhash":"8ad319442ce294643eb3af6d7d068f00",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243160657,
-    "wof:lastmodified":1566636812,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Agua de los Coyotes",
     "wof:parent_id":102075171,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-101.54075,18.20069,-101.50075,18.24069",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8794841082816: \"43f55c24-e16f-475c-a539-dfb89e827c18\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8891547
+        "gn:id":8891547,
+        "ovtr:id":"43f55c24-e16f-475c-a539-dfb89e827c18"
     },
     "wof:country":"MX",
     "wof:geomhash":"cf26acc59130a1a23a56536e2eda338f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1242851003,
-    "wof:lastmodified":1566636450,
+    "wof:lastmodified":1796066469,
     "wof:name":"Soyamichi de Valle (Soyamichi)",
     "wof:parent_id":102073907,
     "wof:placetype":"locality",

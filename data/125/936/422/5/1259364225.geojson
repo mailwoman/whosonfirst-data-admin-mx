@@ -27,6 +27,12 @@
     "lbl:bbox":"-103.13255,18.18212,-103.09255,18.22212",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8804742474536: \"98a112a4-ac2f-4543-b5af-d0235990f435\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9517194
+        "gn:id":9517194,
+        "ovtr:id":"98a112a4-ac2f-4543-b5af-d0235990f435"
     },
     "wof:country":"MX",
     "wof:geomhash":"12f05e13cfe7cba7f6166ad227194d6b",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259364225,
-    "wof:lastmodified":1566637137,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zapote de Titzupan",
     "wof:parent_id":102074883,
     "wof:placetype":"locality",

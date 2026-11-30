@@ -27,6 +27,12 @@
     "lbl:bbox":"-97.4725,16.93583,-97.4325,16.97583",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8276762594481: \"77dbd5c9-9ea3-4244-9793-7f8da392b863\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -55,7 +61,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8873375
+        "gn:id":8873375,
+        "ovtr:id":"77dbd5c9-9ea3-4244-9793-7f8da392b863"
     },
     "wof:country":"MX",
     "wof:geomhash":"a735c9cf2d71ca15209ecd6fb1b02640",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1277049777,
-    "wof:lastmodified":1566624078,
+    "wof:lastmodified":1796066469,
     "wof:name":"Linda Vista",
     "wof:parent_id":102076861,
     "wof:placetype":"locality",

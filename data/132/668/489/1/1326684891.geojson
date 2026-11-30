@@ -27,6 +27,12 @@
     "lbl:bbox":"-106.16398,23.97395,-106.12398,24.01395",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8663573723954: \"db06f7c5-20a8-401b-a5bb-1561e1cf1094\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3976424
+        "gn:id":3976424,
+        "ovtr:id":"db06f7c5-20a8-401b-a5bb-1561e1cf1094"
     },
     "wof:country":"MX",
     "wof:geomhash":"e4165b4349841899efc1dd47f1ffe6b7",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1326684891,
-    "wof:lastmodified":1566613676,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tepehuaje",
     "wof:parent_id":102074311,
     "wof:placetype":"locality",

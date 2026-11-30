@@ -15,6 +15,16 @@
     "lbl:longitude":-102.284826,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":7.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101996839 name=Nueva Espa\u00f1a language=spa privateuse=variant: \"Nueva Espa\u00f1a is the colonial viceroyalty of New Spain, not a name of the city of Aguascalientes, and the same stray pair sits on Hermosillo, Monterrey and Saltillo.\"",
+            "property":"name:spa_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101996839 name=Nueva Espana language=spa privateuse=colloquial: \"Nueva Espa\u00f1a is the colonial viceroyalty of New Spain, not a name of the city of Aguascalientes, and the same stray pair sits on Hermosillo, Monterrey and Saltillo.\"",
+            "property":"name:spa_x_colloquial"
+        }
+    ],
     "mps:latitude":21.885071,
     "mps:longitude":-102.284826,
     "mz:hierarchy_label":1,
@@ -206,14 +216,8 @@
     "name:slk_x_preferred":[
         "Aguascalientes"
     ],
-    "name:spa_x_colloquial":[
-        "Nueva Espana"
-    ],
     "name:spa_x_preferred":[
         "Aguascalientes"
-    ],
-    "name:spa_x_variant":[
-        "Nueva Espa\u00f1a"
     ],
     "name:sqi_x_preferred":[
         "Aguascalientes"
@@ -429,7 +433,7 @@
     "wof:lang":[
         "spa"
     ],
-    "wof:lastmodified":1690847543,
+    "wof:lastmodified":1796066469,
     "wof:megacity":1,
     "wof:name":"Aguascalientes",
     "wof:parent_id":102077365,

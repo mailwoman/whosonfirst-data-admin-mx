@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.08279,19.58238,-98.04279,19.62238",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8403782349022: \"b061ea12-0c80-46c4-b67c-4498b40bcac5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3814940
+        "gn:id":3814940,
+        "ovtr:id":"b061ea12-0c80-46c4-b67c-4498b40bcac5"
     },
     "wof:country":"MX",
     "wof:geomhash":"ecc870d0dfe93fe395f119f65139fcfa",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293930195,
-    "wof:lastmodified":1566621406,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tecomaluca",
     "wof:parent_id":102077907,
     "wof:placetype":"locality",

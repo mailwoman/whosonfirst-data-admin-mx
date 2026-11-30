@@ -27,6 +27,12 @@
     "lbl:bbox":"-102.25903,18.07282,-102.21903,18.11282",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8353878164782: \"4e07feb5-61f1-441e-a6bb-78a52f5d38b2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4026085
+        "gn:id":4026085,
+        "ovtr:id":"4e07feb5-61f1-441e-a6bb-78a52f5d38b2"
     },
     "wof:country":"MX",
     "wof:geomhash":"8d3e7e52207c038f841ed3cb2b68bb2e",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226506307,
-    "wof:lastmodified":1566640374,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Reino",
     "wof:parent_id":102074881,
     "wof:placetype":"locality",

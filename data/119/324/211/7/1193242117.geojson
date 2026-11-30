@@ -27,6 +27,12 @@
     "lbl:bbox":"-101.64222,18.9975,-101.60222,19.0375",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8305115573307: \"3379d23e-c8df-4483-abc3-cdd321244245\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8885785
+        "gn:id":8885785,
+        "ovtr:id":"3379d23e-c8df-4483-abc3-cdd321244245"
     },
     "wof:country":"MX",
     "wof:geomhash":"e5e10956016ff3bba6213e4f714583a7",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1193242117,
-    "wof:lastmodified":1566627867,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Remate (Llanitos de Cucha)",
     "wof:parent_id":102074909,
     "wof:placetype":"locality",

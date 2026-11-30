@@ -27,6 +27,12 @@
     "lbl:bbox":"-100.21167,20.84167,-100.17167,20.88167",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8336508915867: \"2ce704f2-b106-4807-9d27-409fef661e85\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8864347
+        "gn:id":8864347,
+        "ovtr:id":"2ce704f2-b106-4807-9d27-409fef661e85"
     },
     "wof:country":"MX",
     "wof:geomhash":"7c04ead8dfeee3d84330789a32e53bfb",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1260048575,
-    "wof:lastmodified":1566629312,
+    "wof:lastmodified":1796066469,
     "wof:name":"Puerto del Coyote",
     "wof:parent_id":102077103,
     "wof:placetype":"locality",

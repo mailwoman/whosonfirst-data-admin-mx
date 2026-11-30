@@ -27,6 +27,12 @@
     "lbl:bbox":"-97.53153,16.98211,-97.49153,17.02211",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8637957299113: \"39185e43-ad33-4f10-8556-a7ed48fb5e9d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -102,7 +108,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3761882
+        "gn:id":3761882,
+        "ovtr:id":"39185e43-ad33-4f10-8556-a7ed48fb5e9d"
     },
     "wof:country":"MX",
     "wof:geomhash":"6a797c7eed7d7e309a52f86c3d357c08",
@@ -116,7 +123,7 @@
         }
     ],
     "wof:id":1309870277,
-    "wof:lastmodified":1566633618,
+    "wof:lastmodified":1796066469,
     "wof:name":"Candelaria",
     "wof:parent_id":102076861,
     "wof:placetype":"locality",

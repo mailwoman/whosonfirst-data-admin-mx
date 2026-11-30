@@ -27,6 +27,12 @@
     "lbl:bbox":"-103.13239,23.30714,-103.09239,23.34714",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8232267829312: \"7d071175-75a3-43f2-998c-5079d52a2d14\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9262503
+        "gn:id":9262503,
+        "ovtr:id":"7d071175-75a3-43f2-998c-5079d52a2d14"
     },
     "wof:country":"MX",
     "wof:geomhash":"076773695d8c80516bb3417a87f13577",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1193059861,
-    "wof:lastmodified":1566628124,
+    "wof:lastmodified":1796066469,
     "wof:name":"Monte Mariana",
     "wof:parent_id":102075379,
     "wof:placetype":"locality",

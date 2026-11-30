@@ -10,11 +10,28 @@
     "geom:latitude":19.428801,
     "geom:longitude":-99.196545,
     "gn:id":"",
+    "gn:population":50000,
     "iso:country":"MX",
     "lbl:bbox":"-99.199912,19.42072,-99.189912,19.43072",
     "lbl:latitude":19.427291,
     "lbl:longitude":-99.195296,
     "lbl:max_zoom":18.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3521305: \"Polanco\"",
+            "property":"name:spa_x_preferred",
+            "url":"https://www.geonames.org/3521305"
+        },
+        {
+            "citation":"Mailwoman gazetteer row admin-global-priority.db names (id=85883673, name='Polanco Chapultepec', language='spa', privateuse='preferred'): \"Polanco Chapultepec\"",
+            "property":"name:spa_x_variant"
+        },
+        {
+            "citation":"GeoNames row 3521305: \"50000\"",
+            "property":"wof:population",
+            "url":"https://www.geonames.org/3521305"
+        }
+    ],
     "mps:latitude":19.428962,
     "mps:longitude":-99.19668,
     "mz:hierarchy_label":1,
@@ -61,13 +78,13 @@
         "\u041f\u043e\u043b\u0430\u043d\u043a\u043e"
     ],
     "name:spa_x_preferred":[
-        "Polanco Chapultepec"
+        "Polanco"
     ],
     "name:spa_x_variant":[
         "Colonia Polanco",
         "Col. Polanco",
         "Col Polanco",
-        "Polanco"
+        "Polanco Chapultepec"
     ],
     "name:swe_x_preferred":[
         "Polanco"
@@ -99,6 +116,7 @@
         "quattroshapes_pg"
     ],
     "src:lbl_centroid":"yerbashapes",
+    "src:population":"geonames",
     "woe:adm0_id":23424900,
     "woe:name_adm0":"M\u00e9xico",
     "woe:name_adm1":"Distrito Federal",
@@ -155,10 +173,12 @@
     "wof:lang":[
         "spa"
     ],
-    "wof:lastmodified":1706240365,
+    "wof:lastmodified":1796066469,
     "wof:name":"Polanco Chapultepec",
     "wof:parent_id":890535785,
     "wof:placetype":"neighbourhood",
+    "wof:population":50000,
+    "wof:population_rank":8,
     "wof:repo":"whosonfirst-data-admin-mx",
     "wof:superseded_by":[],
     "wof:supersedes":[

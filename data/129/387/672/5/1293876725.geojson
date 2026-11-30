@@ -27,6 +27,12 @@
     "lbl:bbox":"-93.48116,16.98111,-93.44116,17.02111",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8099058202944: \"8c9ce69a-87fa-4887-b55b-367763c15ff8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3815819
+        "gn:id":3815819,
+        "ovtr:id":"8c9ce69a-87fa-4887-b55b-367763c15ff8"
     },
     "wof:country":"MX",
     "wof:geomhash":"2d332c1e97abce32590c326b32c9f9a6",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293876725,
-    "wof:lastmodified":1566622054,
+    "wof:lastmodified":1796066469,
     "wof:name":"General Francisco Villa",
     "wof:parent_id":102075545,
     "wof:placetype":"locality",

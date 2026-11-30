@@ -15,6 +15,12 @@
     "lbl:longitude":-99.046335,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":6.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101992735 name=Morelos language=und privateuse=variant: \"Morelos alone is a fragment of the long form and the name of a different Mexican state.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":19.539508,
     "mps:longitude":-99.046335,
     "mz:hierarchy_label":1,
@@ -110,9 +116,6 @@
     "name:ukr_x_preferred":[
         "\u0415\u043a\u0430\u0442\u0435\u043f\u0435\u043a-\u0434\u0435-\u041c\u043e\u0440\u0435\u043b\u043e\u0441"
     ],
-    "name:und_x_variant":[
-        "Morelos"
-    ],
     "name:war_x_preferred":[
         "San Crist\u00f3bal Ecatepec"
     ],
@@ -170,7 +173,7 @@
     "wof:lang":[
         "spa"
     ],
-    "wof:lastmodified":1690847782,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ecatepec de Morelos",
     "wof:parent_id":102074155,
     "wof:placetype":"locality",

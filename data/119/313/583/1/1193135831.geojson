@@ -27,6 +27,12 @@
     "lbl:bbox":"-92.40778,15.36917,-92.36778,15.40917",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8091149581925: \"55e414d3-e586-4b7c-aafa-21c1c87152bb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8866953
+        "gn:id":8866953,
+        "ovtr:id":"55e414d3-e586-4b7c-aafa-21c1c87152bb"
     },
     "wof:country":"MX",
     "wof:geomhash":"39b64d1ee13cbe14ca8d794f7ac40a6d",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1193135831,
-    "wof:lastmodified":1566628025,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ampliacion Tres de Mayo",
     "wof:parent_id":102075727,
     "wof:placetype":"locality",

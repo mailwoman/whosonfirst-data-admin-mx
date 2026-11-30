@@ -27,6 +27,12 @@
     "lbl:bbox":"-108.65021,27.29438,-108.61021,27.33438",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8386384397166: \"a5cbc68e-5009-40a6-960f-d02c36c663c9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3982322
+        "gn:id":3982322,
+        "ovtr:id":"a5cbc68e-5009-40a6-960f-d02c36c663c9"
     },
     "wof:country":"MX",
     "wof:geomhash":"f2f6c2bfab6fec998047ec3f803742b4",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1343628709,
-    "wof:lastmodified":1566616519,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Tascate",
     "wof:parent_id":102074447,
     "wof:placetype":"locality",

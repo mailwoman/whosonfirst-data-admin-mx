@@ -15,6 +15,12 @@
     "lbl:longitude":-107.39945,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":7.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101993731 name=Sinaloa language=spa privateuse=variant: \"Sinaloa is the state that contains Culiac\u00e1n, stored as a name of the city.\"",
+            "property":"name:spa_x_variant"
+        }
+    ],
     "mps:latitude":24.799455,
     "mps:longitude":-107.39945,
     "mz:hierarchy_label":1,
@@ -193,9 +199,6 @@
     ],
     "name:spa_x_preferred":[
         "Culiac\u00e1n"
-    ],
-    "name:spa_x_variant":[
-        "Sinaloa"
     ],
     "name:srp_x_preferred":[
         "\u041a\u0443\u043b\u0438\u0458\u0430\u043a\u0430\u043d"
@@ -401,7 +404,7 @@
     "wof:lang":[
         "spa"
     ],
-    "wof:lastmodified":1690847808,
+    "wof:lastmodified":1796066469,
     "wof:megacity":1,
     "wof:name":"Culiac\u00e1n Rosales",
     "wof:parent_id":102074307,

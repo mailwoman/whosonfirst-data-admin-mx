@@ -27,6 +27,12 @@
     "lbl:bbox":"-92.62833,15.28861,-92.58833,15.32861",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8000286848344: \"6111d644-cbed-4cc4-84a8-b6bdc6053470\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8878925
+        "gn:id":8878925,
+        "ovtr:id":"6111d644-cbed-4cc4-84a8-b6bdc6053470"
     },
     "wof:country":"MX",
     "wof:geomhash":"c4e96cbb852a4093d2a5d07a78d07f40",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310203497,
-    "wof:lastmodified":1566630535,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cuauhtemoc Chachalaca",
     "wof:parent_id":102075523,
     "wof:placetype":"locality",

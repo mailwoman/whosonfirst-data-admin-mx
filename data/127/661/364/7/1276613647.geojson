@@ -27,6 +27,12 @@
     "lbl:bbox":"-96.59858,19.98643,-96.55858,20.02643",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8052871302442: \"fe47c5bc-b5a9-4d90-8f68-53063cd761f9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8726038
+        "gn:id":8726038,
+        "ovtr:id":"fe47c5bc-b5a9-4d90-8f68-53063cd761f9"
     },
     "wof:country":"MX",
     "wof:geomhash":"d199bec1f725f87bb35f5e52e843482f",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276613647,
-    "wof:lastmodified":1566623644,
+    "wof:lastmodified":1796066469,
     "wof:name":"Barra Boca de Chancla",
     "wof:parent_id":102077801,
     "wof:placetype":"locality",

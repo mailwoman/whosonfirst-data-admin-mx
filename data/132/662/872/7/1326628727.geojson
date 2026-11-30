@@ -27,6 +27,12 @@
     "lbl:bbox":"-93.50167,16.90139,-93.46167,16.94139",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8219957382095: \"2e1da36e-e494-48b2-bf19-97dcac1ebdd8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8864881
+        "gn:id":8864881,
+        "ovtr:id":"2e1da36e-e494-48b2-bf19-97dcac1ebdd8"
     },
     "wof:country":"MX",
     "wof:geomhash":"e67b61d4da5c511e2535b7ae4b722ebd",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1326628727,
-    "wof:lastmodified":1566614737,
+    "wof:lastmodified":1796066469,
     "wof:name":"Armando Zebadua",
     "wof:parent_id":102075545,
     "wof:placetype":"locality",

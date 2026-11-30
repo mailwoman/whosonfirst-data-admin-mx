@@ -15,6 +15,12 @@
     "lbl:longitude":-99.547488,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8914366209063: \"6480ff93-8de5-4245-bdd4-1a54374429fd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":19.057689,
     "mps:longitude":-99.547488,
     "mz:hierarchy_label":1,
@@ -65,6 +71,7 @@
     "wof:concordances":{
         "gn:id":3519251,
         "gp:id":142674,
+        "ovtr:id":"6480ff93-8de5-4245-bdd4-1a54374429fd",
         "wd:id":"Q20138331"
     },
     "wof:country":"MX",
@@ -79,7 +86,7 @@
         }
     ],
     "wof:id":101991923,
-    "wof:lastmodified":1566632319,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Francisco Tepexoxuca",
     "wof:parent_id":102074043,
     "wof:placetype":"locality",

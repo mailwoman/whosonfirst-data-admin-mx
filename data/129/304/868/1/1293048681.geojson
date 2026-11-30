@@ -27,6 +27,12 @@
     "lbl:bbox":"-109.59109,29.58911,-109.55109,29.62911",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8623912640861: \"21679f92-1618-4e92-a723-a4787dc85114\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8758751
+        "gn:id":8758751,
+        "ovtr:id":"21679f92-1618-4e92-a723-a4787dc85114"
     },
     "wof:country":"MX",
     "wof:geomhash":"53ed036ffb13bfe335363f9c2f938903",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293048681,
-    "wof:lastmodified":1566621169,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Poza",
     "wof:parent_id":102074381,
     "wof:placetype":"locality",

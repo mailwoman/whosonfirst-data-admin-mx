@@ -27,6 +27,12 @@
     "lbl:bbox":"-106.18667,25.09667,-106.14667,25.13667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8106973654077: \"69d5baad-5dbd-43dd-831c-366dbc1a201b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3993667
+        "gn:id":3993667,
+        "ovtr:id":"69d5baad-5dbd-43dd-831c-366dbc1a201b"
     },
     "wof:concordances_alt":{
         "gn:id":[
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1209603481,
-    "wof:lastmodified":1706240437,
+    "wof:lastmodified":1796066469,
     "wof:name":"Taunitas",
     "wof:parent_id":85633293,
     "wof:placetype":"locality",

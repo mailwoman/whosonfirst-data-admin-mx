@@ -27,6 +27,12 @@
     "lbl:bbox":"-96.69445,17.838,-96.65445,17.878",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8368009344324: \"4356e4d3-fe49-4ddc-b505-1e6a84da82b0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9621612
+        "gn:id":9621612,
+        "ovtr:id":"4356e4d3-fe49-4ddc-b505-1e6a84da82b0"
     },
     "wof:country":"MX",
     "wof:geomhash":"5b6c9d340a39ccb0606b3aee1b0b751a",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1243428565,
-    "wof:lastmodified":1566636860,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Juan Sautla",
     "wof:parent_id":102076519,
     "wof:placetype":"locality",

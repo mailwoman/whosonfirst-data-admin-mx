@@ -27,6 +27,12 @@
     "lbl:bbox":"-102.81333,20.85417,-102.77333,20.89417",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8222821640962: \"16ebc120-f1b4-41d8-a144-4189b7048834\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8882301
+        "gn:id":8882301,
+        "ovtr:id":"16ebc120-f1b4-41d8-a144-4189b7048834"
     },
     "wof:country":"MX",
     "wof:geomhash":"0aa39b2a1cbb944ce25604dd17e71f8a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1242760789,
-    "wof:lastmodified":1566636362,
+    "wof:lastmodified":1796066469,
     "wof:name":"Loma del Saltillo",
     "wof:parent_id":102074723,
     "wof:placetype":"locality",

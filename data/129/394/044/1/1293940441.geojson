@@ -27,6 +27,12 @@
     "lbl:bbox":"-107.62916,24.74884,-107.58916,24.78884",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8577131102001: \"31a0596b-2e6a-4dc8-8d5f-f531c67a3a6b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3979883
+        "gn:id":3979883,
+        "ovtr:id":"31a0596b-2e6a-4dc8-8d5f-f531c67a3a6b"
     },
     "wof:country":"MX",
     "wof:geomhash":"922b159a6bb6a10795a564ac94b524a0",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293940441,
-    "wof:lastmodified":1566621428,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yevabito",
     "wof:parent_id":102074309,
     "wof:placetype":"locality",

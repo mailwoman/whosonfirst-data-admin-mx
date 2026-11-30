@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.38353,23.55926,-99.34353,23.59926",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8929121011157: \"3dbccf03-8936-46dd-8888-43f77dcb2ad6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3521462
+        "gn:id":3521462,
+        "ovtr:id":"3dbccf03-8936-46dd-8888-43f77dcb2ad6"
     },
     "wof:country":"MX",
     "wof:geomhash":"5364e81181244bb2f265e775011f017b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209057283,
-    "wof:lastmodified":1566626905,
+    "wof:lastmodified":1796066469,
     "wof:name":"Francisco Medrano",
     "wof:parent_id":85633293,
     "wof:placetype":"locality",

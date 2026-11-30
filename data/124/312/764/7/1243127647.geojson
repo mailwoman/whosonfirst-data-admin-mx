@@ -27,6 +27,12 @@
     "lbl:bbox":"-100.54298,22.03772,-100.50298,22.07772",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8070847503473: \"956d4933-2ca4-4de5-9821-53df536d75dd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3981527
+        "gn:id":3981527,
+        "ovtr:id":"956d4933-2ca4-4de5-9821-53df536d75dd"
     },
     "wof:country":"MX",
     "wof:geomhash":"396ef941c7b7b8ab847f6fc913c53c16",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1243127647,
-    "wof:lastmodified":1566635432,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tinajilas",
     "wof:parent_id":102077189,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-102.36433,19.33274,-102.32433,19.37274",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8964837634914: \"86d866fb-289f-4514-8f12-635c160a7b9c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3979642
+        "gn:id":3979642,
+        "ovtr:id":"86d866fb-289f-4514-8f12-635c160a7b9c"
     },
     "wof:country":"MX",
     "wof:geomhash":"4dee774bdd4e8dec9cf556187614ea4f",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209997879,
-    "wof:lastmodified":1566625802,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zirimondiro",
     "wof:parent_id":102074953,
     "wof:placetype":"locality",

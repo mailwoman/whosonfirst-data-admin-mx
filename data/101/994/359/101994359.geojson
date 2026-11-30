@@ -29,6 +29,13 @@
     "lbl:longitude":-93.0201,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3531013: \"Chiapa de Corzo\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/3531013"
+        }
+    ],
     "mps:latitude":16.715544,
     "mps:longitude":-93.0201,
     "mz:hierarchy_label":1,
@@ -97,7 +104,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "fct:id":"01b80c74-8f76-11e1-848f-cfd5bf3ef515",
-        "gn:id":3531012,
+        "gn:id":3531013,
         "gp:id":115836,
         "loc:id":"n91004274",
         "qs_pg:id":148837,
@@ -130,7 +137,7 @@
     "wof:lang":[
         "spa"
     ],
-    "wof:lastmodified":1706240398,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chiapa de Corzo",
     "wof:parent_id":102075515,
     "wof:placetype":"locality",

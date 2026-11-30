@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.07944,19.23694,-99.03944,19.27694",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8511045187481: \"69ef603a-6147-4466-b481-d49c7ed39d78\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8885507
+        "gn:id":8885507,
+        "ovtr:id":"69ef603a-6147-4466-b481-d49c7ed39d78"
     },
     "wof:country":"MX",
     "wof:geomhash":"c3b4f05b4e3f759e9cae555e8f8ba903",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293877509,
-    "wof:lastmodified":1566622070,
+    "wof:lastmodified":1796066469,
     "wof:name":"Axayopa",
     "wof:parent_id":102073731,
     "wof:placetype":"locality",

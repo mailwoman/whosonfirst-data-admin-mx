@@ -15,6 +15,12 @@
     "lbl:longitude":-103.487893,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":8.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101994337 name=Lerdo City language=eng privateuse=preferred: \"Lerdo (Ciudad Lerdo) is the neighbouring Durango city, a separate municipality seat, not G\u00f3mez Palacio.\"",
+            "property":"name:eng_x_preferred"
+        }
+    ],
     "mps:latitude":25.577274,
     "mps:longitude":-103.487893,
     "mz:hierarchy_label":1,
@@ -43,9 +49,6 @@
     ],
     "name:ell_x_preferred":[
         "\u0393\u03ba\u03cc\u03bc\u03b5\u03c2 \u03a0\u03b1\u03bb\u03ac\u03c3\u03b9\u03bf"
-    ],
-    "name:eng_x_preferred":[
-        "Lerdo City"
     ],
     "name:eng_x_variant":[
         "G\u00f3mez Palacio"
@@ -327,7 +330,7 @@
     "wof:lang":[
         "spa"
     ],
-    "wof:lastmodified":1690847867,
+    "wof:lastmodified":1796066469,
     "wof:name":"G\u00f3mez Palacio",
     "wof:parent_id":102075131,
     "wof:placetype":"locality",

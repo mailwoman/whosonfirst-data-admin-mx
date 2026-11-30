@@ -27,6 +27,12 @@
     "lbl:bbox":"-100.07945,23.46907,-100.03945,23.50907",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8761673992346: \"5db7571b-f6ff-42da-9be5-75a0e20e2240\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4022491
+        "gn:id":4022491,
+        "ovtr:id":"5db7571b-f6ff-42da-9be5-75a0e20e2240"
     },
     "wof:country":"MX",
     "wof:geomhash":"67fe6cf4c5f2f022106152785c1d64cb",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1260364241,
-    "wof:lastmodified":1566628894,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lagunita de Tabernas",
     "wof:parent_id":102078743,
     "wof:placetype":"locality",

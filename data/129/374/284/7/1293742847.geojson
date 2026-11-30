@@ -27,6 +27,12 @@
     "lbl:bbox":"-97.73969,17.10092,-97.69969,17.14092",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8428811514690: \"bae15c10-c64a-41b3-8558-0fe698629395\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8870609
+        "gn:id":8870609,
+        "ovtr:id":"bae15c10-c64a-41b3-8558-0fe698629395"
     },
     "wof:country":"MX",
     "wof:geomhash":"b788f15f8be6c4d5dc418adcab478340",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293742847,
-    "wof:lastmodified":1566622128,
+    "wof:lastmodified":1796066469,
     "wof:name":"Loma Nuhucua",
     "wof:parent_id":102076679,
     "wof:placetype":"locality",

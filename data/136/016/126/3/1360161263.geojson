@@ -27,6 +27,12 @@
     "lbl:bbox":"-100.21,17.846,-100.17,17.886",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8322559785231: \"ca50532b-2a67-4622-bd73-1d213c97abb4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8889802
+        "gn:id":8889802,
+        "ovtr:id":"ca50532b-2a67-4622-bd73-1d213c97abb4"
     },
     "wof:country":"MX",
     "wof:geomhash":"f25fdabffba5cd84520d00fb5e48e0fa",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1360161263,
-    "wof:lastmodified":1566631925,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aguacatitla",
     "wof:parent_id":102073911,
     "wof:placetype":"locality",

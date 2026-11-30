@@ -27,6 +27,12 @@
     "lbl:bbox":"-102.98277,22.74619,-102.94277,22.78619",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8838844749459: \"c6fa3d9f-3d1b-482a-acaa-91d16fcd0987\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3997699
+        "gn:id":3997699,
+        "ovtr:id":"c6fa3d9f-3d1b-482a-acaa-91d16fcd0987"
     },
     "wof:country":"MX",
     "wof:geomhash":"cda09697cc49aec25a33bb1f11ed9b43",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259742401,
-    "wof:lastmodified":1566638743,
+    "wof:lastmodified":1796066469,
     "wof:name":"Los Haros",
     "wof:parent_id":102075389,
     "wof:placetype":"locality",

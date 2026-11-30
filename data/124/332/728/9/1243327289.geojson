@@ -27,6 +27,12 @@
     "lbl:bbox":"-101.71204,19.33177,-101.67204,19.37177",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8372031608066: \"31749217-ff51-406e-8bf9-34345b65bbff\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4025405
+        "gn:id":4025405,
+        "ovtr:id":"31749217-ff51-406e-8bf9-34345b65bbff"
     },
     "wof:country":"MX",
     "wof:geomhash":"a8abc4b3e514bb18e5342667830deeb6",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1243327289,
-    "wof:lastmodified":1566635898,
+    "wof:lastmodified":1796066469,
     "wof:name":"Parahuen",
     "wof:parent_id":102074945,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.17296,16.69041,-99.13296,16.73041",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8398164817339: \"c489b9f8-d55e-405d-aab5-520351591fea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8906074
+        "gn:id":8906074,
+        "ovtr:id":"c489b9f8-d55e-405d-aab5-520351591fea"
     },
     "wof:country":"MX",
     "wof:geomhash":"b8904d7bff9562f1a9d1696cb2c0d440",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259759793,
-    "wof:lastmodified":1566638958,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Atrancadero",
     "wof:parent_id":102073839,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.96451,16.97051,-98.92451,17.01051",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8697195481572: \"5de70fe6-33e4-425f-bd04-fe97b7c0d3b8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8886321
+        "gn:id":8886321,
+        "ovtr:id":"5de70fe6-33e4-425f-bd04-fe97b7c0d3b8"
     },
     "wof:country":"MX",
     "wof:geomhash":"39bc83331cd5f5856e71a4646a0cea24",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1260369893,
-    "wof:lastmodified":1566628933,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Mesoncillo",
     "wof:parent_id":102073823,
     "wof:placetype":"locality",

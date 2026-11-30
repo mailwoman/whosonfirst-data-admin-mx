@@ -27,6 +27,12 @@
     "lbl:bbox":"-100.21385,18.59278,-100.17385,18.63278",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8331314334455: \"8e2b201c-54b4-4b5f-9c9d-e84bb97683bc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8870552
+        "gn:id":8870552,
+        "ovtr:id":"8e2b201c-54b4-4b5f-9c9d-e84bb97683bc"
     },
     "wof:country":"MX",
     "wof:geomhash":"00e9633ac5c98014383c742edb1bfcd9",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259949765,
-    "wof:lastmodified":1566638490,
+    "wof:lastmodified":1796066469,
     "wof:name":"Colonia Benito Juarez",
     "wof:parent_id":102074011,
     "wof:placetype":"locality",

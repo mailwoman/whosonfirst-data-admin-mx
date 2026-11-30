@@ -27,6 +27,12 @@
     "lbl:bbox":"-100.86222,23.29528,-100.82222,23.33528",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8280226922860: \"229400c5-e401-4bf7-89ab-4055119d548d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3974205
+        "gn:id":3974205,
+        "ovtr:id":"229400c5-e401-4bf7-89ab-4055119d548d"
     },
     "wof:country":"MX",
     "wof:geomhash":"dd12235916948a19838b21dde2992b79",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1327301761,
-    "wof:lastmodified":1566612837,
+    "wof:lastmodified":1796066469,
     "wof:name":"Santa Ines de la Obscura",
     "wof:parent_id":102077151,
     "wof:placetype":"locality",

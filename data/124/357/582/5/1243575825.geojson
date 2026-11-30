@@ -27,6 +27,12 @@
     "lbl:bbox":"-107.16317,28.76371,-107.12317,28.80371",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8052148305035: \"c5222c5a-ef84-4818-9a0e-41ced20b3fd4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8747211
+        "gn:id":8747211,
+        "ovtr:id":"c5222c5a-ef84-4818-9a0e-41ced20b3fd4"
     },
     "wof:country":"MX",
     "wof:geomhash":"ba7a4bf6667617f8978afeaa0eb71b54",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1243575825,
-    "wof:lastmodified":1566635753,
+    "wof:lastmodified":1796066469,
     "wof:name":"Campo Ciento Dieciocho",
     "wof:parent_id":102075281,
     "wof:placetype":"locality",

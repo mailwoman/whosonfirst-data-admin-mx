@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.41669,24.95655,-99.37669,24.99655",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8207175985702: \"8d2efeb0-72ad-4633-b9aa-353ed5ddc4a7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3791814
+        "gn:id":3791814,
+        "ovtr:id":"8d2efeb0-72ad-4633-b9aa-353ed5ddc4a7"
     },
     "wof:country":"MX",
     "wof:geomhash":"82691cd3deab85fa72918420b26a4273",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293554335,
-    "wof:lastmodified":1566620226,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dolores y San Julian",
     "wof:parent_id":102078727,
     "wof:placetype":"locality",

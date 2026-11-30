@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.34169,20.02277,-99.30169,20.06277",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8755919724705: \"2424ac99-4b73-43bf-b34c-b249d00991a6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3814138
+        "gn:id":3814138,
+        "ovtr:id":"2424ac99-4b73-43bf-b34c-b249d00991a6"
     },
     "wof:country":"MX",
     "wof:geomhash":"2862b3a0e9eec00dc599006462ecc7ee",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1209486553,
-    "wof:lastmodified":1566625850,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Pedro Alpuyeca",
     "wof:parent_id":85633293,
     "wof:placetype":"locality",

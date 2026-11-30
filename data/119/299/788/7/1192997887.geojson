@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.69128,17.83815,-98.65128,17.87815",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8036473716003: \"4625453b-26bc-44d3-84b1-743caa6bee6e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8870648
+        "gn:id":8870648,
+        "ovtr:id":"4625453b-26bc-44d3-84b1-743caa6bee6e"
     },
     "wof:country":"MX",
     "wof:geomhash":"f51ad253950f9c31a6319b5e40e2ba43",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1192997887,
-    "wof:lastmodified":1566628288,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zicatlan",
     "wof:parent_id":102073847,
     "wof:placetype":"locality",

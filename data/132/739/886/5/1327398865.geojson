@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.7088,25.26145,-99.6688,25.30145",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8423270571335: \"23839544-0e79-4902-bab2-8dd90fa68811\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3517152
+        "gn:id":3517152,
+        "ovtr:id":"23839544-0e79-4902-bab2-8dd90fa68811"
     },
     "wof:country":"MX",
     "wof:geomhash":"929234967b6fb039ad353d008a42bc93",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1327398865,
-    "wof:lastmodified":1566612756,
+    "wof:lastmodified":1796066469,
     "wof:name":"Santana Viejo",
     "wof:parent_id":102078767,
     "wof:placetype":"locality",

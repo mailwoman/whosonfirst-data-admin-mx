@@ -27,6 +27,12 @@
     "lbl:bbox":"-93.42444,16.70778,-93.38444,16.74778",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8446920409818: \"f71b39ed-8671-416b-9d53-8e75570e04b3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8864078
+        "gn:id":8864078,
+        "ovtr:id":"f71b39ed-8671-416b-9d53-8e75570e04b3"
     },
     "wof:country":"MX",
     "wof:geomhash":"837160b9499a05d2da24f642b81fe913",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1193271113,
-    "wof:lastmodified":1566628323,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ciudad Bonampak",
     "wof:parent_id":102075545,
     "wof:placetype":"locality",

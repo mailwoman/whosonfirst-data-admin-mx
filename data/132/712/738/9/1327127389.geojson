@@ -27,6 +27,12 @@
     "lbl:bbox":"-91.51806,16.11333,-91.47806,16.15333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8299393134540: \"5895f916-e72d-4ee8-9837-3875bcf41539\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8882253
+        "gn:id":8882253,
+        "ovtr:id":"5895f916-e72d-4ee8-9837-3875bcf41539"
     },
     "wof:country":"MX",
     "wof:geomhash":"92473a866c3b6e0b1cab8a001081b72f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1327127389,
-    "wof:lastmodified":1566613939,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nuevo Altamirano",
     "wof:parent_id":102075735,
     "wof:placetype":"locality",

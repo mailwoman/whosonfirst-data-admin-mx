@@ -27,6 +27,12 @@
     "lbl:bbox":"-97.1725,20.38306,-97.1325,20.42306",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8405526035204: \"bbace99e-4912-4f6b-8718-d4f621bbed74\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8724878
+        "gn:id":8724878,
+        "ovtr:id":"bbace99e-4912-4f6b-8718-d4f621bbed74"
     },
     "wof:country":"MX",
     "wof:geomhash":"51605fc2c8b318992f804b674bb52b15",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1193086483,
-    "wof:lastmodified":1566627799,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ricardo Flores Magon",
     "wof:parent_id":102077531,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-97.9939,20.91319,-97.9539,20.95319",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8537277954844: \"0a6c8075-5b64-40f7-a93f-745003f0fa80\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8742250
+        "gn:id":8742250,
+        "ovtr:id":"0a6c8075-5b64-40f7-a93f-745003f0fa80"
     },
     "wof:country":"MX",
     "wof:geomhash":"aec91ae3cb5362551215d8984d121c83",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310055047,
-    "wof:lastmodified":1566631192,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cuamixtepec",
     "wof:parent_id":102077507,
     "wof:placetype":"locality",

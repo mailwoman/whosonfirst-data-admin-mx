@@ -27,6 +27,12 @@
     "lbl:bbox":"-104.18139,19.29667,-104.14139,19.33667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8396871469526: \"2644ea04-a737-4f79-b48c-fcd205d58d38\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8874735
+        "gn:id":8874735,
+        "ovtr:id":"2644ea04-a737-4f79-b48c-fcd205d58d38"
     },
     "wof:country":"MX",
     "wof:geomhash":"8915d40fb40ceb6c75d446b7e9a15880",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242751247,
-    "wof:lastmodified":1566634883,
+    "wof:lastmodified":1796066469,
     "wof:name":"Plan de Mendez",
     "wof:parent_id":102074867,
     "wof:placetype":"locality",

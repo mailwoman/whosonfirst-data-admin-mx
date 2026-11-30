@@ -27,6 +27,12 @@
     "lbl:bbox":"-105.15187,25.76396,-105.11187,25.80396",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8721124201530: \"c3e2088d-ffbc-40b4-904a-6e8116562cb5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3986174
+        "gn:id":3986174,
+        "ovtr:id":"c3e2088d-ffbc-40b4-904a-6e8116562cb5"
     },
     "wof:country":"MX",
     "wof:geomhash":"51d14a965462d4105c7d1547e4a653fd",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1343439523,
-    "wof:lastmodified":1566619420,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Josedel Barranco",
     "wof:parent_id":102075167,
     "wof:placetype":"locality",

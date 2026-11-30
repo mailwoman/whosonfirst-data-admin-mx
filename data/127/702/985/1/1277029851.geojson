@@ -27,6 +27,12 @@
     "lbl:bbox":"-101.04879,22.19972,-101.00879,22.23972",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8361996377897: \"92c1f058-0555-4dc3-8bd2-f281b975ee5a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3973880
+        "gn:id":3973880,
+        "ovtr:id":"92c1f058-0555-4dc3-8bd2-f281b975ee5a"
     },
     "wof:country":"MX",
     "wof:geomhash":"9f8ea117e5cb5463c4ef1a8f496e3c59",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1277029851,
-    "wof:lastmodified":1566623993,
+    "wof:lastmodified":1796066469,
     "wof:name":"Monte Obscuro",
     "wof:parent_id":102077209,
     "wof:placetype":"locality",

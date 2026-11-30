@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.45361,19.95806,-99.41361,19.99806",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8369727617581: \"b76498dd-b9a8-47e2-89ee-755e0f4f7d14\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8868364
+        "gn:id":8868364,
+        "ovtr:id":"b76498dd-b9a8-47e2-89ee-755e0f4f7d14"
     },
     "wof:country":"MX",
     "wof:geomhash":"c4b4e7d5ec43decb544525e0eec8c99c",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1326609007,
-    "wof:lastmodified":1566613397,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Estancia 1ra. Seccion Santa Maria Magdalena",
     "wof:parent_id":102078623,
     "wof:placetype":"locality",

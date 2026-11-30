@@ -27,6 +27,12 @@
     "lbl:bbox":"-104.28416,23.1304,-104.24416,23.1704",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8543066680252: \"8bcc2074-7f8c-4160-b675-0f47defcd96f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3978187
+        "gn:id":3978187,
+        "ovtr:id":"8bcc2074-7f8c-4160-b675-0f47defcd96f"
     },
     "wof:country":"MX",
     "wof:geomhash":"2b6e3cd9e4af38a3fcbbed29bcc67786",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209704235,
-    "wof:lastmodified":1566625938,
+    "wof:lastmodified":1796066469,
     "wof:name":"Laguna el Chivo",
     "wof:parent_id":102075171,
     "wof:placetype":"locality",

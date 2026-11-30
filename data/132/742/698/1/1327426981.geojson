@@ -27,6 +27,12 @@
     "lbl:bbox":"-92.48701,17.03698,-92.44701,17.07698",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8179073531006: \"15a46919-4635-49f4-8504-6e9c81d04c6c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -72,7 +78,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9627660
+        "gn:id":9627660,
+        "ovtr:id":"15a46919-4635-49f4-8504-6e9c81d04c6c"
     },
     "wof:country":"MX",
     "wof:geomhash":"7fbb846b6e719ec3bf8919832ab5cd85",
@@ -86,7 +93,7 @@
         }
     ],
     "wof:id":1327426981,
-    "wof:lastmodified":1566615074,
+    "wof:lastmodified":1796066469,
     "wof:name":"Monte Cristo",
     "wof:parent_id":102075715,
     "wof:placetype":"locality",

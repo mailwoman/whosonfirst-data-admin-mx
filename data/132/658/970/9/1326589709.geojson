@@ -27,6 +27,12 @@
     "lbl:bbox":"-97.59649,21.29492,-97.55649,21.33492",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8325066852605: \"4d55c1ad-5de6-47bb-ac46-ebd22fd7681c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8728012
+        "gn:id":8728012,
+        "ovtr:id":"4d55c1ad-5de6-47bb-ac46-ebd22fd7681c"
     },
     "wof:country":"MX",
     "wof:geomhash":"91b22487e7204a15f40e60955b5dfcd0",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1326589709,
-    "wof:lastmodified":1566613459,
+    "wof:lastmodified":1796066469,
     "wof:name":"Xanacates",
     "wof:parent_id":102078667,
     "wof:placetype":"locality",

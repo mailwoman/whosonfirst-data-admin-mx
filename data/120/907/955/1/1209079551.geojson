@@ -27,6 +27,12 @@
     "lbl:bbox":"-103.00111,21.11631,-102.96111,21.15631",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8517031371433: \"f83dbc82-5f1c-4aac-87a7-803ee727d233\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -36,7 +42,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3977113
+        "gn:id":3977113,
+        "ovtr:id":"f83dbc82-5f1c-4aac-87a7-803ee727d233"
     },
     "wof:country":"MX",
     "wof:geomhash":"efa6840df44fcc602f23645be1f1a713",
@@ -47,7 +54,7 @@
         }
     ],
     "wof:id":1209079551,
-    "wof:lastmodified":1566625254,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huisquilco",
     "wof:parent_id":85633293,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-107.03389,25.72583,-106.99389,25.76583",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8463195515633: \"dd3e92df-c62e-4200-946e-f08d42fb6396\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8877066
+        "gn:id":8877066,
+        "ovtr:id":"dd3e92df-c62e-4200-946e-f08d42fb6396"
     },
     "wof:country":"MX",
     "wof:geomhash":"ded1e97b8e97eea0092e832cd6365228",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1209436607,
-    "wof:lastmodified":1566627509,
+    "wof:lastmodified":1796066469,
     "wof:name":"Santa Rosalia de Carrizal",
     "wof:parent_id":85633293,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-92.37628,14.63475,-92.33628,14.67475",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8142560162589: \"52286e81-4f43-4cfd-8c09-d29385b3dc7a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3816981
+        "gn:id":3816981,
+        "ovtr:id":"52286e81-4f43-4cfd-8c09-d29385b3dc7a"
     },
     "wof:country":"MX",
     "wof:geomhash":"77337c945b658d817cfdd60666a35a5f",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1226435549,
-    "wof:lastmodified":1566639289,
+    "wof:lastmodified":1796066469,
     "wof:name":"Barra de Cahoacan",
     "wof:parent_id":102075511,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.52455,24.89636,-98.48455,24.93636",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8288736696498: \"319e3c09-26ca-47ee-b667-aeea28b836ff\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3529576
+        "gn:id":3529576,
+        "ovtr:id":"319e3c09-26ca-47ee-b667-aeea28b836ff"
     },
     "wof:country":"MX",
     "wof:geomhash":"e48f70ac6f27c6b101d270f52c5d5ea2",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1326691265,
-    "wof:lastmodified":1566613363,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Huisache",
     "wof:parent_id":102078899,
     "wof:placetype":"locality",

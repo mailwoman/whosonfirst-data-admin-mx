@@ -27,6 +27,12 @@
     "lbl:bbox":"-88.49345,20.68071,-88.45345,20.72071",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8955889539417: \"25e6bd56-0384-4807-b4f0-473eda1614ee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3822452
+        "gn:id":3822452,
+        "ovtr:id":"25e6bd56-0384-4807-b4f0-473eda1614ee"
     },
     "wof:country":"MX",
     "wof:geomhash":"114339efc2799e72d83d9012d100126e",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226076389,
-    "wof:lastmodified":1566641749,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Francisco Grande",
     "wof:parent_id":102079121,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-100.2871,23.11962,-100.2471,23.15962",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8297200724427: \"4bf94d5c-ee7a-4300-b4da-c0e5172a72d3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3991840
+        "gn:id":3991840,
+        "ovtr:id":"4bf94d5c-ee7a-4300-b4da-c0e5172a72d3"
     },
     "wof:country":"MX",
     "wof:geomhash":"1fcc3046d61326554071b3c0349175af",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1277134315,
-    "wof:lastmodified":1566623800,
+    "wof:lastmodified":1796066469,
     "wof:name":"Presa del Pinto",
     "wof:parent_id":102077219,
     "wof:placetype":"locality",

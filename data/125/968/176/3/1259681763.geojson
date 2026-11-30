@@ -27,6 +27,12 @@
     "lbl:bbox":"-91.53238,16.0698,-91.49238,16.1098",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8258905657454: \"be91ca10-b5c9-4798-ad88-72ed90500e34\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3816422
+        "gn:id":3816422,
+        "ovtr:id":"be91ca10-b5c9-4798-ad88-72ed90500e34"
     },
     "wof:country":"MX",
     "wof:geomhash":"173f53a3c458839d2a9845ddfae810ad",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259681763,
-    "wof:lastmodified":1566638175,
+    "wof:lastmodified":1796066469,
     "wof:name":"Santa Martha",
     "wof:parent_id":102075499,
     "wof:placetype":"locality",

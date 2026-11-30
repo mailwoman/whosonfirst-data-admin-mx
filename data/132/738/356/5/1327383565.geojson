@@ -27,6 +27,12 @@
     "lbl:bbox":"-97.09563,20.38967,-97.05563,20.42967",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8678996125941: \"1786b938-a02d-4264-b439-ff591e272fdc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3824605
+        "gn:id":3824605,
+        "ovtr:id":"1786b938-a02d-4264-b439-ff591e272fdc"
     },
     "wof:country":"MX",
     "wof:geomhash":"5b510462a24f69faedc75a1d6026b23e",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1327383565,
-    "wof:lastmodified":1566612995,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Luz del Portugues",
     "wof:parent_id":102077531,
     "wof:placetype":"locality",

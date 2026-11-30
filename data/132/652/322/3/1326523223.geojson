@@ -26,6 +26,12 @@
     "lbl:bbox":"-93.55473,16.68786,-93.51473,16.72786",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8594267842208: \"4e0397f3-97df-452f-aad3-092447bc716e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11602838
+        "gn:id":11602838,
+        "ovtr:id":"4e0397f3-97df-452f-aad3-092447bc716e"
     },
     "wof:country":"MX",
     "wof:geomhash":"fc77545c6f96962d144d143ab5e958dc",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326523223,
-    "wof:lastmodified":1566614623,
+    "wof:lastmodified":1796066469,
     "wof:name":"Estrella de Guadalupe",
     "wof:parent_id":102075545,
     "wof:placetype":"locality",

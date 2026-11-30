@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.408,19.92325,-99.368,19.96325",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8544180147289: \"dce5bfa4-e28c-4a6b-8a6e-1732ce69e306\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3814488
+        "gn:id":3814488,
+        "ovtr:id":"dce5bfa4-e28c-4a6b-8a6e-1732ce69e306"
     },
     "wof:concordances_alt":{
         "gn:id":[
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1243143205,
-    "wof:lastmodified":1706240473,
+    "wof:lastmodified":1796066469,
     "wof:name":"Santa Ana Azcapotzaltongo",
     "wof:parent_id":102078623,
     "wof:placetype":"locality",

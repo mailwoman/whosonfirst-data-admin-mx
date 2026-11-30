@@ -27,6 +27,12 @@
     "lbl:bbox":"-107.89188,27.97018,-107.85188,28.01018",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8297328126668: \"ecfdc25c-8379-4622-a5ca-f35f2575c37a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8934176
+        "gn:id":8934176,
+        "ovtr:id":"ecfdc25c-8379-4622-a5ca-f35f2575c37a"
     },
     "wof:country":"MX",
     "wof:geomhash":"55d7cc0471338f926ce89dad4d7bc902",
@@ -48,7 +55,7 @@
         }
     ],
     "wof:id":1209306593,
-    "wof:lastmodified":1566625538,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gurichivo (Ejido Basogachi)",
     "wof:parent_id":85633293,
     "wof:placetype":"locality",

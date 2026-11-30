@@ -27,6 +27,12 @@
     "lbl:bbox":"-104.4733,23.07836,-104.4333,23.11836",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8015591223803: \"ef42cf5e-8fc3-4269-8c3d-b289d49c703b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8911933
+        "gn:id":8911933,
+        "ovtr:id":"ef42cf5e-8fc3-4269-8c3d-b289d49c703b"
     },
     "wof:country":"MX",
     "wof:geomhash":"95517859392edd25a32510908fb2fa80",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326618667,
-    "wof:lastmodified":1566613617,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Buenavista",
     "wof:parent_id":102075171,
     "wof:placetype":"locality",

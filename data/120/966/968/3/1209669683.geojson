@@ -27,6 +27,12 @@
     "lbl:bbox":"-109.9897,28.70285,-109.9497,28.74285",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8010329136634: \"30feefa2-7d68-4e5e-8aae-11e71dd0b7e7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3994797
+        "gn:id":3994797,
+        "ovtr:id":"30feefa2-7d68-4e5e-8aae-11e71dd0b7e7"
     },
     "wof:country":"MX",
     "wof:geomhash":"b27e96af5fef71e9a190b7db9bc05d05",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209669683,
-    "wof:lastmodified":1566626546,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Noria de Elisa",
     "wof:parent_id":85633293,
     "wof:placetype":"locality",

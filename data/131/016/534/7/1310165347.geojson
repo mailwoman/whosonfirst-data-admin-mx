@@ -27,6 +27,12 @@
     "lbl:bbox":"-97.10611,18.79056,-97.06611,18.83056",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8138234858868: \"ed0da0e2-9a49-4f54-9fb3-92cbebfc3757\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8864476
+        "gn:id":8864476,
+        "ovtr:id":"ed0da0e2-9a49-4f54-9fb3-92cbebfc3757"
     },
     "wof:country":"MX",
     "wof:geomhash":"684f27c4ee8176cdba43f63a28b88bd5",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310165347,
-    "wof:lastmodified":1566630632,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ejido de Rafael Delgado",
     "wof:parent_id":102077677,
     "wof:placetype":"locality",

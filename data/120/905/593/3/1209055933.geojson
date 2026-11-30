@@ -27,6 +27,12 @@
     "lbl:bbox":"-97.96889,21.95135,-97.92889,21.99135",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8577573981915: \"2281cbe3-7b9e-4871-a993-34ef3491a86c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3520928
+        "gn:id":3520928,
+        "ovtr:id":"2281cbe3-7b9e-4871-a993-34ef3491a86c"
     },
     "wof:country":"MX",
     "wof:geomhash":"0bf2cdb16ab3f3526a49121c96e8aa53",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209055933,
-    "wof:lastmodified":1566626883,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rancheria Quebrache",
     "wof:parent_id":85633293,
     "wof:placetype":"locality",

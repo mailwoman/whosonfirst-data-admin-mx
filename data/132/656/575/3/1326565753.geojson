@@ -27,6 +27,12 @@
     "lbl:bbox":"-89.50116,19.8519,-89.46116,19.8919",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8582253179697: \"c4ce9ab2-8ace-47af-8894-5f7b137e411c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3822654
+        "gn:id":3822654,
+        "ovtr:id":"c4ce9ab2-8ace-47af-8894-5f7b137e411c"
     },
     "wof:country":"MX",
     "wof:geomhash":"f6678cb47605e52c6f5b94c338fc7d6e",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1326565753,
-    "wof:lastmodified":1566613390,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chan Dzinup",
     "wof:parent_id":102079149,
     "wof:placetype":"locality",

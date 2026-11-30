@@ -14,6 +14,13 @@
     "lbl:longitude":-98.860288,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 8858089: \"San Buenaventura\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/8858089"
+        }
+    ],
     "mps:latitude":19.309369,
     "mps:longitude":-98.860288,
     "mz:hierarchy_label":1,
@@ -81,7 +88,9 @@
         102074143
     ],
     "wof:breaches":[],
-    "wof:concordances":{},
+    "wof:concordances":{
+        "gn:id":8858089
+    },
     "wof:country":"MX",
     "wof:geomhash":"922bddd10d76cda39883310761c9ada4",
     "wof:hierarchy":[
@@ -94,7 +103,7 @@
         }
     ],
     "wof:id":101992663,
-    "wof:lastmodified":1566632727,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Buenaventura",
     "wof:parent_id":102074143,
     "wof:placetype":"locality",

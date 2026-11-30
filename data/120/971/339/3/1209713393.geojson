@@ -27,6 +27,12 @@
     "lbl:bbox":"-92.79151,16.90653,-92.75151,16.94653",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8893622553413: \"d3087c82-8f39-4ae4-b209-b3f66f7ffe3e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8887306
+        "gn:id":8887306,
+        "ovtr:id":"d3087c82-8f39-4ae4-b209-b3f66f7ffe3e"
     },
     "wof:country":"MX",
     "wof:geomhash":"3e6b22380dd17051f6da767f216d86ea",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209713393,
-    "wof:lastmodified":1566626230,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oventic Chico",
     "wof:parent_id":102075739,
     "wof:placetype":"locality",

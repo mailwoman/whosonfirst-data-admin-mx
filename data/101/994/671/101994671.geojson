@@ -14,6 +14,12 @@
     "lbl:longitude":-92.723762,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8255202823531: \"a4ec50cc-e6e6-494d-9870-13b547523c82\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":15.873197,
     "mps:longitude":-92.723762,
     "mz:hierarchy_label":1,
@@ -42,7 +48,9 @@
         102075613
     ],
     "wof:breaches":[],
-    "wof:concordances":{},
+    "wof:concordances":{
+        "ovtr:id":"a4ec50cc-e6e6-494d-9870-13b547523c82"
+    },
     "wof:country":"MX",
     "wof:geomhash":"128bf05ad56ca38aa04ecfa6b93af88c",
     "wof:hierarchy":[
@@ -55,7 +63,7 @@
         }
     ],
     "wof:id":101994671,
-    "wof:lastmodified":1566632881,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jaltenango de la Paz (Angel Albino Corzo)",
     "wof:parent_id":102075613,
     "wof:placetype":"locality",

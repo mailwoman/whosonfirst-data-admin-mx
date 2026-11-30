@@ -27,6 +27,12 @@
     "lbl:bbox":"-100.17027,18.87587,-100.13027,18.91587",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8464102829111: \"a74b0089-ecd4-4f9c-b923-1d3084dd3eae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8907298
+        "gn:id":8907298,
+        "ovtr:id":"a74b0089-ecd4-4f9c-b923-1d3084dd3eae"
     },
     "wof:country":"MX",
     "wof:geomhash":"59aa049bb50930f38df40be77ada1007",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242659829,
-    "wof:lastmodified":1566636608,
+    "wof:lastmodified":1796066469,
     "wof:name":"Colonia Mexico Sesenta y Ocho",
     "wof:parent_id":102073947,
     "wof:placetype":"locality",

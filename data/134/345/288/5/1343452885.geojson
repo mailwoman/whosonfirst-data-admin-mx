@@ -27,6 +27,12 @@
     "lbl:bbox":"-108.26722,27.67,-108.22722,27.71",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8851059474730: \"1420bc52-b0df-41a1-9a34-99b256aeb6a1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4013591
+        "gn:id":4013591,
+        "ovtr:id":"1420bc52-b0df-41a1-9a34-99b256aeb6a1"
     },
     "wof:country":"MX",
     "wof:geomhash":"b0d60d0c7e72933d1b6b3d282b853b03",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343452885,
-    "wof:lastmodified":1566619051,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rocoroyvo",
     "wof:parent_id":102075261,
     "wof:placetype":"locality",

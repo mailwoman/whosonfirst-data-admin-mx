@@ -27,6 +27,12 @@
     "lbl:bbox":"-110.83492,30.58236,-110.79492,30.62236",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8706884616277: \"993b0fa0-a119-4788-888d-0da9eff15d3b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8699223
+        "gn:id":8699223,
+        "ovtr:id":"993b0fa0-a119-4788-888d-0da9eff15d3b"
     },
     "wof:country":"MX",
     "wof:geomhash":"6328729cfe6b1d10007f251fb83e5f10",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1243601891,
-    "wof:lastmodified":1566636014,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Caborquena",
     "wof:parent_id":102074385,
     "wof:placetype":"locality",

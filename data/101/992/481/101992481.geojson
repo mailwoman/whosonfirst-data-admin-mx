@@ -15,6 +15,12 @@
     "lbl:longitude":-99.305091,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":8.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101992481 name=Lista de munic\u00edpios do M\u00e9xico language=por privateuse=preferred: \"The row is the title of a Portuguese Wikipedia list article ('List of municipalities of Mexico'), not a place name.\"",
+            "property":"name:por_x_preferred"
+        }
+    ],
     "mps:latitude":19.624161,
     "mps:longitude":-99.305091,
     "mz:hierarchy_label":1,
@@ -79,9 +85,6 @@
     ],
     "name:pol_x_preferred":[
         "Ciudad Nicol\u00e1s Romero"
-    ],
-    "name:por_x_preferred":[
-        "Lista de munic\u00edpios do M\u00e9xico"
     ],
     "name:por_x_variant":[
         "Nicol\u00e1s Romero"
@@ -177,7 +180,7 @@
     "wof:lang":[
         "spa"
     ],
-    "wof:lastmodified":1690847787,
+    "wof:lastmodified":1796066469,
     "wof:name":"Villa Nicol\u00e1s Romero",
     "wof:parent_id":102074101,
     "wof:placetype":"locality",

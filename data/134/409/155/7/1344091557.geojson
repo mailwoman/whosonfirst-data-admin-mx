@@ -27,6 +27,12 @@
     "lbl:bbox":"-89.1661,21.02218,-89.1261,21.06218",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8632165271733: \"e265d6ce-8d94-47c5-8253-78807f33a884\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3520069
+        "gn:id":3520069,
+        "ovtr:id":"e265d6ce-8d94-47c5-8253-78807f33a884"
     },
     "wof:country":"MX",
     "wof:geomhash":"1b8ad41d071f4f501f76cda9d153a5db",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1344091557,
-    "wof:lastmodified":1566617574,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sanlahtah",
     "wof:parent_id":102079151,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-106.04397,25.12248,-106.00397,25.16248",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8987617177579: \"16815e55-b944-402a-981b-4fc5d714fe1c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8905027
+        "gn:id":8905027,
+        "ovtr:id":"16815e55-b944-402a-981b-4fc5d714fe1c"
     },
     "wof:country":"MX",
     "wof:geomhash":"22ef6fc60bcbad05146f6d5eef425a02",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310193411,
-    "wof:lastmodified":1566630910,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Cebollin",
     "wof:parent_id":102075141,
     "wof:placetype":"locality",

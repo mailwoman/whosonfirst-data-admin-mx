@@ -27,6 +27,12 @@
     "lbl:bbox":"-107.40917,24.59,-107.36917,24.63",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8769882791078: \"4977775d-b9db-4eba-9e29-cfa1de7a9f23\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8860977
+        "gn:id":8860977,
+        "ovtr:id":"4977775d-b9db-4eba-9e29-cfa1de7a9f23"
     },
     "wof:country":"MX",
     "wof:geomhash":"1ff910f55075d45c2af6c50acd615170",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293940451,
-    "wof:lastmodified":1566621427,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nuevo Centro de Poblacion Ejidal el 30",
     "wof:parent_id":102074307,
     "wof:placetype":"locality",

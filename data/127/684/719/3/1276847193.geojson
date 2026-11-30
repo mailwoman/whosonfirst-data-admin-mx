@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.83288,16.96188,-99.79288,17.00188",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8957993597321: \"60001cbf-1854-4ebe-8bc2-3219a5d3d68a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3821717
+        "gn:id":3821717,
+        "ovtr:id":"60001cbf-1854-4ebe-8bc2-3219a5d3d68a"
     },
     "wof:country":"MX",
     "wof:geomhash":"cee4363eb1e33d00bfb7720eaac561e6",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276847193,
-    "wof:lastmodified":1566624492,
+    "wof:lastmodified":1796066469,
     "wof:name":"Paso de Texca",
     "wof:parent_id":102073945,
     "wof:placetype":"locality",

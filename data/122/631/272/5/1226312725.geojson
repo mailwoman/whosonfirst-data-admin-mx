@@ -27,6 +27,12 @@
     "lbl:bbox":"-100.33931,18.80483,-100.29931,18.84483",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8381885072566: \"7c48d10c-eb7f-47f9-b08f-57f2925091b4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9521274
+        "gn:id":9521274,
+        "ovtr:id":"7c48d10c-eb7f-47f9-b08f-57f2925091b4"
     },
     "wof:country":"MX",
     "wof:geomhash":"78badaab2980f7cc8bb501ac013fec0e",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226312725,
-    "wof:lastmodified":1566641777,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cerro de los Elizalde",
     "wof:parent_id":102073947,
     "wof:placetype":"locality",

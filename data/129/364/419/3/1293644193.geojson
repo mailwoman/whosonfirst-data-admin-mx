@@ -27,6 +27,12 @@
     "lbl:bbox":"-107.6492,25.45308,-107.6092,25.49308",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8811459716803: \"3735da9d-b4fa-46b8-878a-948977196ba2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3983001
+        "gn:id":3983001,
+        "ovtr:id":"3735da9d-b4fa-46b8-878a-948977196ba2"
     },
     "wof:country":"MX",
     "wof:geomhash":"d80e5a2c99d0efcdc5315a875ce3ae00",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293644193,
-    "wof:lastmodified":1566620286,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sitio de Enmedio",
     "wof:parent_id":102074335,
     "wof:placetype":"locality",

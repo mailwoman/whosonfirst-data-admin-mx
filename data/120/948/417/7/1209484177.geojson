@@ -27,6 +27,12 @@
     "lbl:bbox":"-97.03237,19.26863,-96.99237,19.30863",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8522020786768: \"e26ba09b-fffc-41c8-a306-4e9adc31bc0e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3818791
+        "gn:id":3818791,
+        "ovtr:id":"e26ba09b-fffc-41c8-a306-4e9adc31bc0e"
     },
     "wof:country":"MX",
     "wof:geomhash":"52266a32f22dfd7006ac63c47d44230c",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209484177,
-    "wof:lastmodified":1566625842,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jesus Maria Comalapan",
     "wof:parent_id":85633293,
     "wof:placetype":"locality",

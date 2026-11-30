@@ -16,6 +16,12 @@
     "lbl:longitude":-88.569149,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8075464697739: \"63d9fb87-df74-4c7b-8e23-937e2bbd8fcb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":18.512493,
     "mps:longitude":-88.569149,
     "mz:hierarchy_label":1,
@@ -71,6 +77,7 @@
     "wof:concordances":{
         "gn:id":3516699,
         "gp:id":55892117,
+        "ovtr:id":"63d9fb87-df74-4c7b-8e23-937e2bbd8fcb",
         "wd:id":"Q4417849"
     },
     "wof:country":"MX",
@@ -85,7 +92,7 @@
         }
     ],
     "wof:id":102001475,
-    "wof:lastmodified":1690846982,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sergio Butr\u00f3n Casas",
     "wof:parent_id":102079235,
     "wof:placetype":"locality",

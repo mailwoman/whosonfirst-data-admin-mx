@@ -27,6 +27,12 @@
     "lbl:bbox":"-97.05333,19.86173,-97.01333,19.90173",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8100253251983: \"a5767e29-59ae-48a9-af1c-b772a2b1b868\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3824703
+        "gn:id":3824703,
+        "ovtr:id":"a5767e29-59ae-48a9-af1c-b772a2b1b868"
     },
     "wof:country":"MX",
     "wof:geomhash":"3e9d6a84733cc84b7454dcb830a41ad2",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293538989,
-    "wof:lastmodified":1566620037,
+    "wof:lastmodified":1796066469,
     "wof:name":"Equimite",
     "wof:parent_id":102077435,
     "wof:placetype":"locality",

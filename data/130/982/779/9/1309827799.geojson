@@ -27,6 +27,12 @@
     "lbl:bbox":"-106.97212,25.97819,-106.93212,26.01819",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8563020821604: \"6cfb1833-b9b1-45e2-bfb8-a786135e6f4a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3974891
+        "gn:id":3974891,
+        "ovtr:id":"6cfb1833-b9b1-45e2-bfb8-a786135e6f4a"
     },
     "wof:country":"MX",
     "wof:geomhash":"ee51841533ea172fbf97cfbe31760248",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1309827799,
-    "wof:lastmodified":1566633356,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mesa de la Cruz",
     "wof:parent_id":102075263,
     "wof:placetype":"locality",

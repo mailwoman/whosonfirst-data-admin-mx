@@ -27,6 +27,12 @@
     "lbl:bbox":"-97.93474,20.85757,-97.89474,20.89757",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8251131182745: \"46ce8e0e-a923-49c3-a759-79f01ed3b663\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8742270
+        "gn:id":8742270,
+        "ovtr:id":"46ce8e0e-a923-49c3-a759-79f01ed3b663"
     },
     "wof:country":"MX",
     "wof:geomhash":"f5439af9ff0e1de8040b7e24939cb0b7",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226091333,
-    "wof:lastmodified":1566641825,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Laguna Lomas de Vinazco",
     "wof:parent_id":102077729,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-107.47937,28.36632,-107.43937,28.40632",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8572074489181: \"c77e7f1a-96d3-49d2-ae0d-0b10bd61d2fc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3981372
+        "gn:id":3981372,
+        "ovtr:id":"c77e7f1a-96d3-49d2-ae0d-0b10bd61d2fc"
     },
     "wof:country":"MX",
     "wof:geomhash":"6a32bb98b0b2de6e1ee4e6afab56317a",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1326928025,
-    "wof:lastmodified":1566613581,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tonachic",
     "wof:parent_id":102075333,
     "wof:placetype":"locality",

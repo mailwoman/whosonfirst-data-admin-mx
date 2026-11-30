@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.61692,20.1278,-99.57692,20.1678",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8022855783101: \"f1cc7480-53b6-4bf4-b764-2cd223cad8e9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3533423
+        "gn:id":3533423,
+        "ovtr:id":"f1cc7480-53b6-4bf4-b764-2cd223cad8e9"
     },
     "wof:country":"MX",
     "wof:geomhash":"bc6df41572c223a8100dcaad8a70789a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209488047,
-    "wof:lastmodified":1566625825,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Juan Acasuchitlan",
     "wof:parent_id":85633293,
     "wof:placetype":"locality",

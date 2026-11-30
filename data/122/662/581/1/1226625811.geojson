@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.242,16.98617,-98.202,17.02617",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8482916057684: \"00ce64c6-d4ab-4c7a-b0ad-2ad71a14bd75\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8862434
+        "gn:id":8862434,
+        "ovtr:id":"00ce64c6-d4ab-4c7a-b0ad-2ad71a14bd75"
     },
     "wof:country":"MX",
     "wof:geomhash":"0b9ecb954902ca9577960222f4e61f45",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226625811,
-    "wof:lastmodified":1566641598,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yoloxochitl (Santiago Yoloxochitl)",
     "wof:parent_id":102073881,
     "wof:placetype":"locality",

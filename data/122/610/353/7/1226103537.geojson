@@ -27,6 +27,12 @@
     "lbl:bbox":"-92.59283,18.37278,-92.55283,18.41278",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8106986608284: \"78c80ea0-9825-434a-9762-f224da6d700b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3802157
+        "gn:id":3802157,
+        "ovtr:id":"78c80ea0-9825-434a-9762-f224da6d700b"
     },
     "wof:country":"MX",
     "wof:geomhash":"a4a708b56011d2bbd76a54c238126a43",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226103537,
-    "wof:lastmodified":1566639331,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rivera Alta Tercera Seccion",
     "wof:parent_id":102075793,
     "wof:placetype":"locality",

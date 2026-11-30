@@ -27,6 +27,12 @@
     "lbl:bbox":"-107.97116,25.42785,-107.93116,25.46785",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8200265895411: \"e87e2312-b390-4913-98e6-561579a5528c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3995673
+        "gn:id":3995673,
+        "ovtr:id":"e87e2312-b390-4913-98e6-561579a5528c"
     },
     "wof:country":"MX",
     "wof:geomhash":"9e940ae02baee191f700c623135deb99",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1360139741,
-    "wof:lastmodified":1566631591,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mocatita de Abajo",
     "wof:parent_id":102074317,
     "wof:placetype":"locality",

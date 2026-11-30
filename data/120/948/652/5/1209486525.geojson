@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.03993,21.16042,-98.99993,21.20042",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8204026245754: \"f5ca5571-f822-4522-86f7-32985bfc3d1d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3525862
+        "gn:id":3525862,
+        "ovtr:id":"f5ca5571-f822-4522-86f7-32985bfc3d1d"
     },
     "wof:country":"MX",
     "wof:geomhash":"84542a53181eae3d39cb28d1152c7c8b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209486525,
-    "wof:lastmodified":1566625851,
+    "wof:lastmodified":1796066469,
     "wof:name":"Escondida de lo Verde",
     "wof:parent_id":85633293,
     "wof:placetype":"locality",

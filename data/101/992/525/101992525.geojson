@@ -14,6 +14,13 @@
     "lbl:longitude":-99.628486,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 8858104: \"San Jorge Pueblo Nuevo\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/8858104"
+        }
+    ],
     "mps:latitude":19.250693,
     "mps:longitude":-99.628486,
     "mz:hierarchy_label":1,
@@ -42,7 +49,9 @@
         102074113
     ],
     "wof:breaches":[],
-    "wof:concordances":{},
+    "wof:concordances":{
+        "gn:id":8858104
+    },
     "wof:country":"MX",
     "wof:geomhash":"4939301287a235818e97a337175b0bfc",
     "wof:hierarchy":[
@@ -55,7 +64,7 @@
         }
     ],
     "wof:id":101992525,
-    "wof:lastmodified":1566632739,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Jorge Pueblo Nuevo",
     "wof:parent_id":102074113,
     "wof:placetype":"locality",

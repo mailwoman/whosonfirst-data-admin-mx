@@ -28,6 +28,12 @@
     "lbl:bbox":"-93.82056,16.11222,-93.78056,16.15222",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8525304572104: \"ac915272-d205-4aa6-a73e-2dc81023a67c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3519261
+        "gn:id":3519261,
+        "ovtr:id":"ac915272-d205-4aa6-a73e-2dc81023a67c"
     },
     "wof:country":"MX",
     "wof:geomhash":"7297d861c2d000663921794235d359a6",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1260073317,
-    "wof:lastmodified":1566628835,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Francisco el Ocatal",
     "wof:parent_id":102075529,
     "wof:placetype":"locality",

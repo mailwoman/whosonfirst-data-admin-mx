@@ -27,6 +27,12 @@
     "lbl:bbox":"-102.78342,18.97306,-102.74342,19.01306",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8745919228668: \"5a7355de-a882-42e6-82d8-410eb2995f5a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4025946
+        "gn:id":4025946,
+        "ovtr:id":"5a7355de-a882-42e6-82d8-410eb2995f5a"
     },
     "wof:country":"MX",
     "wof:geomhash":"36ba09592ec278621c753279ecb58ee5",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1309782319,
-    "wof:lastmodified":1566633286,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Bocanda",
     "wof:parent_id":102074915,
     "wof:placetype":"locality",

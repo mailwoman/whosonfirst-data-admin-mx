@@ -27,6 +27,12 @@
     "lbl:bbox":"-106.99542,27.11145,-106.95542,27.15145",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8931272830827: \"8610ae5f-d540-4f29-ba86-a51acd7ca18b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4017314
+        "gn:id":4017314,
+        "ovtr:id":"8610ae5f-d540-4f29-ba86-a51acd7ca18b"
     },
     "wof:country":"MX",
     "wof:geomhash":"a02bc518848a98c30108d6570bafd184",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293485147,
-    "wof:lastmodified":1566620591,
+    "wof:lastmodified":1796066469,
     "wof:name":"Batagueachi",
     "wof:parent_id":102075331,
     "wof:placetype":"locality",

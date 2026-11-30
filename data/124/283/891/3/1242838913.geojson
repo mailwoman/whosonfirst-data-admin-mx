@@ -27,6 +27,12 @@
     "lbl:bbox":"-97.16583,17.43778,-97.12583,17.47778",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8980122895618: \"c1b191f3-1765-439e-a8be-919e68dffdfe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8883104
+        "gn:id":8883104,
+        "ovtr:id":"c1b191f3-1765-439e-a8be-919e68dffdfe"
     },
     "wof:country":"MX",
     "wof:geomhash":"a1754c8eedf84f559612cf6945d152fb",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242838913,
-    "wof:lastmodified":1566636295,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Miguel Adequez (Adeques)",
     "wof:parent_id":102077057,
     "wof:placetype":"locality",

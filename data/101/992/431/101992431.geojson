@@ -14,6 +14,12 @@
     "lbl:longitude":-100.297578,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8329462850663: \"1b92ea25-98c7-4a08-9949-3800993296ec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":19.119404,
     "mps:longitude":-100.297578,
     "mz:hierarchy_label":1,
@@ -111,6 +117,7 @@
     "wof:concordances":{
         "gn:id":4026559,
         "gp:id":55895795,
+        "ovtr:id":"1b92ea25-98c7-4a08-9949-3800993296ec",
         "wd:id":"Q3308560",
         "wk:page":"Otzoloapan"
     },
@@ -126,7 +133,7 @@
         }
     ],
     "wof:id":101992431,
-    "wof:lastmodified":1690847770,
+    "wof:lastmodified":1796066469,
     "wof:name":"Otzoloapan",
     "wof:parent_id":102074091,
     "wof:placetype":"locality",

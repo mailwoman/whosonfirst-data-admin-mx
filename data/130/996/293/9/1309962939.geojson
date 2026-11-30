@@ -27,6 +27,12 @@
     "lbl:bbox":"-107.26444,24.66556,-107.22444,24.70556",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8800751742778: \"87e93ef3-328c-4c9f-9f1a-3ee0907184a3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8869536
+        "gn:id":8869536,
+        "ovtr:id":"87e93ef3-328c-4c9f-9f1a-3ee0907184a3"
     },
     "wof:country":"MX",
     "wof:geomhash":"995d855f299ee6bb0411c274b94623bf",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1309962939,
-    "wof:lastmodified":1566632977,
+    "wof:lastmodified":1796066469,
     "wof:name":"Salate de los Tapias",
     "wof:parent_id":102074307,
     "wof:placetype":"locality",

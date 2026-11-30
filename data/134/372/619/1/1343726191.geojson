@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.45989,19.27758,-98.41989,19.31758",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8723594585672: \"1edeb335-e80c-4747-a9b3-074413fce8ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8879501
+        "gn:id":8879501,
+        "ovtr:id":"1edeb335-e80c-4747-a9b3-074413fce8ad"
     },
     "wof:country":"MX",
     "wof:geomhash":"87cf65e43dd8f02bd4dbcc16efb32381",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343726191,
-    "wof:lastmodified":1566619326,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Cristobal Tepatlaxco",
     "wof:parent_id":102078275,
     "wof:placetype":"locality",

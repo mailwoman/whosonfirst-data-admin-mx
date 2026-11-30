@@ -26,6 +26,12 @@
     "lbl:bbox":"-98.2686,20.8561,-98.2286,20.8961",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8271890071443: \"aba20180-c5c0-41bc-95eb-db0aa8203485\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8722622
+        "gn:id":8722622,
+        "ovtr:id":"aba20180-c5c0-41bc-95eb-db0aa8203485"
     },
     "wof:country":"MX",
     "wof:geomhash":"a8d94749771b208eed67e8b98be60057",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343340659,
-    "wof:lastmodified":1566618573,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huiloapan",
     "wof:parent_id":102077441,
     "wof:placetype":"locality",

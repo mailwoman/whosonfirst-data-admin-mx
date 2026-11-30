@@ -27,6 +27,12 @@
     "lbl:bbox":"-107.25463,25.81186,-107.21463,25.85186",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8530918416506: \"4aead261-9ad5-4539-be4a-8ccd24992c34\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8885221
+        "gn:id":8885221,
+        "ovtr:id":"4aead261-9ad5-4539-be4a-8ccd24992c34"
     },
     "wof:country":"MX",
     "wof:geomhash":"5f9ef2e67af2bc7477f0d0ad86eb4107",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1193104851,
-    "wof:lastmodified":1566628405,
+    "wof:lastmodified":1796066469,
     "wof:name":"Limon de los Aguirre",
     "wof:parent_id":102074335,
     "wof:placetype":"locality",

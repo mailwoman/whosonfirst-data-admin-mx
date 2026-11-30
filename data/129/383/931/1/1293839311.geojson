@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.75472,21.33861,-98.71472,21.37861",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8819446713985: \"8101cc07-37f0-460c-8fb2-db582191a376\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8860591
+        "gn:id":8860591,
+        "ovtr:id":"8101cc07-37f0-460c-8fb2-db582191a376"
     },
     "wof:country":"MX",
     "wof:geomhash":"64226f69a2cda83fc2a920f7a31ee999",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293839311,
-    "wof:lastmodified":1566620471,
+    "wof:lastmodified":1796066469,
     "wof:name":"Xochicuatla",
     "wof:parent_id":102077171,
     "wof:placetype":"locality",

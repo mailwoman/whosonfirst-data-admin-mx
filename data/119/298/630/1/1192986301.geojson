@@ -27,6 +27,12 @@
     "lbl:bbox":"-100.37833,21.87972,-100.33833,21.91972",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8432315238990: \"d1cc9d96-9239-4edb-b1ad-90eda1f92297\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3973607
+        "gn:id":3973607,
+        "ovtr:id":"d1cc9d96-9239-4edb-b1ad-90eda1f92297"
     },
     "wof:country":"MX",
     "wof:geomhash":"182ee18b7349ddb1f337591e06d144ce",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1192986301,
-    "wof:lastmodified":1566628165,
+    "wof:lastmodified":1796066469,
     "wof:name":"Joya del Durazno",
     "wof:parent_id":102077203,
     "wof:placetype":"locality",

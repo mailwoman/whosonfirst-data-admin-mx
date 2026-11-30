@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.32859,18.07875,-99.28859,18.11875",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8878375057867: \"c17bd2d9-496c-4977-ada7-63c6fa4ada68\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3821558
+        "gn:id":3821558,
+        "ovtr:id":"c17bd2d9-496c-4977-ada7-63c6fa4ada68"
     },
     "wof:country":"MX",
     "wof:geomhash":"5a8bf67c09ed97d7a798bcdfaf5e1c7a",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1209201027,
-    "wof:lastmodified":1566627002,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tecuacuilco",
     "wof:parent_id":85633293,
     "wof:placetype":"locality",

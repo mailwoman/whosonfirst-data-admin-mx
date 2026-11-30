@@ -27,6 +27,12 @@
     "lbl:bbox":"-88.58482,20.5525,-88.54482,20.5925",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8765351810765: \"7277389f-c079-4b67-accd-c42c1c6ae355\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3822533
+        "gn:id":3822533,
+        "ovtr:id":"7277389f-c079-4b67-accd-c42c1c6ae355"
     },
     "wof:country":"MX",
     "wof:geomhash":"0a606ccace17a42e44e5452c29957065",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1209138997,
-    "wof:lastmodified":1566626355,
+    "wof:lastmodified":1796066469,
     "wof:name":"Xcocail",
     "wof:parent_id":85633293,
     "wof:placetype":"locality",

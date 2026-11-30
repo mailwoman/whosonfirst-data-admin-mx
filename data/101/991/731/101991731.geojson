@@ -14,6 +14,12 @@
     "lbl:longitude":-98.959881,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8527570106996: \"ab4f2421-c474-46d2-892a-704fe97b223d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":19.602,
     "mps:longitude":-98.959881,
     "mz:hierarchy_label":1,
@@ -42,7 +48,9 @@
         102074021
     ],
     "wof:breaches":[],
-    "wof:concordances":{},
+    "wof:concordances":{
+        "ovtr:id":"ab4f2421-c474-46d2-892a-704fe97b223d"
+    },
     "wof:country":"MX",
     "wof:geomhash":"2a0dddd74f37e32792c2e1d4a8987eb1",
     "wof:hierarchy":[
@@ -55,7 +63,7 @@
         }
     ],
     "wof:id":101991731,
-    "wof:lastmodified":1566632299,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ejido de Tequisistl\u00e1n Primero",
     "wof:parent_id":102074021,
     "wof:placetype":"locality",

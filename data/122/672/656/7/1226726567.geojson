@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.668,17.84703,-98.628,17.88703",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8009015688959: \"6928b976-fd16-4aa2-a227-3d10a1993f7a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8892777
+        "gn:id":8892777,
+        "ovtr:id":"6928b976-fd16-4aa2-a227-3d10a1993f7a"
     },
     "wof:country":"MX",
     "wof:geomhash":"11c286f22da5d9168c99612f62349bb0",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226726567,
-    "wof:lastmodified":1566639168,
+    "wof:lastmodified":1796066469,
     "wof:name":"Viacrucis",
     "wof:parent_id":102073847,
     "wof:placetype":"locality",

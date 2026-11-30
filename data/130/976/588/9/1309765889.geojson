@@ -27,6 +27,12 @@
     "lbl:bbox":"-95.14778,18.3825,-95.10778,18.4225",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8178302510852: \"0328f623-865e-4ed5-a41c-163c83061c28\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8912809
+        "gn:id":8912809,
+        "ovtr:id":"0328f623-865e-4ed5-a41c-163c83061c28"
     },
     "wof:country":"MX",
     "wof:geomhash":"33e13d7fddc5a4f0aa418dbd97d832ec",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1309765889,
-    "wof:lastmodified":1566633384,
+    "wof:lastmodified":1796066469,
     "wof:name":"Excuinapan",
     "wof:parent_id":102077453,
     "wof:placetype":"locality",

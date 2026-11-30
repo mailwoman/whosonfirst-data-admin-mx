@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.69222,20.44667,-98.65222,20.48667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8292033525265: \"ea885273-6c60-4b03-98bf-3323a60647cf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3813927
+        "gn:id":3813927,
+        "ovtr:id":"ea885273-6c60-4b03-98bf-3323a60647cf"
     },
     "wof:country":"MX",
     "wof:geomhash":"2f66effc4ee9be849d754f985d48da0a",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1326813949,
-    "wof:lastmodified":1566613126,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cacalome (Acalome)",
     "wof:parent_id":102078591,
     "wof:placetype":"locality",

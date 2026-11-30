@@ -27,6 +27,12 @@
     "lbl:bbox":"-97.7927,23.03072,-97.7527,23.07072",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8567531431172: \"2279fa0d-209f-409a-bf0d-49cc4ed53233\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3532384
+        "gn:id":3532384,
+        "ovtr:id":"2279fa0d-209f-409a-bf0d-49cc4ed53233"
     },
     "wof:country":"MX",
     "wof:geomhash":"0be80e1ecef47ba06e556b7008c2620f",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1243314263,
-    "wof:lastmodified":1566634396,
+    "wof:lastmodified":1796066469,
     "wof:name":"Barra el Tordo",
     "wof:parent_id":102078895,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-92.17095,17.04966,-92.13095,17.08966",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8128319504907: \"371e9af4-9565-49e2-8d4d-60e51ea4b205\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3815696
+        "gn:id":3815696,
+        "ovtr:id":"371e9af4-9565-49e2-8d4d-60e51ea4b205"
     },
     "wof:country":"MX",
     "wof:geomhash":"3f0046516ede466105325427e498d5c6",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1310494745,
-    "wof:lastmodified":1566629835,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lamaltza",
     "wof:parent_id":102075577,
     "wof:placetype":"locality",

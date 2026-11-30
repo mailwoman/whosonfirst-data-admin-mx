@@ -27,6 +27,12 @@
     "lbl:bbox":"-92.19293,16.90101,-92.15293,16.94101",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8272537183537: \"6c5631cd-ed9b-487a-aff0-5e5a3f93c521\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3816229
+        "gn:id":3816229,
+        "ovtr:id":"6c5631cd-ed9b-487a-aff0-5e5a3f93c521"
     },
     "wof:country":"MX",
     "wof:geomhash":"a6c7de8fed468c217f8af2edeee83153",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259476375,
-    "wof:lastmodified":1566637957,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ucumilja",
     "wof:parent_id":102075509,
     "wof:placetype":"locality",

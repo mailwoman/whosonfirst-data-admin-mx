@@ -27,6 +27,12 @@
     "lbl:bbox":"-100.11321,23.82847,-100.07321,23.86847",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8012180851163: \"9962ded4-969f-4421-bb21-2252d4d48da2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4022536
+        "gn:id":4022536,
+        "ovtr:id":"9962ded4-969f-4421-bb21-2252d4d48da2"
     },
     "wof:country":"MX",
     "wof:geomhash":"2b03b72d23147f91ef93c6ff03f8fe69",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1242947549,
-    "wof:lastmodified":1566635073,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Union y el Cardonal",
     "wof:parent_id":102078773,
     "wof:placetype":"locality",

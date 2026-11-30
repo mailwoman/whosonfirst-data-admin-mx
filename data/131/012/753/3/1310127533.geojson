@@ -27,6 +27,12 @@
     "lbl:bbox":"-108.08261,27.61803,-108.04261,27.65803",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8364619759709: \"f1cf7330-3832-4565-ac1c-b9fd91fbc451\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3994520
+        "gn:id":3994520,
+        "ovtr:id":"f1cf7330-3832-4565-ac1c-b9fd91fbc451"
     },
     "wof:country":"MX",
     "wof:geomhash":"29022a1a8efaffb4b74377d60dc3188e",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1310127533,
-    "wof:lastmodified":1566629608,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ocoviachic",
     "wof:parent_id":102075249,
     "wof:placetype":"locality",

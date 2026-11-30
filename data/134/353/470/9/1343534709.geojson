@@ -27,6 +27,12 @@
     "lbl:bbox":"-103.51695,19.14494,-103.47695,19.18494",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8521753413639: \"968ecc04-9cce-4e5b-b056-9f854cb5b0fb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3976990
+        "gn:id":3976990,
+        "ovtr:id":"968ecc04-9cce-4e5b-b056-9f854cb5b0fb"
     },
     "wof:country":"MX",
     "wof:geomhash":"d2696c5855d6e78294331db9b2eae5ec",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343534709,
-    "wof:lastmodified":1566616639,
+    "wof:lastmodified":1796066469,
     "wof:name":"Crucero el Naranjo",
     "wof:parent_id":102074849,
     "wof:placetype":"locality",

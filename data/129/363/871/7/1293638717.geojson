@@ -27,6 +27,12 @@
     "lbl:bbox":"-97.13361,19.06806,-97.09361,19.10806",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8375770818351: \"31daa971-44a9-40eb-b6a0-33e729ef38c1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8869004
+        "gn:id":8869004,
+        "ovtr:id":"31daa971-44a9-40eb-b6a0-33e729ef38c1"
     },
     "wof:country":"MX",
     "wof:geomhash":"9cae059dc21437eb8bd89b30c7c0d2fb",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293638717,
-    "wof:lastmodified":1566620255,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Ventana (La Huistla)",
     "wof:parent_id":102077401,
     "wof:placetype":"locality",

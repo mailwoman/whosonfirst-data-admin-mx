@@ -27,6 +27,12 @@
     "lbl:bbox":"-105.1084,21.73329,-105.0684,21.77329",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8492078759486: \"14c81c4b-de6a-4f68-8f86-2e48a9d5df80\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3999831
+        "gn:id":3999831,
+        "ovtr:id":"14c81c4b-de6a-4f68-8f86-2e48a9d5df80"
     },
     "wof:country":"MX",
     "wof:geomhash":"f343f83d9da39bffae15bcd4d9c53a23",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243033737,
-    "wof:lastmodified":1566635800,
+    "wof:lastmodified":1796066469,
     "wof:name":"Las Higueras",
     "wof:parent_id":102074587,
     "wof:placetype":"locality",

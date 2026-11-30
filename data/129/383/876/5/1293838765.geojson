@@ -27,6 +27,12 @@
     "lbl:bbox":"-108.01718,25.44705,-107.97718,25.48705",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8484216349130: \"e9ea5066-ddf4-4cdc-8665-d9139a8b03a5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3992139
+        "gn:id":3992139,
+        "ovtr:id":"e9ea5066-ddf4-4cdc-8665-d9139a8b03a5"
     },
     "wof:country":"MX",
     "wof:geomhash":"597cd22d1054f8de7af3ed0341807723",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293838765,
-    "wof:lastmodified":1566620500,
+    "wof:lastmodified":1796066469,
     "wof:name":"Potrerillo",
     "wof:parent_id":102074317,
     "wof:placetype":"locality",

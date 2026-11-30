@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.02653,20.92978,-97.98653,20.96978",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8178062173042: \"8dd0489f-fd0d-4dd5-8559-7dbf4ccd759e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8722816
+        "gn:id":8722816,
+        "ovtr:id":"8dd0489f-fd0d-4dd5-8559-7dbf4ccd759e"
     },
     "wof:country":"MX",
     "wof:geomhash":"7da6af729bcf7a99d905fd464ecbc461",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1243309323,
-    "wof:lastmodified":1566634481,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hutzapoli",
     "wof:parent_id":102077507,
     "wof:placetype":"locality",

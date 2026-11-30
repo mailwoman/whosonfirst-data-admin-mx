@@ -27,6 +27,12 @@
     "lbl:bbox":"-101.9155,18.19131,-101.8755,18.23131",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8782260567765: \"980cf47b-13e7-484c-90cc-8ba3c08add0f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4026866
+        "gn:id":4026866,
+        "ovtr:id":"980cf47b-13e7-484c-90cc-8ba3c08add0f"
     },
     "wof:country":"MX",
     "wof:geomhash":"e8548aaac749d064ed8e5719802e34b2",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293077681,
-    "wof:lastmodified":1566619738,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Barranca de San Diego",
     "wof:parent_id":102073925,
     "wof:placetype":"locality",

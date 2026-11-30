@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.97194,20.85528,-99.93194,20.89528",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8155056608631: \"e8feba96-0a85-4439-bc10-a737d44595ca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8862638
+        "gn:id":8862638,
+        "ovtr:id":"e8feba96-0a85-4439-bc10-a737d44595ca"
     },
     "wof:country":"MX",
     "wof:geomhash":"a4b06898f844c22adde444a91c3b41e1",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343926523,
-    "wof:lastmodified":1566618251,
+    "wof:lastmodified":1796066469,
     "wof:name":"Diezmeros",
     "wof:parent_id":102077101,
     "wof:placetype":"locality",

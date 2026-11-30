@@ -18,6 +18,13 @@
     "lbl:longitude":-98.86263,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 8858102: \"Teotihuac\u00e1n de Arista\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/8858102"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":9.0,
@@ -63,7 +70,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3518618,
+        "gn:id":8858102,
         "gp:id":143992,
         "qs_pg:id":1133244
     },
@@ -80,7 +87,7 @@
         }
     ],
     "wof:id":1125917273,
-    "wof:lastmodified":1566634040,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Juan Teotihuac\u00e1n",
     "wof:parent_id":102074039,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-106.35765,30.04735,-106.31765,30.08735",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8504510854601: \"5e44ee86-a169-49b9-9f52-80ff74cccff0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8744167
+        "gn:id":8744167,
+        "ovtr:id":"5e44ee86-a169-49b9-9f52-80ff74cccff0"
     },
     "wof:country":"MX",
     "wof:geomhash":"58b9472fa1a0ddb29a9cf53f2e4ca76d",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293192763,
-    "wof:lastmodified":1566622262,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nochebuena",
     "wof:parent_id":102075279,
     "wof:placetype":"locality",

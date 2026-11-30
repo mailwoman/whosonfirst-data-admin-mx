@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.81232,19.23809,-99.77232,19.27809",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8516673632268: \"14053d10-3865-4f64-8365-ef99a8300d55\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3826904
+        "gn:id":3826904,
+        "ovtr:id":"14053d10-3865-4f64-8365-ef99a8300d55"
     },
     "wof:country":"MX",
     "wof:geomhash":"57855d655956d6dd55eb0955ef4cbed0",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1209088603,
-    "wof:lastmodified":1566625574,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Pedro Tejalpa",
     "wof:parent_id":85633293,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-89.0475,20.29528,-89.0075,20.33528",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8247329661447: \"29f2dd63-954b-442b-8415-3f76cfbca84f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8861847
+        "gn:id":8861847,
+        "ovtr:id":"29f2dd63-954b-442b-8415-3f76cfbca84f"
     },
     "wof:country":"MX",
     "wof:geomhash":"022d33c226b6c89e1e576a834df767f3",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1209443525,
-    "wof:lastmodified":1566627461,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sabacche",
     "wof:parent_id":85633293,
     "wof:placetype":"locality",

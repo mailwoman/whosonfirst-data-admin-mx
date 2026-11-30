@@ -27,6 +27,12 @@
     "lbl:bbox":"-102.89835,18.12998,-102.85835,18.16998",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8496307487356: \"8bca14e3-6850-4d4d-8bfd-2ef01ceb9c46\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4026030
+        "gn:id":4026030,
+        "ovtr:id":"8bca14e3-6850-4d4d-8bfd-2ef01ceb9c46"
     },
     "wof:country":"MX",
     "wof:geomhash":"cc7c3048077a4ff17715e1600800cc76",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259764549,
-    "wof:lastmodified":1566638079,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Atrancon",
     "wof:parent_id":102074883,
     "wof:placetype":"locality",

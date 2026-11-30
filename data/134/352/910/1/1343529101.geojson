@@ -27,6 +27,12 @@
     "lbl:bbox":"-106.67242,23.8572,-106.63242,23.8972",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8685772750385: \"3c41960f-6667-4519-9a85-ec14cee645ba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9261589
+        "gn:id":9261589,
+        "ovtr:id":"3c41960f-6667-4519-9a85-ec14cee645ba"
     },
     "wof:country":"MX",
     "wof:geomhash":"c12cc217630467197f3b95cb24f23148",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343529101,
-    "wof:lastmodified":1566616838,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Mariachi Piaxtla",
     "wof:parent_id":102074311,
     "wof:placetype":"locality",

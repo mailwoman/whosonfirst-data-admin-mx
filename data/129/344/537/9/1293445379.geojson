@@ -27,6 +27,12 @@
     "lbl:bbox":"-100.64559,22.42382,-100.60559,22.46382",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8842537952017: \"99f88cfd-78a0-4a76-8c32-fe1afb74e7ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4006994
+        "gn:id":4006994,
+        "ovtr:id":"99f88cfd-78a0-4a76-8c32-fe1afb74e7ad"
     },
     "wof:country":"MX",
     "wof:geomhash":"aaf362e8d7cb52bd9787201580dc90bb",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293445379,
-    "wof:lastmodified":1566622450,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Venadito",
     "wof:parent_id":102077141,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-104.40306,23.99976,-104.36306,24.03976",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8315973632301: \"dac4f1af-278e-49e4-a25d-0b12bd4ff076\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4004889
+        "gn:id":4004889,
+        "ovtr:id":"dac4f1af-278e-49e4-a25d-0b12bd4ff076"
     },
     "wof:country":"MX",
     "wof:geomhash":"2c6d96c8eeaada99ac6945b8e01e2759",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310589717,
-    "wof:lastmodified":1566631390,
+    "wof:lastmodified":1796066469,
     "wof:name":"Heroe de Nacozari",
     "wof:parent_id":102075159,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-105.21008,24.28634,-105.17008,24.32634",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8988892424849: \"12a4274b-6032-4997-8d88-7ed1b3b48196\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3978432
+        "gn:id":3978432,
+        "ovtr:id":"12a4274b-6032-4997-8d88-7ed1b3b48196"
     },
     "wof:country":"MX",
     "wof:geomhash":"876d135b9f22cbebb847f8c7fcd566df",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276536939,
-    "wof:lastmodified":1566624925,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mesa de Urbina",
     "wof:parent_id":102075159,
     "wof:placetype":"locality",

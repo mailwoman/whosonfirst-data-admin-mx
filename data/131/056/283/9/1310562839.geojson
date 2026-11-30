@@ -27,6 +27,12 @@
     "lbl:bbox":"-96.32956,18.0963,-96.28956,18.1363",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8670317566430: \"998fa167-dab1-4fad-9fe2-c37ced638881\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3801300
+        "gn:id":3801300,
+        "ovtr:id":"998fa167-dab1-4fad-9fe2-c37ced638881"
     },
     "wof:country":"MX",
     "wof:geomhash":"19a472fe144e840f4378be889bafaac5",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310562839,
-    "wof:lastmodified":1566631266,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mazin Grande",
     "wof:parent_id":102076447,
     "wof:placetype":"locality",

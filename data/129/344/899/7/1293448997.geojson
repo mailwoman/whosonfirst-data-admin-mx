@@ -27,6 +27,12 @@
     "lbl:bbox":"-101.5512,22.20133,-101.5112,22.24133",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8624676584751: \"04d17e22-dfc3-4d55-8c83-559f33701a02\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3972168
+        "gn:id":3972168,
+        "ovtr:id":"04d17e22-dfc3-4d55-8c83-559f33701a02"
     },
     "wof:country":"MX",
     "wof:geomhash":"c6e4a00106fef3686b93ff79351f2901",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1293448997,
-    "wof:lastmodified":1566622470,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Puerta de las Cenizos",
     "wof:parent_id":102075409,
     "wof:placetype":"locality",

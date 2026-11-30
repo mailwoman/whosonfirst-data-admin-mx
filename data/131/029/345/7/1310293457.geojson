@@ -27,6 +27,12 @@
     "lbl:bbox":"-104.27176,22.77455,-104.23176,22.81455",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8240954576248: \"f6b68453-41e3-4c12-909a-13a77b622aec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9495992
+        "gn:id":9495992,
+        "ovtr:id":"f6b68453-41e3-4c12-909a-13a77b622aec"
     },
     "wof:country":"MX",
     "wof:geomhash":"0800e49839b18476c528f481d8b87558",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310293457,
-    "wof:lastmodified":1566630707,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bajio de Gavilanes",
     "wof:parent_id":102075171,
     "wof:placetype":"locality",

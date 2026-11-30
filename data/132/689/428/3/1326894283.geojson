@@ -27,6 +27,12 @@
     "lbl:bbox":"-100.18417,19.77028,-100.14417,19.81028",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8410389266075: \"b10e8017-b3a0-4972-9a70-4161fba7fbb1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8860200
+        "gn:id":8860200,
+        "ovtr:id":"b10e8017-b3a0-4972-9a70-4161fba7fbb1"
     },
     "wof:country":"MX",
     "wof:geomhash":"9e09e984f3d5208fe509f2b6cd9fd61a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326894283,
-    "wof:lastmodified":1566613214,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Juan Tlalpujahuilla (Tlalpujahuilla)",
     "wof:parent_id":102075019,
     "wof:placetype":"locality",

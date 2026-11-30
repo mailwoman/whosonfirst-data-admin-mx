@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.10947,20.37474,-98.06947,20.41474",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8685551556929: \"8f6f8f36-6721-4ff0-a74d-8343c6607e1b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8878637
+        "gn:id":8878637,
+        "ovtr:id":"8f6f8f36-6721-4ff0-a74d-8343c6607e1b"
     },
     "wof:country":"MX",
     "wof:geomhash":"95257aef3e83863acfe31529e7d76752",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1327212763,
-    "wof:lastmodified":1566614941,
+    "wof:lastmodified":1796066469,
     "wof:name":"Linda Vista II",
     "wof:parent_id":102078505,
     "wof:placetype":"locality",

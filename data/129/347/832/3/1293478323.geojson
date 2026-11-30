@@ -27,6 +27,12 @@
     "lbl:bbox":"-105.48592,24.35538,-105.44592,24.39538",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8389467693458: \"9ce75f3c-9e7d-4d6c-938f-e6f527f489e5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3990620
+        "gn:id":3990620,
+        "ovtr:id":"9ce75f3c-9e7d-4d6c-938f-e6f527f489e5"
     },
     "wof:country":"MX",
     "wof:geomhash":"c17fecc55d5b717a9a6cd9b41ccf4a72",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293478323,
-    "wof:lastmodified":1566620857,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Barroso",
     "wof:parent_id":102075195,
     "wof:placetype":"locality",

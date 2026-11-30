@@ -27,6 +27,12 @@
     "lbl:bbox":"-92.83907,18.43103,-92.79907,18.47103",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8825317151263: \"8207ba7f-6e0f-4f46-90a5-16f038462e69\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3802127
+        "gn:id":3802127,
+        "ovtr:id":"8207ba7f-6e0f-4f46-90a5-16f038462e69"
     },
     "wof:country":"MX",
     "wof:geomhash":"4def5e4c0bb78798c69d64a5ce9f743f",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1360132147,
-    "wof:lastmodified":1566631584,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ejido Benito Juarez",
     "wof:parent_id":102075793,
     "wof:placetype":"locality",

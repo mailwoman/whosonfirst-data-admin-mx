@@ -26,6 +26,12 @@
     "lbl:bbox":"-99.43423,19.30304,-99.39423,19.34304",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8789940894663: \"02a16c21-f32f-451c-9a6d-db26e110bce8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3827372
+        "gn:id":3827372,
+        "ovtr:id":"02a16c21-f32f-451c-9a6d-db26e110bce8"
     },
     "wof:country":"MX",
     "wof:geomhash":"e44796b81b5103377927bbb2f0dcb8e7",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1260143625,
-    "wof:lastmodified":1566628691,
+    "wof:lastmodified":1796066469,
     "wof:name":"Canada de Alferez",
     "wof:parent_id":102074119,
     "wof:placetype":"locality",

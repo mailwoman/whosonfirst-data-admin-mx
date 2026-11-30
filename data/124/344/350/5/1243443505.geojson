@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.10944,19.18917,-99.06944,19.22917",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8539432829657: \"3229aede-8933-4003-9f95-2f6f5eb0335c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8879683
+        "gn:id":8879683,
+        "ovtr:id":"3229aede-8933-4003-9f95-2f6f5eb0335c"
     },
     "wof:country":"MX",
     "wof:geomhash":"688ae765f18367d1758ecff50c8763f2",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243443505,
-    "wof:lastmodified":1566637070,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rinconada del Tioca",
     "wof:parent_id":102073763,
     "wof:placetype":"locality",

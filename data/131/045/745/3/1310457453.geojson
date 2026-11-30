@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.07741,21.73129,-99.03741,21.77129",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8277402484967: \"28e298c7-a8c3-453d-bc0c-e08d3333d517\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3518006
+        "gn:id":3518006,
+        "ovtr:id":"28e298c7-a8c3-453d-bc0c-e08d3333d517"
     },
     "wof:country":"MX",
     "wof:geomhash":"87b64a5ca3908780e80308da8d6e419e",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1310457453,
-    "wof:lastmodified":1566630522,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Pedro las Anonas",
     "wof:parent_id":102077249,
     "wof:placetype":"locality",

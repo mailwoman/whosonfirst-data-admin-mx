@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.6772,18.19853,-99.6372,18.23853",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8253577084358: \"8e3e62d1-2aa9-4ee1-854a-75b3cd711e56\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3821545
+        "gn:id":3821545,
+        "ovtr:id":"8e3e62d1-2aa9-4ee1-854a-75b3cd711e56"
     },
     "wof:country":"MX",
     "wof:geomhash":"f6244be45d03881a4497ef4a376823b1",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276958281,
-    "wof:lastmodified":1566623694,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Puente Rio San Juan",
     "wof:parent_id":102073767,
     "wof:placetype":"locality",

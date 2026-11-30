@@ -15,6 +15,12 @@
     "lbl:longitude":-99.041199,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":6.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101992489 name=Estado de Mexico language=spa privateuse=preferred: \"Estado de Mexico is the state that contains the city, yet it is stored as the city's Spanish name and surfaces as its spa preferred name.\"",
+            "property":"name:spa_x_preferred"
+        }
+    ],
     "mps:latitude":19.403363,
     "mps:longitude":-99.021564,
     "mz:hierarchy_label":1,
@@ -258,9 +264,6 @@
     "name:slv_x_preferred":[
         "Nezahualc\u00f3yotl"
     ],
-    "name:spa_x_preferred":[
-        "Estado de Mexico"
-    ],
     "name:spa_x_variant":[
         "Nezahualc\u00f3yotl"
     ],
@@ -464,7 +467,7 @@
     "wof:lang":[
         "spa"
     ],
-    "wof:lastmodified":1690847789,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ciudad Nezahualc\u00f3yotl",
     "wof:parent_id":102074107,
     "wof:placetype":"locality",

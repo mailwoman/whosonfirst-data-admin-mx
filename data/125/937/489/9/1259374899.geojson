@@ -27,6 +27,12 @@
     "lbl:bbox":"-108.3211,30.25268,-108.2811,30.29268",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8413099508485: \"11426f87-1a53-431b-8e26-9cb1e087e83d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4016308
+        "gn:id":4016308,
+        "ovtr:id":"11426f87-1a53-431b-8e26-9cb1e087e83d"
     },
     "wof:country":"MX",
     "wof:geomhash":"97b26b23a9cf05f481a76ee67d5a4f9e",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1259374899,
-    "wof:lastmodified":1566637444,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Capulin",
     "wof:parent_id":102075225,
     "wof:placetype":"locality",

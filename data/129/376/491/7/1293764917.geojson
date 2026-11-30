@@ -27,6 +27,12 @@
     "lbl:bbox":"-102.24084,18.20699,-102.20084,18.24699",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8635270683064: \"d4013618-b68d-418a-a44b-a99b5289e34a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9289294
+        "gn:id":9289294,
+        "ovtr:id":"d4013618-b68d-418a-a44b-a99b5289e34a"
     },
     "wof:country":"MX",
     "wof:geomhash":"18c1600e691ef276dfc1ab4c8c312ab1",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293764917,
-    "wof:lastmodified":1566620815,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Mesa del Limon",
     "wof:parent_id":102074881,
     "wof:placetype":"locality",

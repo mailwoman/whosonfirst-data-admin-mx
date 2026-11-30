@@ -26,6 +26,12 @@
     "lbl:bbox":"-98.4379,20.32797,-98.3979,20.36797",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8192328807244: \"6d8dacae-47a7-491d-8239-5420d09fabe6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9100247
+        "gn:id":9100247,
+        "ovtr:id":"6d8dacae-47a7-491d-8239-5420d09fabe6"
     },
     "wof:country":"MX",
     "wof:geomhash":"614f967073afdd7d33a89ab19dd9d70c",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343803793,
-    "wof:lastmodified":1566619148,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ejido del Palizar",
     "wof:parent_id":102078479,
     "wof:placetype":"locality",

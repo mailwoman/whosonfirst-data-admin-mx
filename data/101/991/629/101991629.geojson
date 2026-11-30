@@ -14,6 +14,13 @@
     "lbl:longitude":-99.136622,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 8858086: \"Fuentes del Valle\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/8858086"
+        }
+    ],
     "mps:latitude":19.63007,
     "mps:longitude":-99.136622,
     "mz:hierarchy_label":1,
@@ -71,6 +78,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":8858086,
         "wd:id":"Q2445418"
     },
     "wof:country":"MX",
@@ -85,7 +93,7 @@
         }
     ],
     "wof:id":101991629,
-    "wof:lastmodified":1690847465,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fuentes del Valle",
     "wof:parent_id":102074003,
     "wof:placetype":"locality",

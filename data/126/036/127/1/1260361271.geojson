@@ -27,6 +27,12 @@
     "lbl:bbox":"-102.26528,17.94972,-102.22528,17.98972",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8213118496650: \"62f9bab1-651a-4d0a-96a5-887bcdac4bca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8888372
+        "gn:id":8888372,
+        "ovtr:id":"62f9bab1-651a-4d0a-96a5-887bcdac4bca"
     },
     "wof:country":"MX",
     "wof:geomhash":"7b391431c5f8ef4d0fce6964e4d3cdb4",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1260361271,
-    "wof:lastmodified":1566628912,
+    "wof:lastmodified":1796066469,
     "wof:name":"Colonia Puesta del Sol",
     "wof:parent_id":102074881,
     "wof:placetype":"locality",

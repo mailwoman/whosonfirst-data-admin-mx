@@ -27,6 +27,12 @@
     "lbl:bbox":"-95.15278,18.40556,-95.11278,18.44556",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8113518250880: \"d1a72d21-e735-4b35-a693-358cd54c0e0c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8877125
+        "gn:id":8877125,
+        "ovtr:id":"d1a72d21-e735-4b35-a693-358cd54c0e0c"
     },
     "wof:country":"MX",
     "wof:geomhash":"932a2ef3b3ba097ded3e208a26d6bf5c",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243121605,
-    "wof:lastmodified":1566635439,
+    "wof:lastmodified":1796066469,
     "wof:name":"Matalcalcinta",
     "wof:parent_id":102077453,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-92.72056,16.9175,-92.68056,16.9575",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8450796598946: \"f7e22afb-d31e-42a2-bd1d-6ef0dbd0843a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8864355
+        "gn:id":8864355,
+        "ovtr:id":"f7e22afb-d31e-42a2-bd1d-6ef0dbd0843a"
     },
     "wof:country":"MX",
     "wof:geomhash":"5506b3bb7042b253c3904df75a150d65",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1309999097,
-    "wof:lastmodified":1566633093,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Pedro Cotzilnam",
     "wof:parent_id":102075641,
     "wof:placetype":"locality",

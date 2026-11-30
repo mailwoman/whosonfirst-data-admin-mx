@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.54998,21.03377,-98.50998,21.07377",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8934915811216: \"aef9708e-c0df-4f29-9aea-7bd21a6aee21\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8722376
+        "gn:id":8722376,
+        "ovtr:id":"aef9708e-c0df-4f29-9aea-7bd21a6aee21"
     },
     "wof:country":"MX",
     "wof:geomhash":"04996bc2e7bda3c887c879e79db41140",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1243234849,
-    "wof:lastmodified":1566635353,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tepeycapa",
     "wof:parent_id":102078507,
     "wof:placetype":"locality",

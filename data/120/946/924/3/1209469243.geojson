@@ -27,6 +27,12 @@
     "lbl:bbox":"-108.86355,30.95634,-108.82355,30.99634",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8118737771145: \"c3ff9f84-9739-40e0-bb28-aa5959f1eb58\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -72,7 +78,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3971438
+        "gn:id":3971438,
+        "ovtr:id":"c3ff9f84-9739-40e0-bb28-aa5959f1eb58"
     },
     "wof:country":"MX",
     "wof:geomhash":"7b9b3c823779837bc2d2e2ad9a8e36dc",
@@ -83,7 +90,7 @@
         }
     ],
     "wof:id":1209469243,
-    "wof:lastmodified":1566626015,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bellavista",
     "wof:parent_id":85633293,
     "wof:placetype":"locality",

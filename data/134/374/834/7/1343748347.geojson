@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.93973,17.51414,-98.89973,17.55414",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8721382668108: \"0b1bc2bc-8b41-49d8-ae18-71b5bbba7c13\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3515984
+        "gn:id":3515984,
+        "ovtr:id":"0b1bc2bc-8b41-49d8-ae18-71b5bbba7c13"
     },
     "wof:country":"MX",
     "wof:geomhash":"e79a331989e13d64bb6844440b717745",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343748347,
-    "wof:lastmodified":1566619176,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tejocotitlan",
     "wof:parent_id":102073821,
     "wof:placetype":"locality",

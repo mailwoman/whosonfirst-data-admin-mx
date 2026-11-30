@@ -27,6 +27,12 @@
     "lbl:bbox":"-100.98444,22.40056,-100.94444,22.44056",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8416819259620: \"6ece36ff-356c-4c6b-a0b1-715fa62d2656\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8909892
+        "gn:id":8909892,
+        "ovtr:id":"6ece36ff-356c-4c6b-a0b1-715fa62d2656"
     },
     "wof:country":"MX",
     "wof:geomhash":"8a5596c7c80dfe2eee0ac8840ffc2c99",
@@ -48,7 +55,7 @@
         }
     ],
     "wof:id":1209382639,
-    "wof:lastmodified":1566625238,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lamparito",
     "wof:parent_id":85633293,
     "wof:placetype":"locality",

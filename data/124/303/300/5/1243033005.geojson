@@ -27,6 +27,12 @@
     "lbl:bbox":"-100.52976,25.18172,-100.48976,25.22172",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8151689964333: \"83ef7af9-3928-4dbc-9bea-79cf6139ecc9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3986670
+        "gn:id":3986670,
+        "ovtr:id":"83ef7af9-3928-4dbc-9bea-79cf6139ecc9"
     },
     "wof:concordances_alt":{
         "gn:id":[
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1243033005,
-    "wof:lastmodified":1706240472,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Isidro de Cienega del Toro",
     "wof:parent_id":102078769,
     "wof:placetype":"locality",

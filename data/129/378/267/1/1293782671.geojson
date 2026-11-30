@@ -27,6 +27,12 @@
     "lbl:bbox":"-92.43222,15.48722,-92.39222,15.52722",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8468819895830: \"47e0ea5d-78d6-41a9-a229-297701c6a3e2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8872232
+        "gn:id":8872232,
+        "ovtr:id":"47e0ea5d-78d6-41a9-a229-297701c6a3e2"
     },
     "wof:country":"MX",
     "wof:geomhash":"d0a7a73a3ca6f1d3abba0b0c7080859a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293782671,
-    "wof:lastmodified":1566620892,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cinco de Noviembre",
     "wof:parent_id":102075691,
     "wof:placetype":"locality",

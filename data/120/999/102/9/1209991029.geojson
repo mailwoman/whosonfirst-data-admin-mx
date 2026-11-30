@@ -28,6 +28,12 @@
     "lbl:bbox":"-100.36028,23.63972,-100.32028,23.67972",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8315077111172: \"2815b701-fb17-423c-8f97-286eea09cade\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4008060
+        "gn:id":4008060,
+        "ovtr:id":"2815b701-fb17-423c-8f97-286eea09cade"
     },
     "wof:country":"MX",
     "wof:geomhash":"7b83d9df6f09844eb33ffc1402a9dcf7",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1209991029,
-    "wof:lastmodified":1566625763,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Refugio y el Reparo",
     "wof:parent_id":102078773,
     "wof:placetype":"locality",

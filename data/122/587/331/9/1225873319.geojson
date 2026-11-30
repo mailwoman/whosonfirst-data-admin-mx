@@ -27,6 +27,12 @@
     "lbl:bbox":"-88.53253,21.07466,-88.49253,21.11466",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8274767423084: \"690ee3fb-055f-42d8-94a9-e20b2a24e69e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3515533
+        "gn:id":3515533,
+        "ovtr:id":"690ee3fb-055f-42d8-94a9-e20b2a24e69e"
     },
     "wof:country":"MX",
     "wof:geomhash":"f7a50b70aba36db7b7338d39afc5b46e",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1225873319,
-    "wof:lastmodified":1566640553,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tixbakab",
     "wof:parent_id":102079175,
     "wof:placetype":"locality",

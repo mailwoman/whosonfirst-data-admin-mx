@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.93362,17.23499,-98.89362,17.27499",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8417991649702: \"57081d1c-71d3-45fe-9294-c518dfe32742\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8880483
+        "gn:id":8880483,
+        "ovtr:id":"57081d1c-71d3-45fe-9294-c518dfe32742"
     },
     "wof:country":"MX",
     "wof:geomhash":"165d2b205bdc19480f94103e59920908",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343748359,
-    "wof:lastmodified":1566619174,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Rincon de los Pinos",
     "wof:parent_id":102073867,
     "wof:placetype":"locality",

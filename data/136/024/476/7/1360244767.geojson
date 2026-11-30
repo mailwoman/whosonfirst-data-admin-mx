@@ -27,6 +27,12 @@
     "lbl:bbox":"-96.65639,20.0375,-96.61639,20.0775",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8337241688882: \"4559a6bd-903d-4f65-bf4b-92847b3de1d5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8907753
+        "gn:id":8907753,
+        "ovtr:id":"4559a6bd-903d-4f65-bf4b-92847b3de1d5"
     },
     "wof:country":"MX",
     "wof:geomhash":"8c092b755c4232f8bc5dd53578f699d3",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1360244767,
-    "wof:lastmodified":1566631426,
+    "wof:lastmodified":1796066469,
     "wof:name":"Laguna de los Domingos",
     "wof:parent_id":102077801,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.88889,21.90639,-99.84889,21.94639",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8516207830056: \"6a89ecac-01e5-4dde-8810-6d341174f71b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8862923
+        "gn:id":8862923,
+        "ovtr:id":"6a89ecac-01e5-4dde-8810-6d341174f71b"
     },
     "wof:country":"MX",
     "wof:geomhash":"d0696838d7045b223a68dedabe556ea5",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226497937,
-    "wof:lastmodified":1566640900,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ildefonso Turrubiartes (La Boquilla)",
     "wof:parent_id":102077203,
     "wof:placetype":"locality",

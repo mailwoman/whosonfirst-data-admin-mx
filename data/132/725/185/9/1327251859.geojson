@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.18679,19.16236,-99.14679,19.20236",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8971674858545: \"e285a2e3-00fa-4faa-a3b3-1b04d252177d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8906974
+        "gn:id":8906974,
+        "ovtr:id":"e285a2e3-00fa-4faa-a3b3-1b04d252177d"
     },
     "wof:country":"MX",
     "wof:geomhash":"52978053c8d542c8ddd05961b013d78d",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1327251859,
-    "wof:lastmodified":1566613813,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chahualixcatitla",
     "wof:parent_id":102073729,
     "wof:placetype":"locality",

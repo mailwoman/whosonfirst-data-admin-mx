@@ -27,6 +27,12 @@
     "lbl:bbox":"-106.21603,29.80647,-106.17603,29.84647",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8250226607457: \"958fdd18-3afe-416a-8d34-a68ccc40bda6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4010042
+        "gn:id":4010042,
+        "ovtr:id":"958fdd18-3afe-416a-8d34-a68ccc40bda6"
     },
     "wof:country":"MX",
     "wof:geomhash":"16e469646d4d3563655a6ec060e628bf",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226164555,
-    "wof:lastmodified":1566639780,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Derramadero",
     "wof:parent_id":102075279,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.88556,23.50861,-98.84556,23.54861",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8937250664892: \"a3ccee5b-f039-46cb-96be-c2a3855bf081\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8685398
+        "gn:id":8685398,
+        "ovtr:id":"a3ccee5b-f039-46cb-96be-c2a3855bf081"
     },
     "wof:country":"MX",
     "wof:geomhash":"add79824f376cc5348f554c050143b7c",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1326881033,
-    "wof:lastmodified":1566613141,
+    "wof:lastmodified":1796066469,
     "wof:name":"Heraclio Bernal",
     "wof:parent_id":102078885,
     "wof:placetype":"locality",

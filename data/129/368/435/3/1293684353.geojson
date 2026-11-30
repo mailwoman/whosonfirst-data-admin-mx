@@ -27,6 +27,12 @@
     "lbl:bbox":"-105.90654,26.82412,-105.86654,26.86412",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8055320722144: \"a60cb975-bc10-44fe-b2db-5892e1904789\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8925398
+        "gn:id":8925398,
+        "ovtr:id":"a60cb975-bc10-44fe-b2db-5892e1904789"
     },
     "wof:country":"MX",
     "wof:geomhash":"fcaef1e6dbcdb3ef7c81ff0c46e0a7ab",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293684353,
-    "wof:lastmodified":1566621124,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Estancada (El Ranchito)",
     "wof:parent_id":102075355,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.23561,20.97367,-98.19561,21.01367",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8171893261110: \"51ef2636-a70f-43e2-9d6e-6af848337b9b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8722730
+        "gn:id":8722730,
+        "ovtr:id":"51ef2636-a70f-43e2-9d6e-6af848337b9b"
     },
     "wof:country":"MX",
     "wof:geomhash":"5ac316d2963d445aa85c2f03076b45bf",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259462029,
-    "wof:lastmodified":1566637856,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huitzatlaco",
     "wof:parent_id":102078501,
     "wof:placetype":"locality",

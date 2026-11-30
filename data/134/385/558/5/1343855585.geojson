@@ -27,6 +27,12 @@
     "lbl:bbox":"-106.86522,28.14462,-106.82522,28.18462",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8388750804358: \"1297529e-c2e2-44ff-baec-8923b192564c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4004480
+        "gn:id":4004480,
+        "ovtr:id":"1297529e-c2e2-44ff-baec-8923b192564c"
     },
     "wof:country":"MX",
     "wof:geomhash":"d053a91ef9d0b61c2a96789f41e7299e",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343855585,
-    "wof:lastmodified":1566617870,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huizochic",
     "wof:parent_id":102075321,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-104.80389,23.70726,-104.76389,23.74726",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8198273317865: \"5818be50-d788-4255-8c23-168cda6cfd85\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4003091
+        "gn:id":4003091,
+        "ovtr:id":"5818be50-d788-4255-8c23-168cda6cfd85"
     },
     "wof:country":"MX",
     "wof:geomhash":"913538aa5cfb78a2f39002ef9b9871f2",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1293577837,
-    "wof:lastmodified":1566621141,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Casita",
     "wof:parent_id":102075159,
     "wof:placetype":"locality",

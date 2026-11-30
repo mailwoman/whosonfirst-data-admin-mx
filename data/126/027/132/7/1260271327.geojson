@@ -27,6 +27,12 @@
     "lbl:bbox":"-104.52194,22.60889,-104.48194,22.64889",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8411244705009: \"2c785877-7bef-4dbf-9740-0bec1f07a1c1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8875195
+        "gn:id":8875195,
+        "ovtr:id":"2c785877-7bef-4dbf-9740-0bec1f07a1c1"
     },
     "wof:country":"MX",
     "wof:geomhash":"de8bab234bfe3d4cc066a47a9d22f15c",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1260271327,
-    "wof:lastmodified":1566629041,
+    "wof:lastmodified":1796066469,
     "wof:name":"Los Barros",
     "wof:parent_id":102075171,
     "wof:placetype":"locality",

@@ -29,6 +29,13 @@
     "lbl:longitude":-98.969271,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 8858099: \"Emiliano Zapata\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/8858099"
+        }
+    ],
     "mps:latitude":19.341558,
     "mps:longitude":-98.969271,
     "mz:hierarchy_label":1,
@@ -248,7 +255,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3817645,
+        "gn:id":8858099,
         "gp:id":55898756,
         "qs_pg:id":1199687
     },
@@ -269,7 +276,7 @@
         }
     ],
     "wof:id":101992397,
-    "wof:lastmodified":1706240390,
+    "wof:lastmodified":1796066469,
     "wof:name":"Emiliano Zapata",
     "wof:parent_id":102074081,
     "wof:placetype":"locality",

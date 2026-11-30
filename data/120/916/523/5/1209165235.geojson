@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.20988,23.86021,-99.16988,23.90021",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8734200999294: \"302225f8-de75-4a7a-93d6-d2fcb2c1b988\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3523548
+        "gn:id":3523548,
+        "ovtr:id":"302225f8-de75-4a7a-93d6-d2fcb2c1b988"
     },
     "wof:country":"MX",
     "wof:geomhash":"6cb9068258f7993852d3a65f967197fd",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209165235,
-    "wof:lastmodified":1566626966,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mariposas y Magueiras",
     "wof:parent_id":85633293,
     "wof:placetype":"locality",

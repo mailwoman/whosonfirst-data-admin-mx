@@ -27,6 +27,12 @@
     "lbl:bbox":"-100.17722,18.89417,-100.13722,18.93417",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8891631329220: \"d3a741ea-1890-443c-bc57-cddfc1080c75\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8861687
+        "gn:id":8861687,
+        "ovtr:id":"d3a741ea-1890-443c-bc57-cddfc1080c75"
     },
     "wof:country":"MX",
     "wof:geomhash":"004fc2548df8527513487e9813acdd29",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276732293,
-    "wof:lastmodified":1566623080,
+    "wof:lastmodified":1796066469,
     "wof:name":"Colonia Buenavista Primera Seccion",
     "wof:parent_id":102073947,
     "wof:placetype":"locality",

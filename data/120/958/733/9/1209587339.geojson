@@ -27,6 +27,12 @@
     "lbl:bbox":"-101.66417,19.52194,-101.62417,19.56194",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8600750098702: \"e2153bd0-2479-4754-b582-1a08a51570d4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8867775
+        "gn:id":8867775,
+        "ovtr:id":"e2153bd0-2479-4754-b582-1a08a51570d4"
     },
     "wof:country":"MX",
     "wof:geomhash":"6a7cd13dc03b39ef1d66ef058cb3ce95",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1209587339,
-    "wof:lastmodified":1566626710,
+    "wof:lastmodified":1796066469,
     "wof:name":"Uranden de Morelos (Isla Uranden de Morelos)",
     "wof:parent_id":85633293,
     "wof:placetype":"locality",

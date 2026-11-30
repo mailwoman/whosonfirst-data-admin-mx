@@ -27,6 +27,12 @@
     "lbl:bbox":"-93.57,18.30917,-93.53,18.34917",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8087579330444: \"21912f2a-a1bd-472f-b0ad-1e0d5bc2f52c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8861583
+        "gn:id":8861583,
+        "ovtr:id":"21912f2a-a1bd-472f-b0ad-1e0d5bc2f52c"
     },
     "wof:country":"MX",
     "wof:geomhash":"727da31c2575a0b5040687e72115b863",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343515695,
-    "wof:lastmodified":1566618429,
+    "wof:lastmodified":1796066469,
     "wof:name":"Las Coloradas 2da. Seccion (Ampliacion las Aldeas)",
     "wof:parent_id":102075779,
     "wof:placetype":"locality",

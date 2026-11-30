@@ -27,6 +27,12 @@
     "lbl:bbox":"-104.73799,24.13306,-104.69799,24.17306",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8695405217098: \"bf4dbd4f-4cb9-4292-b952-ff6abe94878c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3984809
+        "gn:id":3984809,
+        "ovtr:id":"bf4dbd4f-4cb9-4292-b952-ff6abe94878c"
     },
     "wof:country":"MX",
     "wof:geomhash":"b38541d91ac3b518788c824bba2b22ec",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276644579,
-    "wof:lastmodified":1566624632,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Salvador de las Cabras",
     "wof:parent_id":102075159,
     "wof:placetype":"locality",

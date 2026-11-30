@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.075,20.46833,-98.035,20.50833",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8706140577257: \"7b542263-24bc-4420-b04e-824bce1fd6c5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8865043
+        "gn:id":8865043,
+        "ovtr:id":"7b542263-24bc-4420-b04e-824bce1fd6c5"
     },
     "wof:country":"MX",
     "wof:geomhash":"4516627e4972dac6ee9a55d72ebd4844",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226625251,
-    "wof:lastmodified":1566641623,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Esperanza Numero 1",
     "wof:parent_id":102078505,
     "wof:placetype":"locality",

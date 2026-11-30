@@ -10,10 +10,22 @@
     "geom:latitude":19.380642,
     "geom:longitude":-99.161135,
     "gn:id":"6957079,3827406",
+    "gn:population":355017,
     "iso:country":"MX",
     "lbl:latitude":19.380454,
     "lbl:longitude":-99.161136,
     "lbl:max_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3827406: \"355017\"",
+            "property":"wof:population",
+            "url":"https://www.geonames.org/3827406"
+        },
+        {
+            "citation":"Mailwoman gazetteer row admin-global-priority.db ancestors (id=890535769, ancestor_id=857683023, ancestor_placetype='locality'): \"857683023\"",
+            "property":"wof:parent_id"
+        }
+    ],
     "mps:latitude":19.380454,
     "mps:longitude":-99.161136,
     "mz:hierarchy_label":1,
@@ -218,12 +230,13 @@
     "src:geom":"quattroshapes",
     "src:geom_alt":[],
     "src:lbl_centroid":"mapshaper",
+    "src:population":"geonames",
     "wof:belongsto":[
-        85686515,
-        102191575,
         85633293,
-        857683023,
-        102073737
+        85686515,
+        102073737,
+        102191575,
+        857683023
     ],
     "wof:breaches":[],
     "wof:concordances":{},
@@ -237,20 +250,15 @@
             "county_id":102073737,
             "locality_id":857683023,
             "region_id":85686515
-        },
-        {
-            "borough_id":890535769,
-            "continent_id":102191575,
-            "country_id":85633293,
-            "county_id":102073737,
-            "region_id":85686515
         }
     ],
     "wof:id":890535769,
-    "wof:lastmodified":1625076511,
+    "wof:lastmodified":1796066469,
     "wof:name":"Benito Ju\u00e1rez",
-    "wof:parent_id":-1,
+    "wof:parent_id":857683023,
     "wof:placetype":"borough",
+    "wof:population":355017,
+    "wof:population_rank":10,
     "wof:repo":"whosonfirst-data-admin-mx",
     "wof:superseded_by":[],
     "wof:supersedes":[

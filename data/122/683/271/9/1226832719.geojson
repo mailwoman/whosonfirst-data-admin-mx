@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.59026,20.44057,-98.55026,20.48057",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8054593296916: \"78f069fb-32fa-4e83-9900-759f3af532fb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8886939
+        "gn:id":8886939,
+        "ovtr:id":"78f069fb-32fa-4e83-9900-759f3af532fb"
     },
     "wof:country":"MX",
     "wof:geomhash":"296d955f5e98ea74724cf6b2249ab83a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226832719,
-    "wof:lastmodified":1566641261,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Juan Cuahutengo",
     "wof:parent_id":102078521,
     "wof:placetype":"locality",

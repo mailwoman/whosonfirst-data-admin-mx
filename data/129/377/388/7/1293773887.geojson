@@ -28,6 +28,12 @@
     "lbl:bbox":"-103.96417,18.93528,-103.92417,18.97528",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8316992597903: \"f57236fa-1514-4a1c-97a4-9220a40575ff\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3993273
+        "gn:id":3993273,
+        "ovtr:id":"f57236fa-1514-4a1c-97a4-9220a40575ff"
     },
     "wof:country":"MX",
     "wof:geomhash":"bba087bec91841948cc5323b30685357",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293773887,
-    "wof:lastmodified":1566620546,
+    "wof:lastmodified":1796066469,
     "wof:name":"Paso del Rio",
     "wof:parent_id":102074527,
     "wof:placetype":"locality",

@@ -18,6 +18,12 @@
     "lbl:longitude":-108.2124,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8805901367330: \"3ba2b489-8557-4bbf-9ff1-6927e8978c48\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -61,6 +67,7 @@
     "wof:concordances":{
         "gn:id":4017356,
         "gp:id":113211,
+        "ovtr:id":"3ba2b489-8557-4bbf-9ff1-6927e8978c48",
         "qs_pg:id":1155824
     },
     "wof:country":"MX",
@@ -76,7 +83,7 @@
         }
     ],
     "wof:id":1125978319,
-    "wof:lastmodified":1566634028,
+    "wof:lastmodified":1796066469,
     "wof:name":"Basaseachic",
     "wof:parent_id":102075253,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.65428,22.00157,-98.61428,22.04157",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8972687812043: \"68ba580d-58fb-4909-97c8-d7b217fe251f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3483815
+        "gn:id":3483815,
+        "ovtr:id":"68ba580d-58fb-4909-97c8-d7b217fe251f"
     },
     "wof:country":"MX",
     "wof:geomhash":"b4704d4f635b8f39dfa0b0e1bceadb8e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226300341,
-    "wof:lastmodified":1566641482,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Jose de Limon",
     "wof:parent_id":102077167,
     "wof:placetype":"locality",

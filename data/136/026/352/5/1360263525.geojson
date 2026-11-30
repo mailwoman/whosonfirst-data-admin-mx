@@ -27,6 +27,12 @@
     "lbl:bbox":"-104.27473,23.89932,-104.23473,23.93932",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8566246596736: \"1e4af726-5178-4dd8-87ec-e74b1391b464\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3978266
+        "gn:id":3978266,
+        "ovtr:id":"1e4af726-5178-4dd8-87ec-e74b1391b464"
     },
     "wof:country":"MX",
     "wof:geomhash":"382f192ca1d48d02db40b7d96f760824",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1360263525,
-    "wof:lastmodified":1566632043,
+    "wof:lastmodified":1796066469,
     "wof:name":"Texcalillo",
     "wof:parent_id":102075175,
     "wof:placetype":"locality",

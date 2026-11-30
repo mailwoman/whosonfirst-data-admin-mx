@@ -27,6 +27,12 @@
     "lbl:bbox":"-108.04466,28.09842,-108.00466,28.13842",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8904241565712: \"87f2c25e-4d36-4f33-8b95-41bd7a7bfe6b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8763897
+        "gn:id":8763897,
+        "ovtr:id":"87f2c25e-4d36-4f33-8b95-41bd7a7bfe6b"
     },
     "wof:country":"MX",
     "wof:geomhash":"4fb9a8387c2a1e6090522ad415a7a367",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310598781,
-    "wof:lastmodified":1566631068,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huebachi",
     "wof:parent_id":102075253,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-103.50251,20.99849,-103.46251,21.03849",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8786958187057: \"8ac77694-8a22-40c1-b1ce-a10c8c1f64c0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3997288
+        "gn:id":3997288,
+        "ovtr:id":"8ac77694-8a22-40c1-b1ce-a10c8c1f64c0"
     },
     "wof:country":"MX",
     "wof:geomhash":"fdf74a59d4911569956af1caff029feb",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1259353577,
-    "wof:lastmodified":1566638332,
+    "wof:lastmodified":1796066469,
     "wof:name":"Los Plueblitos",
     "wof:parent_id":102074633,
     "wof:placetype":"locality",

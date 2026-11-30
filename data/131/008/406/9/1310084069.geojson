@@ -27,6 +27,12 @@
     "lbl:bbox":"-104.49608,23.13697,-104.45608,23.17697",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8850974911008: \"1384a538-7b8f-4717-b143-2c7a1a3cdf6f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4019192
+        "gn:id":4019192,
+        "ovtr:id":"1384a538-7b8f-4717-b143-2c7a1a3cdf6f"
     },
     "wof:country":"MX",
     "wof:geomhash":"1202d8ccf02cc9c3c8aee85af7a7257e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310084069,
-    "wof:lastmodified":1566630311,
+    "wof:lastmodified":1796066469,
     "wof:name":"Agueita Zarca",
     "wof:parent_id":102075171,
     "wof:placetype":"locality",

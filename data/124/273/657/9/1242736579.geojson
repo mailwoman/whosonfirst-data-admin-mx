@@ -27,6 +27,12 @@
     "lbl:bbox":"-97.40417,19.05111,-97.36417,19.09111",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8637523371184: \"2a0e2722-a5ff-403f-8a70-293887808182\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8862590
+        "gn:id":8862590,
+        "ovtr:id":"2a0e2722-a5ff-403f-8a70-293887808182"
     },
     "wof:country":"MX",
     "wof:geomhash":"6d78e42dd5e5ba0850e90fa9abcb50b2",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242736579,
-    "wof:lastmodified":1566634699,
+    "wof:lastmodified":1796066469,
     "wof:name":"Santa Maria el Aserradero (Peones Acasillados)",
     "wof:parent_id":102078379,
     "wof:placetype":"locality",

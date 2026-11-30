@@ -27,6 +27,12 @@
     "lbl:bbox":"-91.88007,17.45858,-91.84007,17.49858",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8056847857911: \"dc1c9846-17ff-4895-8708-d7d30f6c380d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3815577
+        "gn:id":3815577,
+        "ovtr:id":"dc1c9846-17ff-4895-8708-d7d30f6c380d"
     },
     "wof:country":"MX",
     "wof:geomhash":"baf1440aff15a5eaf4cf5dc5357a2d14",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1225942759,
-    "wof:lastmodified":1566639042,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Lacandon",
     "wof:parent_id":102075717,
     "wof:placetype":"locality",

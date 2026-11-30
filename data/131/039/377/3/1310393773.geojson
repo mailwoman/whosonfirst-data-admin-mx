@@ -28,6 +28,12 @@
     "lbl:bbox":"-103.43688,25.9169,-103.39688,25.9569",
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8527753323882: \"f69b5bc9-b7d9-4d76-8ba9-c85df2132f8a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3986998
+        "gn:id":3986998,
+        "ovtr:id":"f69b5bc9-b7d9-4d76-8ba9-c85df2132f8a"
     },
     "wof:country":"MX",
     "wof:geomhash":"cdb5e1a9d0d398b9de5f7bea3ad4c344",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1310393773,
-    "wof:lastmodified":1566630412,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Francisco de Horizonte (Horizonte)",
     "wof:parent_id":102075497,
     "wof:placetype":"locality",

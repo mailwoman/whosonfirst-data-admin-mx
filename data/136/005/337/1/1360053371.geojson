@@ -27,6 +27,12 @@
     "lbl:bbox":"-100.50609,21.82485,-100.46609,21.86485",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8722472386510: \"94c4a648-823a-4e25-b66d-922450579d5a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3973604
+        "gn:id":3973604,
+        "ovtr:id":"94c4a648-823a-4e25-b66d-922450579d5a"
     },
     "wof:country":"MX",
     "wof:geomhash":"5eb4bd2c9a170e2887c41240003dd6f9",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1360053371,
-    "wof:lastmodified":1566632168,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Jose Alburquerque",
     "wof:parent_id":102077185,
     "wof:placetype":"locality",

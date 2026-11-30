@@ -27,6 +27,12 @@
     "lbl:bbox":"-92.79667,16.89528,-92.75667,16.93528",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8831915581399: \"ae5b5c04-b9c8-4f56-9239-d636105d5bca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8861869
+        "gn:id":8861869,
+        "ovtr:id":"ae5b5c04-b9c8-4f56-9239-d636105d5bca"
     },
     "wof:country":"MX",
     "wof:geomhash":"96a76e88bc337a3bf6a3cdfb290835f3",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293388625,
-    "wof:lastmodified":1566619789,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jolnachoj",
     "wof:parent_id":102075739,
     "wof:placetype":"locality",

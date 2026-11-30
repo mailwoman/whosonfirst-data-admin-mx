@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.06541,19.1938,-99.02541,19.2338",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8261031505081: \"dcdfff44-a4ea-40f0-8055-588b3b12395f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8879939
+        "gn:id":8879939,
+        "ovtr:id":"dcdfff44-a4ea-40f0-8055-588b3b12395f"
     },
     "wof:country":"MX",
     "wof:geomhash":"459acd39be350534d051f730ef37ae2e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326519357,
-    "wof:lastmodified":1566613326,
+    "wof:lastmodified":1796066469,
     "wof:name":"Atoctienco",
     "wof:parent_id":102073763,
     "wof:placetype":"locality",

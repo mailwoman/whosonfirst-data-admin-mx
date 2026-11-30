@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.48958,21.01393,-98.44958,21.05393",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8980519981659: \"2e5b886f-0778-4047-b455-58a1381c551a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3813354
+        "gn:id":3813354,
+        "ovtr:id":"2e5b886f-0778-4047-b455-58a1381c551a"
     },
     "wof:country":"MX",
     "wof:geomhash":"513e008aa930f909ff98cf4c2b30497a",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226326123,
-    "wof:lastmodified":1566640213,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pilchatipa",
     "wof:parent_id":102078503,
     "wof:placetype":"locality",

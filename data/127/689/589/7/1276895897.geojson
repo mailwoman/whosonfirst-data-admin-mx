@@ -27,6 +27,12 @@
     "lbl:bbox":"-106.81009,27.81966,-106.77009,27.85966",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8011573972509: \"7f534f3c-e4e3-41a2-840d-72e96608ac60\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3981926
+        "gn:id":3981926,
+        "ovtr:id":"7f534f3c-e4e3-41a2-840d-72e96608ac60"
     },
     "wof:country":"MX",
     "wof:geomhash":"e07b7148c28acef377b5a0d6fc1b8b2e",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276895897,
-    "wof:lastmodified":1566623030,
+    "wof:lastmodified":1796066469,
     "wof:name":"Teporeachic",
     "wof:parent_id":102075351,
     "wof:placetype":"locality",

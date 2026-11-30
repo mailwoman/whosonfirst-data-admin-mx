@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.58136,19.1717,-99.54136,19.2117",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8602464908625: \"e6a5ae98-d342-4243-88a3-c388098569b7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3827281
+        "gn:id":3827281,
+        "ovtr:id":"e6a5ae98-d342-4243-88a3-c388098569b7"
     },
     "wof:country":"MX",
     "wof:geomhash":"2288edc927f5eff02aa4079e2521a8d0",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1310175187,
-    "wof:lastmodified":1566630752,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Bartolito Tlaltelolco",
     "wof:parent_id":102074189,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-96.92425,19.12696,-96.88425,19.16696",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8597725099420: \"74dc342a-403c-47ce-8aa4-356021853e70\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3823515
+        "gn:id":3823515,
+        "ovtr:id":"74dc342a-403c-47ce-8aa4-356021853e70"
     },
     "wof:country":"MX",
     "wof:geomhash":"534567b18540ecd2843500470fd46e05",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1326875903,
-    "wof:lastmodified":1566613302,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sochibibeca",
     "wof:parent_id":102077535,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-111.94389,30.97556,-111.90389,31.01556",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8905846720503: \"a0bb6b63-2a44-4f8f-88a4-697fac696801\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8920999
+        "gn:id":8920999,
+        "ovtr:id":"a0bb6b63-2a44-4f8f-88a4-697fac696801"
     },
     "wof:country":"MX",
     "wof:geomhash":"844eff286d3bd9a726a10844e8e24829",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259947167,
-    "wof:lastmodified":1566638516,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lorenzo Leon Felix (San Lorenzo)",
     "wof:parent_id":102074443,
     "wof:placetype":"locality",

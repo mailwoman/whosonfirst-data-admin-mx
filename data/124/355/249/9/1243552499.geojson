@@ -27,6 +27,12 @@
     "lbl:bbox":"-92.36286,15.27778,-92.32286,15.31778",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8598535551478: \"ba06c0e8-3e64-4f7c-b400-fcbc742219a3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -162,7 +168,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3514672
+        "gn:id":3514672,
+        "ovtr:id":"ba06c0e8-3e64-4f7c-b400-fcbc742219a3"
     },
     "wof:country":"MX",
     "wof:geomhash":"cc3174e145f518b615c49244d047038f",
@@ -176,7 +183,7 @@
         }
     ],
     "wof:id":1243552499,
-    "wof:lastmodified":1566634637,
+    "wof:lastmodified":1796066469,
     "wof:name":"Villahermosa",
     "wof:parent_id":102075727,
     "wof:placetype":"locality",

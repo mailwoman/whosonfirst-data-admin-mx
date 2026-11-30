@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.63833,18.89028,-98.59833,18.93028",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8137394613676: \"e81ac21c-32a3-4f8c-84df-428f55c57c57\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8864291
+        "gn:id":8864291,
+        "ovtr:id":"e81ac21c-32a3-4f8c-84df-428f55c57c57"
     },
     "wof:country":"MX",
     "wof:geomhash":"bda10852d66137b7e49b4678f8ec34bd",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259944123,
-    "wof:lastmodified":1566638480,
+    "wof:lastmodified":1796066469,
     "wof:name":"Guadalupe Cuilotepec (Santa Catarina Cuilotepec)",
     "wof:parent_id":102078399,
     "wof:placetype":"locality",

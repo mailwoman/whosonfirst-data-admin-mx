@@ -27,6 +27,12 @@
     "lbl:bbox":"-106.99972,28.18639,-106.95972,28.22639",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8227686633351: \"2e20e2f3-da75-42ea-bb45-d31fb74943c8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8867377
+        "gn:id":8867377,
+        "ovtr:id":"2e20e2f3-da75-42ea-bb45-d31fb74943c8"
     },
     "wof:country":"MX",
     "wof:geomhash":"876ce43bc0383eed2f700a86b4a63efb",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276788379,
-    "wof:lastmodified":1566624324,
+    "wof:lastmodified":1796066469,
     "wof:name":"Colonia Cusi (Ojo de Agua)",
     "wof:parent_id":102075321,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-101.0825,22.20361,-101.0425,22.24361",
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8737835709305: \"f0f2d85a-3d06-4c60-97f7-ea8f8f21b9ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8859618
+        "gn:id":8859618,
+        "ovtr:id":"f0f2d85a-3d06-4c60-97f7-ea8f8f21b9ad"
     },
     "wof:country":"MX",
     "wof:geomhash":"1617232f44d4da93db7574e6d03adeea",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226717809,
-    "wof:lastmodified":1566640962,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cerrito de Jaral",
     "wof:parent_id":102077209,
     "wof:placetype":"locality",

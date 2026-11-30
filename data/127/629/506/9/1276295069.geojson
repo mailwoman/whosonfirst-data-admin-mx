@@ -26,6 +26,12 @@
     "lbl:bbox":"-99.41771,19.40223,-99.37771,19.44223",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8910048813525: \"d56935a9-d507-4ce8-8220-3f0bc90c6a6b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9513899
+        "gn:id":9513899,
+        "ovtr:id":"d56935a9-d507-4ce8-8220-3f0bc90c6a6b"
     },
     "wof:country":"MX",
     "wof:geomhash":"b33b8357fd886ae54add85793acd4794",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276295069,
-    "wof:lastmodified":1566623288,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Unidad Huitzizilapan",
     "wof:parent_id":102074109,
     "wof:placetype":"locality",

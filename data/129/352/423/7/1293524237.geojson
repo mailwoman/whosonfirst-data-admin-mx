@@ -27,6 +27,12 @@
     "lbl:bbox":"-88.54644,20.63144,-88.50644,20.67144",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8255205502306: \"948cfeb4-1ceb-4c9f-a9b5-f23a5b87feaf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3822527
+        "gn:id":3822527,
+        "ovtr:id":"948cfeb4-1ceb-4c9f-a9b5-f23a5b87feaf"
     },
     "wof:country":"MX",
     "wof:geomhash":"a4a3e65af9d1e517666dd544e1f535cc",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293524237,
-    "wof:lastmodified":1566620184,
+    "wof:lastmodified":1796066469,
     "wof:name":"Xcalakoop",
     "wof:parent_id":102079121,
     "wof:placetype":"locality",

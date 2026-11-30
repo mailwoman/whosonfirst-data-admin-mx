@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.918,18.76561,-99.878,18.80561",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8233850620131: \"fb262dcd-113b-4df4-b3c7-65c2d9c7a272\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3817389
+        "gn:id":3817389,
+        "ovtr:id":"fb262dcd-113b-4df4-b3c7-65c2d9c7a272"
     },
     "wof:country":"MX",
     "wof:geomhash":"9c9997889dca561b7c4fb7e2918b06fe",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343631237,
-    "wof:lastmodified":1566616976,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maniatl de Guadalupe de Abajo",
     "wof:parent_id":102074061,
     "wof:placetype":"locality",

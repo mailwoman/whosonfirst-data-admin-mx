@@ -27,6 +27,12 @@
     "lbl:bbox":"-91.64717,16.87952,-91.60717,16.91952",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8821423632195: \"db7846a5-c661-4b9f-8171-1a54386d1ad2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3816310
+        "gn:id":3816310,
+        "ovtr:id":"db7846a5-c661-4b9f-8171-1a54386d1ad2"
     },
     "wof:country":"MX",
     "wof:geomhash":"0f0a469d01f1d1fe0a5ed8adbb15756e",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209312453,
-    "wof:lastmodified":1566625172,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ach Lum Monte Libano",
     "wof:parent_id":85633293,
     "wof:placetype":"locality",

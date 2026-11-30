@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.09751,17.45303,-99.05751,17.49303",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8439913625613: \"81e05e06-d34b-41ef-81b4-e9d40760d09c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8883068
+        "gn:id":8883068,
+        "ovtr:id":"81e05e06-d34b-41ef-81b4-e9d40760d09c"
     },
     "wof:country":"MX",
     "wof:geomhash":"5b0c1596395d4191df9e706701ce72f2",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1209201085,
-    "wof:lastmodified":1566627021,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rincon de Chautla",
     "wof:parent_id":85633293,
     "wof:placetype":"locality",

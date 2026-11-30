@@ -27,6 +27,12 @@
     "lbl:bbox":"-109.77,27.22444,-109.73,27.26444",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8318193626111: \"00078fa3-e9d7-4d51-a39f-f1529181e56f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8886021
+        "gn:id":8886021,
+        "ovtr:id":"00078fa3-e9d7-4d51-a39f-f1529181e56f"
     },
     "wof:country":"MX",
     "wof:geomhash":"d4d949937de5cf1e2bb38633e6c920f1",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1309872977,
-    "wof:lastmodified":1566633630,
+    "wof:lastmodified":1796066469,
     "wof:name":"Miguel de la Madrid Uno",
     "wof:parent_id":102074345,
     "wof:placetype":"locality",

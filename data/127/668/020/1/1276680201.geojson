@@ -27,6 +27,12 @@
     "lbl:bbox":"-107.8211,29.025,-107.7811,29.065",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8194038268076: \"0f131fe5-1f99-4974-85bd-272c665279b8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3975670
+        "gn:id":3975670,
+        "ovtr:id":"0f131fe5-1f99-4974-85bd-272c665279b8"
     },
     "wof:country":"MX",
     "wof:geomhash":"624fb4b599a0d2a5a650f14e0166b035",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1276680201,
-    "wof:lastmodified":1566623727,
+    "wof:lastmodified":1796066469,
     "wof:name":"Del Monte",
     "wof:parent_id":102075257,
     "wof:placetype":"locality",

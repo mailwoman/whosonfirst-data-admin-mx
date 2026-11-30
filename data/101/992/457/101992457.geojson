@@ -14,6 +14,12 @@
     "lbl:longitude":-99.469827,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8694831545703: \"f68c781c-88ec-41d4-aac4-17a1a3d4ba5d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":19.252013,
     "mps:longitude":-99.469827,
     "mz:hierarchy_label":1,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gp:id":124357
+        "gp:id":124357,
+        "ovtr:id":"f68c781c-88ec-41d4-aac4-17a1a3d4ba5d"
     },
     "wof:country":"MX",
     "wof:geomhash":"f84d9829ee678ec3c2c81bbde9881f26",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":101992457,
-    "wof:lastmodified":1566632732,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Pedregal de Guadalupe Hidalgo",
     "wof:parent_id":102074097,
     "wof:placetype":"locality",

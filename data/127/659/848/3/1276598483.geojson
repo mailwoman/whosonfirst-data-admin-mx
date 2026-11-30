@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.03103,20.8569,-97.99103,20.8969",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8551372722126: \"84767d9c-a57e-4712-9592-de8990e7cfe5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3515940
+        "gn:id":3515940,
+        "ovtr:id":"84767d9c-a57e-4712-9592-de8990e7cfe5"
     },
     "wof:country":"MX",
     "wof:geomhash":"871a5b0e0befae019177548a5f74a700",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276598483,
-    "wof:lastmodified":1566623597,
+    "wof:lastmodified":1796066469,
     "wof:name":"Teopancahuatl",
     "wof:parent_id":102077563,
     "wof:placetype":"locality",

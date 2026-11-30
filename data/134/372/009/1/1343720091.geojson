@@ -27,6 +27,12 @@
     "lbl:bbox":"-88.99806,19.765,-88.95806,19.805",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8743855381615: \"d99af536-7aa7-401b-9e2b-92623142245a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3822971
+        "gn:id":3822971,
+        "ovtr:id":"d99af536-7aa7-401b-9e2b-92623142245a"
     },
     "wof:country":"MX",
     "wof:geomhash":"ec1947c9058535f095ce9517325adaee",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343720091,
-    "wof:lastmodified":1566619330,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saczuquil",
     "wof:parent_id":102079239,
     "wof:placetype":"locality",

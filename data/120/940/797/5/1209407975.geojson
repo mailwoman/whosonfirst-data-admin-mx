@@ -27,6 +27,12 @@
     "lbl:bbox":"-92.6,16.91444,-92.56,16.95444",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8488317790324: \"3f7df881-dcb2-4326-a747-86396dab56eb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8873855
+        "gn:id":8873855,
+        "ovtr:id":"3f7df881-dcb2-4326-a747-86396dab56eb"
     },
     "wof:country":"MX",
     "wof:geomhash":"6384e07400a71a4bce190b396be69fb6",
@@ -48,7 +55,7 @@
         }
     ],
     "wof:id":1209407975,
-    "wof:lastmodified":1566626089,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yut-Uk'Um",
     "wof:parent_id":85633293,
     "wof:placetype":"locality",

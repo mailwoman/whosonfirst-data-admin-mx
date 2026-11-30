@@ -27,6 +27,12 @@
     "lbl:bbox":"-100.63833,25.80778,-100.59833,25.84778",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8577068823423: \"7e59b537-1cab-4fd2-a217-39f12c2a9206\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8867888
+        "gn:id":8867888,
+        "ovtr:id":"7e59b537-1cab-4fd2-a217-39f12c2a9206"
     },
     "wof:country":"MX",
     "wof:geomhash":"b819c610847eddb12b7d01cff29f9c01",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293748603,
-    "wof:lastmodified":1566622112,
+    "wof:lastmodified":1796066469,
     "wof:name":"Los Cerritos (Nuevos Cerritos)",
     "wof:parent_id":102078683,
     "wof:placetype":"locality",

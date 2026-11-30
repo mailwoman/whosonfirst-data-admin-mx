@@ -26,6 +26,12 @@
     "lbl:bbox":"-97.85254,18.02738,-97.81254,18.06738",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8520468794709: \"f19197ca-3b89-43a9-9701-5cfa454d27c2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3526685
+        "gn:id":3526685,
+        "ovtr:id":"f19197ca-3b89-43a9-9701-5cfa454d27c2"
     },
     "wof:country":"MX",
     "wof:geomhash":"7595679f2469ad26e2abba7648c08552",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226008875,
-    "wof:lastmodified":1566641700,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Miguel Ixtapan",
     "wof:parent_id":102076895,
     "wof:placetype":"locality",

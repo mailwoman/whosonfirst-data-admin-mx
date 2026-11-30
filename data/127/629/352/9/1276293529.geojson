@@ -27,6 +27,12 @@
     "lbl:bbox":"-100.05447,25.42826,-100.01447,25.46826",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8169623698211: \"d46a5c0e-5898-4942-bb73-d71fea00cc5d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4019848
+        "gn:id":4019848,
+        "ovtr:id":"d46a5c0e-5898-4942-bb73-d71fea00cc5d"
     },
     "wof:country":"MX",
     "wof:geomhash":"30aa3e779e34693bda960d6fc31d08a0",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276293529,
-    "wof:lastmodified":1566623264,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abras de Arriba",
     "wof:parent_id":102078681,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.795,19.63833,-98.755,19.67833",
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8250393552947: \"11b7a0a5-2f2c-4732-b6a7-b12638515382\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8858686
+        "gn:id":8858686,
+        "ovtr:id":"11b7a0a5-2f2c-4732-b6a7-b12638515382"
     },
     "wof:country":"MX",
     "wof:geomhash":"492f7c88584d48a6f46ad9df229a4926",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1309878401,
-    "wof:lastmodified":1566633620,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Francisco Tlaltica",
     "wof:parent_id":102073953,
     "wof:placetype":"locality",

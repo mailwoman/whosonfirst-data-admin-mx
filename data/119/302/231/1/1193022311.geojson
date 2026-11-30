@@ -27,6 +27,12 @@
     "lbl:bbox":"-89.47027,18.53548,-89.43027,18.57548",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8473175068671: \"13a9f31f-3c04-4ea3-b11e-20ad008c4cad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3821011
+        "gn:id":3821011,
+        "ovtr:id":"13a9f31f-3c04-4ea3-b11e-20ad008c4cad"
     },
     "wof:country":"MX",
     "wof:geomhash":"7db6a773ea8eab253093f64c6ecb1196",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1193022311,
-    "wof:lastmodified":1566628130,
+    "wof:lastmodified":1796066469,
     "wof:name":"Benito Juarez Dos",
     "wof:parent_id":102079223,
     "wof:placetype":"locality",

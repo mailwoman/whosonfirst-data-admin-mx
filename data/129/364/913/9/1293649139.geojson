@@ -27,6 +27,12 @@
     "lbl:bbox":"-97.4885,20.33056,-97.4485,20.37056",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8840760308440: \"09c98b0b-b248-4417-9037-ce202c371f24\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8724642
+        "gn:id":8724642,
+        "ovtr:id":"09c98b0b-b248-4417-9037-ce202c371f24"
     },
     "wof:country":"MX",
     "wof:geomhash":"7e47625fbb05eaa14ca37ff181643aad",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293649139,
-    "wof:lastmodified":1566620278,
+    "wof:lastmodified":1796066469,
     "wof:name":"Arroyo de las Lajas",
     "wof:parent_id":102077653,
     "wof:placetype":"locality",

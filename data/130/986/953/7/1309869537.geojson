@@ -27,6 +27,12 @@
     "lbl:bbox":"-101.87389,19.3575,-101.83389,19.3975",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8906172082191: \"0e6f6c40-7957-4971-80b5-df9fdde25f38\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8863982
+        "gn:id":8863982,
+        "ovtr:id":"0e6f6c40-7957-4971-80b5-df9fdde25f38"
     },
     "wof:country":"MX",
     "wof:geomhash":"8b854ecaefd11aa1d01835056fa84160",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1309869537,
-    "wof:lastmodified":1566633811,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mesa de Cazarez",
     "wof:parent_id":102074937,
     "wof:placetype":"locality",

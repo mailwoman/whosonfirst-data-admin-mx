@@ -27,6 +27,12 @@
     "lbl:bbox":"-97.0825,19.59861,-97.0425,19.63861",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8689637783734: \"2b7e480a-df28-49d3-9c7e-8d3414ea204e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3823242
+        "gn:id":3823242,
+        "ovtr:id":"2b7e480a-df28-49d3-9c7e-8d3414ea204e"
     },
     "wof:country":"MX",
     "wof:geomhash":"42f208fd567b743724d7343e127b85d1",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310254231,
-    "wof:lastmodified":1566629770,
+    "wof:lastmodified":1796066469,
     "wof:name":"Toxtlacuaya",
     "wof:parent_id":102077671,
     "wof:placetype":"locality",

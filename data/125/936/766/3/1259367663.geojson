@@ -27,6 +27,12 @@
     "lbl:bbox":"-104.39556,19.20306,-104.35556,19.24306",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8375291612274: \"efa2ac79-1fe1-46ec-9abf-d69a06e06cc0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4027861
+        "gn:id":4027861,
+        "ovtr:id":"efa2ac79-1fe1-46ec-9abf-d69a06e06cc0"
     },
     "wof:country":"MX",
     "wof:geomhash":"ec315cbd4276844132fe5b7ff74b7bac",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259367663,
-    "wof:lastmodified":1566637156,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huiscolotila",
     "wof:parent_id":102074529,
     "wof:placetype":"locality",

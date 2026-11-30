@@ -27,6 +27,12 @@
     "lbl:bbox":"-108.15675,28.07971,-108.11675,28.11971",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8589190716256: \"8f41f81d-3b8a-4949-b1df-9cd7fb324181\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4016242
+        "gn:id":4016242,
+        "ovtr:id":"8f41f81d-3b8a-4949-b1df-9cd7fb324181"
     },
     "wof:country":"MX",
     "wof:geomhash":"4854c5d37258879d4a3d94268c50f0bb",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1309710017,
-    "wof:lastmodified":1566633311,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cajurichic",
     "wof:parent_id":102075253,
     "wof:placetype":"locality",

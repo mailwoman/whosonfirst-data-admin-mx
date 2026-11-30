@@ -27,6 +27,12 @@
     "lbl:bbox":"-103.1451,23.00771,-103.1051,23.04771",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8211351896168: \"291624b7-5001-4574-9ab7-53f99848ea56\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3972734
+        "gn:id":3972734,
+        "ovtr:id":"291624b7-5001-4574-9ab7-53f99848ea56"
     },
     "wof:country":"MX",
     "wof:geomhash":"29982eda9cd3b17cdfecc3a907eeb8f1",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276494703,
-    "wof:lastmodified":1566624223,
+    "wof:lastmodified":1796066469,
     "wof:name":"Boca del Rio Chico",
     "wof:parent_id":102075379,
     "wof:placetype":"locality",

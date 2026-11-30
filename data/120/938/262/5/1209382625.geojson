@@ -27,6 +27,12 @@
     "lbl:bbox":"-101.34686,22.25735,-101.30686,22.29735",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8608344508568: \"449d373c-646b-400e-a9f0-4e01f23b94dd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -36,7 +42,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3973891
+        "gn:id":3973891,
+        "ovtr:id":"449d373c-646b-400e-a9f0-4e01f23b94dd"
     },
     "wof:country":"MX",
     "wof:geomhash":"4d84bc6a51720182f340f3aa24ffa1e1",
@@ -47,7 +54,7 @@
         }
     ],
     "wof:id":1209382625,
-    "wof:lastmodified":1566625235,
+    "wof:lastmodified":1796066469,
     "wof:name":"Temascalillo",
     "wof:parent_id":85633293,
     "wof:placetype":"locality",

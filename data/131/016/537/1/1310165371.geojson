@@ -27,6 +27,12 @@
     "lbl:bbox":"-97.68787,21.40279,-97.64787,21.44279",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8639891313814: \"1b0df8b1-88de-4f4c-91a3-3107e1a5d83f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8726880
+        "gn:id":8726880,
+        "ovtr:id":"1b0df8b1-88de-4f4c-91a3-3107e1a5d83f"
     },
     "wof:country":"MX",
     "wof:geomhash":"3bf21f6e9002077ea705c843b2138754",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310165371,
-    "wof:lastmodified":1566630662,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Cortez",
     "wof:parent_id":102077715,
     "wof:placetype":"locality",

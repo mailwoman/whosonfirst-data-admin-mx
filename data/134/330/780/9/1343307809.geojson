@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.34937,21.39135,-98.30937,21.43135",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8260385689648: \"f76aa0be-6a12-4d20-a1c7-f12d8fa405c5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8729118
+        "gn:id":8729118,
+        "ovtr:id":"f76aa0be-6a12-4d20-a1c7-f12d8fa405c5"
     },
     "wof:country":"MX",
     "wof:geomhash":"bea11af700727c98b3fc930800cb808e",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343307809,
-    "wof:lastmodified":1566616717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mancornadero Segundo",
     "wof:parent_id":102077717,
     "wof:placetype":"locality",

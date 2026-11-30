@@ -27,6 +27,12 @@
     "lbl:bbox":"-100.30586,25.57533,-100.26586,25.61533",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8170260389968: \"8ada538c-ba76-493b-8bab-3d083c87551d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8918074
+        "gn:id":8918074,
+        "ovtr:id":"8ada538c-ba76-493b-8bab-3d083c87551d"
     },
     "wof:country":"MX",
     "wof:geomhash":"e3bdc629b53b4679dd2a5efed3d203b5",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343932433,
-    "wof:lastmodified":1566618491,
+    "wof:lastmodified":1796066469,
     "wof:name":"Canadas del Sur",
     "wof:parent_id":102078687,
     "wof:placetype":"locality",

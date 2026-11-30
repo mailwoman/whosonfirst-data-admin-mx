@@ -27,6 +27,12 @@
     "lbl:bbox":"-91.13183,17.62506,-91.09183,17.66506",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8487342549192: \"8b558450-b7f3-46f6-87f3-1055208816fd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3518245
+        "gn:id":3518245,
+        "ovtr:id":"8b558450-b7f3-46f6-87f3-1055208816fd"
     },
     "wof:country":"MX",
     "wof:geomhash":"debc7d7e40b8d6742aef5475715423fe",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293731513,
-    "wof:lastmodified":1566622014,
+    "wof:lastmodified":1796066469,
     "wof:name":"Miguel Hidalgo Sacaola",
     "wof:parent_id":102075797,
     "wof:placetype":"locality",

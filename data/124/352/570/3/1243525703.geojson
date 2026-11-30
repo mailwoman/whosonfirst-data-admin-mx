@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.06501,20.49522,-98.02501,20.53522",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8033816258042: \"8695492b-0ae4-4d98-9d89-df5e0f6f6ef6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8723052
+        "gn:id":8723052,
+        "ovtr:id":"8695492b-0ae4-4d98-9d89-df5e0f6f6ef6"
     },
     "wof:country":"MX",
     "wof:geomhash":"8f109a6ba1a36ed0ff3f2249acd7fa39",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1243525703,
-    "wof:lastmodified":1566634612,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vistahermosa",
     "wof:parent_id":102078505,
     "wof:placetype":"locality",

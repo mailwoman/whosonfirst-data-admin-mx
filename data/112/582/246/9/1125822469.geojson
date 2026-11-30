@@ -18,6 +18,12 @@
     "lbl:longitude":-97.27555,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8437961942415: \"1f1a54a6-1d1c-4b25-aa45-77b7a975f49f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":10.0,
@@ -58,6 +64,7 @@
     "wof:concordances":{
         "gn:id":3515401,
         "gp:id":136273,
+        "ovtr:id":"1f1a54a6-1d1c-4b25-aa45-77b7a975f49f",
         "qs_pg:id":341808
     },
     "wof:country":"MX",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1125822469,
-    "wof:lastmodified":1566634307,
+    "wof:lastmodified":1796066469,
     "wof:name":"Patlanal\u00e1n",
     "wof:parent_id":102078191,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-92.3591,15.56608,-92.3191,15.60608",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8790033545195: \"70936e04-3707-4ff3-89a0-4e9593b1a724\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3528982
+        "gn:id":3528982,
+        "ovtr:id":"70936e04-3707-4ff3-89a0-4e9593b1a724"
     },
     "wof:country":"MX",
     "wof:geomhash":"3ab26b9bd415e27e194f1780875da60e",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1259676831,
-    "wof:lastmodified":1566638423,
+    "wof:lastmodified":1796066469,
     "wof:name":"Escobilla",
     "wof:parent_id":102075691,
     "wof:placetype":"locality",

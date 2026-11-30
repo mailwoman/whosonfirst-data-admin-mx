@@ -29,6 +29,21 @@
     "lbl:longitude":-110.961245,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":7.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 4004898: \"Hermosillo\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/4004898"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101993983 name=Nueva Espa\u00f1a language=spa privateuse=variant: \"Nueva Espa\u00f1a is the colonial viceroyalty of New Spain, not a name of Hermosillo.\"",
+            "property":"name:spa_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101993983 name=Nueva Espana language=spa privateuse=colloquial: \"Nueva Espa\u00f1a is the colonial viceroyalty of New Spain, not a name of Hermosillo.\"",
+            "property":"name:spa_x_colloquial"
+        }
+    ],
     "mps:latitude":29.08663,
     "mps:longitude":-110.961245,
     "mz:hierarchy_label":1,
@@ -214,14 +229,8 @@
     "name:slk_x_preferred":[
         "Hermosillo"
     ],
-    "name:spa_x_colloquial":[
-        "Nueva Espana"
-    ],
     "name:spa_x_preferred":[
         "Hermosillo"
-    ],
-    "name:spa_x_variant":[
-        "Nueva Espa\u00f1a"
     ],
     "name:srd_x_preferred":[
         "Ermosiddu"
@@ -414,7 +423,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "fct:id":"01bfc6d0-8f76-11e1-848f-cfd5bf3ef515",
-        "gn:id":4011587,
+        "gn:id":4004898,
         "gp:id":124785,
         "qs_pg:id":775505,
         "wd:id":"Q189138",
@@ -449,7 +458,7 @@
     "wof:lang":[
         "spa"
     ],
-    "wof:lastmodified":1706240396,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hermosillo",
     "wof:parent_id":102074513,
     "wof:placetype":"locality",

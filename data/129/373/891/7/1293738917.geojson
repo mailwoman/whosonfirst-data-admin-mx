@@ -27,6 +27,12 @@
     "lbl:bbox":"-105.81448,22.94642,-105.77448,22.98642",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8890348864142: \"f7a6640f-2cdd-46b7-be94-5102a8dfed22\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8880673
+        "gn:id":8880673,
+        "ovtr:id":"f7a6640f-2cdd-46b7-be94-5102a8dfed22"
     },
     "wof:country":"MX",
     "wof:geomhash":"ce7329588d0f72f5ccb80fa4df00736c",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293738917,
-    "wof:lastmodified":1566622038,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Valamo",
     "wof:parent_id":102074315,
     "wof:placetype":"locality",

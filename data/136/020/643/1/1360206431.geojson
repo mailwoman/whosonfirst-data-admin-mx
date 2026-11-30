@@ -27,6 +27,12 @@
     "lbl:bbox":"-106.9929,28.78725,-106.9529,28.82725",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8360197476897: \"d43fd9c2-5bf3-489a-9b84-baf245288dbc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4018193
+        "gn:id":4018193,
+        "ovtr:id":"d43fd9c2-5bf3-489a-9b84-baf245288dbc"
     },
     "wof:country":"MX",
     "wof:geomhash":"68a8579d98dc876b1175b97517fd82cd",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1360206431,
-    "wof:lastmodified":1566631837,
+    "wof:lastmodified":1796066469,
     "wof:name":"Arroyo del Agua",
     "wof:parent_id":102075281,
     "wof:placetype":"locality",

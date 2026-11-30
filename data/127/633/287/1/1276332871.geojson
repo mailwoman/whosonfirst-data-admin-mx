@@ -27,6 +27,12 @@
     "lbl:bbox":"-91.75917,17.5125,-91.71917,17.5525",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8020907861017: \"5ab5a322-5c11-455c-b943-4336aea3f94a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8890581
+        "gn:id":8890581,
+        "ovtr:id":"5ab5a322-5c11-455c-b943-4336aea3f94a"
     },
     "wof:country":"MX",
     "wof:geomhash":"c5938b4dae85d20cfdda5a193c374193",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276332871,
-    "wof:lastmodified":1566623331,
+    "wof:lastmodified":1796066469,
     "wof:name":"Estrella de Belen 2da. Seccion",
     "wof:parent_id":102075527,
     "wof:placetype":"locality",

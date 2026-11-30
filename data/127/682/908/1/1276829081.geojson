@@ -27,6 +27,12 @@
     "lbl:bbox":"-97.6266,20.30762,-97.5866,20.34762",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8371964202617: \"ab52a92a-b7c7-4966-983b-1d0dcc279c4f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8724619
+        "gn:id":8724619,
+        "ovtr:id":"ab52a92a-b7c7-4966-983b-1d0dcc279c4f"
     },
     "wof:country":"MX",
     "wof:geomhash":"f84c3f067f9fc6c056848b6ed6630454",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276829081,
-    "wof:lastmodified":1566624189,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Andresito",
     "wof:parent_id":102077495,
     "wof:placetype":"locality",

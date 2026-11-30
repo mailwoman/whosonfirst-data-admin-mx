@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.96147,16.65261,-98.92147,16.69261",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8475417119168: \"827e96a9-3946-46b1-8f9b-f3810566593a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8880595
+        "gn:id":8880595,
+        "ovtr:id":"827e96a9-3946-46b1-8f9b-f3810566593a"
     },
     "wof:country":"MX",
     "wof:geomhash":"dae1841c843cf3476dd8ce1f508120d1",
@@ -48,7 +55,7 @@
         }
     ],
     "wof:id":1209300905,
-    "wof:lastmodified":1566625537,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Maguey",
     "wof:parent_id":85633293,
     "wof:placetype":"locality",

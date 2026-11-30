@@ -27,6 +27,12 @@
     "lbl:bbox":"-108.64756,25.64348,-108.60756,25.68348",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8495194200658: \"bcc11f63-8ccd-4f76-84a0-76252546af62\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9024873
+        "gn:id":9024873,
+        "ovtr:id":"bcc11f63-8ccd-4f76-84a0-76252546af62"
     },
     "wof:country":"MX",
     "wof:geomhash":"656dce0c1ea2b6e209d5d3bd2d75130b",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293068805,
-    "wof:lastmodified":1566620131,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Tasito",
     "wof:parent_id":102074321,
     "wof:placetype":"locality",

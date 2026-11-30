@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.71334,17.84023,-98.67334,17.88023",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8739595240642: \"a267eee9-dade-45a9-8255-4a0091d1f670\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8892134
+        "gn:id":8892134,
+        "ovtr:id":"a267eee9-dade-45a9-8255-4a0091d1f670"
     },
     "wof:country":"MX",
     "wof:geomhash":"926f98399e0d2077526deb9f9e711018",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243044547,
-    "wof:lastmodified":1566635822,
+    "wof:lastmodified":1796066469,
     "wof:name":"Metlatijca",
     "wof:parent_id":102073847,
     "wof:placetype":"locality",

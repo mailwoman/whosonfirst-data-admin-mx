@@ -27,6 +27,12 @@
     "lbl:bbox":"-94.51083,17.76056,-94.47083,17.80056",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8111306417020: \"773e17d2-bc58-4dad-94f2-ffe4d3bbd32a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8888210
+        "gn:id":8888210,
+        "ovtr:id":"773e17d2-bc58-4dad-94f2-ffe4d3bbd32a"
     },
     "wof:country":"MX",
     "wof:geomhash":"1178d0b18fc841fc9855cc94caa640b8",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259732967,
-    "wof:lastmodified":1566638699,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nuevo Zaragoza",
     "wof:parent_id":102077617,
     "wof:placetype":"locality",

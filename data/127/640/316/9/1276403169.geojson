@@ -27,6 +27,12 @@
     "lbl:bbox":"-102.14139,20.18194,-102.10139,20.22194",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8922756971827: \"d3dba42a-e9e7-4649-850f-38f16de634de\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8875036
+        "gn:id":8875036,
+        "ovtr:id":"d3dba42a-e9e7-4649-850f-38f16de634de"
     },
     "wof:country":"MX",
     "wof:geomhash":"5e734331fdfd4eca75cda163c84982f7",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276403169,
-    "wof:lastmodified":1566624362,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Vicente (La Loma)",
     "wof:parent_id":102075099,
     "wof:placetype":"locality",

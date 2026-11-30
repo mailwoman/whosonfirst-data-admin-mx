@@ -27,6 +27,12 @@
     "lbl:bbox":"-109.81619,29.84813,-109.77619,29.88813",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8869880282283: \"d4ffd498-0870-4a34-8fac-88fd3cf3d5eb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9027876
+        "gn:id":9027876,
+        "ovtr:id":"d4ffd498-0870-4a34-8fac-88fd3cf3d5eb"
     },
     "wof:country":"MX",
     "wof:geomhash":"48e97a81b3f8c9127ef924b4f5744daa",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1327401215,
-    "wof:lastmodified":1566613865,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gueero Leon",
     "wof:parent_id":102074381,
     "wof:placetype":"locality",

@@ -14,6 +14,13 @@
     "lbl:longitude":-101.749791,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 8858096: \"Centro Familiar la Soledad\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/8858096"
+        }
+    ],
     "mps:latitude":21.135542,
     "mps:longitude":-101.749791,
     "mz:hierarchy_label":1,
@@ -42,7 +49,9 @@
         102077349
     ],
     "wof:breaches":[],
-    "wof:concordances":{},
+    "wof:concordances":{
+        "gn:id":8858096
+    },
     "wof:country":"MX",
     "wof:geomhash":"6e41ac922ab105ddf2c4e95cc8613f41",
     "wof:hierarchy":[
@@ -55,7 +64,7 @@
         }
     ],
     "wof:id":101996677,
-    "wof:lastmodified":1566632410,
+    "wof:lastmodified":1796066469,
     "wof:name":"Centro Familiar la Soledad",
     "wof:parent_id":102077349,
     "wof:placetype":"locality",

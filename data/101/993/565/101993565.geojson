@@ -14,6 +14,13 @@
     "lbl:longitude":-117.032385,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 8858094: \"P\u00f3rticos de San Antonio\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/8858094"
+        }
+    ],
     "mps:latitude":32.440082,
     "mps:longitude":-117.032385,
     "mz:hierarchy_label":1,
@@ -62,6 +69,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":8858094,
         "gp:id":55905787,
         "wd:id":"Q394921"
     },
@@ -77,7 +85,7 @@
         }
     ],
     "wof:id":101993565,
-    "wof:lastmodified":1566632792,
+    "wof:lastmodified":1796066469,
     "wof:name":"P\u00f3rticos de San Antonio",
     "wof:parent_id":102074501,
     "wof:placetype":"locality",

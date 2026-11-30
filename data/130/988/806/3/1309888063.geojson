@@ -28,6 +28,12 @@
     "lbl:bbox":"-99.92166,19.82524,-99.88166,19.86524",
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8953203660242: \"670ab867-4393-45bc-9641-7cf5d982007b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3516844
+        "gn:id":3516844,
+        "ovtr:id":"670ab867-4393-45bc-9641-7cf5d982007b"
     },
     "wof:country":"MX",
     "wof:geomhash":"0fa6a05554fda50148fb2fbaa8f53108",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1309888063,
-    "wof:lastmodified":1566633757,
+    "wof:lastmodified":1796066469,
     "wof:name":"Santo Domingo Shomege (Shomege)",
     "wof:parent_id":102074199,
     "wof:placetype":"locality",

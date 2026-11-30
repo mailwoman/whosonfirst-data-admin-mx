@@ -27,6 +27,12 @@
     "lbl:bbox":"-111.13708,24.78165,-111.09708,24.82165",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8135445740332: \"cda602d6-f52a-49b8-aa41-9b4e2d9557c5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9195721
+        "gn:id":9195721,
+        "ovtr:id":"cda602d6-f52a-49b8-aa41-9b4e2d9557c5"
     },
     "wof:country":"MX",
     "wof:geomhash":"fb1cfdeed2fbffd292997b4bb901cf38",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310502431,
-    "wof:lastmodified":1566631085,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aguei Viejo",
     "wof:parent_id":102074519,
     "wof:placetype":"locality",

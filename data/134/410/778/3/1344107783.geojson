@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.51861,22.85611,-99.47861,22.89611",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8270409553545: \"a1c37cea-cca1-476f-be2c-a537e6467691\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8878895
+        "gn:id":8878895,
+        "ovtr:id":"a1c37cea-cca1-476f-be2c-a537e6467691"
     },
     "wof:country":"MX",
     "wof:geomhash":"fad6b5f6f160c5839f77d1e568561214",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1344107783,
-    "wof:lastmodified":1566618728,
+    "wof:lastmodified":1796066469,
     "wof:name":"Praxedis Guerrero (Callejones)",
     "wof:parent_id":102078907,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-110.84417,23.98417,-110.80417,24.02417",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8961132987928: \"1c379796-8e88-4e9a-be30-219e9f29a182\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8878799
+        "gn:id":8878799,
+        "ovtr:id":"1c379796-8e88-4e9a-be30-219e9f29a182"
     },
     "wof:country":"MX",
     "wof:geomhash":"db064a0d3b4aef0578d1f87ae8072bf3",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276119147,
-    "wof:lastmodified":1566623324,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ley Federal de Reforma Agraria Dos",
     "wof:parent_id":102074519,
     "wof:placetype":"locality",

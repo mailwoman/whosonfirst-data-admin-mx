@@ -27,6 +27,12 @@
     "lbl:bbox":"-97.91669,22.80856,-97.87669,22.84856",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8924707093616: \"04ffa399-cd85-454f-ba15-021250db61f9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8688834
+        "gn:id":8688834,
+        "ovtr:id":"04ffa399-cd85-454f-ba15-021250db61f9"
     },
     "wof:country":"MX",
     "wof:geomhash":"69fe78ecb96578e09b3f9f34d95e2936",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1209866977,
-    "wof:lastmodified":1566627590,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pozo de Granadillas",
     "wof:parent_id":102078895,
     "wof:placetype":"locality",

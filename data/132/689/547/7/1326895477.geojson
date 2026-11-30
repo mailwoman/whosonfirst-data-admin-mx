@@ -27,6 +27,12 @@
     "lbl:bbox":"-100.59366,24.50569,-100.55366,24.54569",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8508655737867: \"fff3b2f8-eba7-4ad2-8aa8-6f84e9ae74dd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4022590
+        "gn:id":4022590,
+        "ovtr:id":"fff3b2f8-eba7-4ad2-8aa8-6f84e9ae74dd"
     },
     "wof:country":"MX",
     "wof:geomhash":"4cffc4a0f130c86bf479eaeb4de3fd6a",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1326895477,
-    "wof:lastmodified":1566613228,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Antonio de Gonzalez",
     "wof:parent_id":102078769,
     "wof:placetype":"locality",

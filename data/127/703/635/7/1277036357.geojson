@@ -27,6 +27,12 @@
     "lbl:bbox":"-97.66894,18.08773,-97.62894,18.12773",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8349272223502: \"984f4f00-dd07-43da-8231-4823e6e92bb7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3801162
+        "gn:id":3801162,
+        "ovtr:id":"984f4f00-dd07-43da-8231-4823e6e92bb7"
     },
     "wof:country":"MX",
     "wof:geomhash":"1e48a48096ee14baf119dd259831a467",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1277036357,
-    "wof:lastmodified":1566624033,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nochistlan",
     "wof:parent_id":102076753,
     "wof:placetype":"locality",

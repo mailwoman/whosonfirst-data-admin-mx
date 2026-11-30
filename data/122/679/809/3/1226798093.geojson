@@ -27,6 +27,12 @@
     "lbl:bbox":"-103.03563,22.88659,-102.99563,22.92659",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8724855592327: \"b8c6fa24-0a58-43ff-8e48-9aa1b7f25f31\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3972727
+        "gn:id":3972727,
+        "ovtr:id":"b8c6fa24-0a58-43ff-8e48-9aa1b7f25f31"
     },
     "wof:country":"MX",
     "wof:geomhash":"ed884c52e5427c53d730145ff290b44b",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226798093,
-    "wof:lastmodified":1566641207,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ermita de los Correas",
     "wof:parent_id":102075389,
     "wof:placetype":"locality",

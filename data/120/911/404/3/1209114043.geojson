@@ -27,6 +27,12 @@
     "lbl:bbox":"-115.31498,32.27374,-115.27498,32.31374",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8233400402976: \"ac4717ba-1894-4fb9-8a98-7a77b63e6a72\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4011673
+        "gn:id":4011673,
+        "ovtr:id":"ac4717ba-1894-4fb9-8a98-7a77b63e6a72"
     },
     "wof:country":"MX",
     "wof:geomhash":"3e10b9fb4413eeee598cb046c840fd33",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209114043,
-    "wof:lastmodified":1566626935,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cucapah Indigena",
     "wof:parent_id":85633293,
     "wof:placetype":"locality",

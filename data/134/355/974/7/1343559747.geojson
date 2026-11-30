@@ -26,6 +26,12 @@
     "lbl:bbox":"-92.36992,15.55759,-92.32992,15.59759",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8807192478635: \"5b130a78-7247-4b1e-9f3e-bc86d97fdab6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -143,7 +149,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11262220
+        "gn:id":11262220,
+        "ovtr:id":"5b130a78-7247-4b1e-9f3e-bc86d97fdab6"
     },
     "wof:country":"MX",
     "wof:geomhash":"a15fe03c9cea5be12b48a677ffa52dd9",
@@ -157,7 +164,7 @@
         }
     ],
     "wof:id":1343559747,
-    "wof:lastmodified":1636492221,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vicente Guerrero",
     "wof:parent_id":102075691,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-102.84447,20.36317,-102.80447,20.40317",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8795963639133: \"01cb95fa-2d5e-4537-bba8-1c303330b566\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3985623
+        "gn:id":3985623,
+        "ovtr:id":"01cb95fa-2d5e-4537-bba8-1c303330b566"
     },
     "wof:country":"MX",
     "wof:geomhash":"3613b70f62ca34fbd4b57b28c6207914",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1326801009,
-    "wof:lastmodified":1566613253,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Luis de Agua Caliente",
     "wof:parent_id":102074829,
     "wof:placetype":"locality",

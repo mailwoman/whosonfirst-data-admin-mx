@@ -27,6 +27,12 @@
     "lbl:bbox":"-100.99683,22.5169,-100.95683,22.5569",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8813058233251: \"a6d82cbf-133b-4e65-8134-1bf63dbcb083\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4014801
+        "gn:id":4014801,
+        "ovtr:id":"a6d82cbf-133b-4e65-8134-1bf63dbcb083"
     },
     "wof:country":"MX",
     "wof:geomhash":"2ccfe778dd50e7b800dc1526c5acd0c2",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1293358189,
-    "wof:lastmodified":1566621202,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cerrito de Zavala",
     "wof:parent_id":102077193,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-100.1661,18.52686,-100.1261,18.56686",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8783003203173: \"ea8797ae-4375-4c34-aa94-a59b4ca069bf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4026182
+        "gn:id":4026182,
+        "ovtr:id":"ea8797ae-4375-4c34-aa94-a59b4ca069bf"
     },
     "wof:country":"MX",
     "wof:geomhash":"a3db13f94b1c1a0f1d4277ba19f26959",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226014595,
-    "wof:lastmodified":1566641575,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Tordal",
     "wof:parent_id":102074011,
     "wof:placetype":"locality",

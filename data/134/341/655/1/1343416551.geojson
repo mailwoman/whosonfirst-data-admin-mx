@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.80167,21.33611,-98.76167,21.37611",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8849898377644: \"afd56be8-496a-42f6-8027-451d4a76a8ea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8863966
+        "gn:id":8863966,
+        "ovtr:id":"afd56be8-496a-42f6-8027-451d4a76a8ea"
     },
     "wof:country":"MX",
     "wof:geomhash":"4eeb89880408bbbece93cb652d650f16",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343416551,
-    "wof:lastmodified":1566617657,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pitzoteyo",
     "wof:parent_id":102077129,
     "wof:placetype":"locality",

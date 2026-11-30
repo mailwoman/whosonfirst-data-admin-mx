@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.58363,21.01623,-98.54363,21.05623",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8462112599781: \"6584bb35-4291-44ea-b275-a7fb0e627ae2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8722564
+        "gn:id":8722564,
+        "ovtr:id":"6584bb35-4291-44ea-b275-a7fb0e627ae2"
     },
     "wof:country":"MX",
     "wof:geomhash":"3bf66ec4d8d514db946f2d8083cb9b6a",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1260151877,
-    "wof:lastmodified":1566628599,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cuamapil",
     "wof:parent_id":102078565,
     "wof:placetype":"locality",

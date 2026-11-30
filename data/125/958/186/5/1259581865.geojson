@@ -27,6 +27,12 @@
     "lbl:bbox":"-92.0525,17.54889,-92.0125,17.58889",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8617164848985: \"00d74748-37b6-462b-9f4f-cf5f923fcfca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8886069
+        "gn:id":8886069,
+        "ovtr:id":"00d74748-37b6-462b-9f4f-cf5f923fcfca"
     },
     "wof:country":"MX",
     "wof:geomhash":"de52d5e92c3c2afb155c323d9a101032",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259581865,
-    "wof:lastmodified":1566638441,
+    "wof:lastmodified":1796066469,
     "wof:name":"Victoria Campesina II",
     "wof:parent_id":102075717,
     "wof:placetype":"locality",

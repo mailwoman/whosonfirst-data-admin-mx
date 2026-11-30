@@ -27,6 +27,12 @@
     "lbl:bbox":"-89.33,18.22056,-89.29,18.26056",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8715776373993: \"5c60018b-e328-4bc1-b86c-7237d5a8eba6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8864353
+        "gn:id":8864353,
+        "ovtr:id":"5c60018b-e328-4bc1-b86c-7237d5a8eba6"
     },
     "wof:country":"MX",
     "wof:geomhash":"b3558bf4f269fb48ffbec1454e74900e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293612641,
-    "wof:lastmodified":1566621015,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Virgencita de la Candelaria",
     "wof:parent_id":102079223,
     "wof:placetype":"locality",

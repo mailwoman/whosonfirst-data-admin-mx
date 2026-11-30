@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.22514,20.16377,-99.18514,20.20377",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8883760158357: \"e8403f3b-27dc-46b9-90fe-d1809012cd4c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3522928
+        "gn:id":3522928,
+        "ovtr:id":"e8403f3b-27dc-46b9-90fe-d1809012cd4c"
     },
     "wof:country":"MX",
     "wof:geomhash":"1e340a717b09daf9aae4c2492074c86e",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276625815,
-    "wof:lastmodified":1566624819,
+    "wof:lastmodified":1796066469,
     "wof:name":"Motovatha",
     "wof:parent_id":102078609,
     "wof:placetype":"locality",

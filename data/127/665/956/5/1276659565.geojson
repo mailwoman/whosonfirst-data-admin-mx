@@ -27,6 +27,12 @@
     "lbl:bbox":"-114.82639,32.61111,-114.78639,32.65111",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8151934820449: \"43b3c607-d697-4f8a-ad92-06d069235d8b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8581406
+        "gn:id":8581406,
+        "ovtr:id":"43b3c607-d697-4f8a-ad92-06d069235d8b"
     },
     "wof:country":"MX",
     "wof:geomhash":"838ee7bfe261d09c42036c1e14c245df",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276659565,
-    "wof:lastmodified":1566624897,
+    "wof:lastmodified":1796066469,
     "wof:name":"Colonia Leyes de Reforma",
     "wof:parent_id":102074507,
     "wof:placetype":"locality",

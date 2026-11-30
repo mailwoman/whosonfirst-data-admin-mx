@@ -27,6 +27,12 @@
     "lbl:bbox":"-92.15667,17.76111,-92.11667,17.80111",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8448388880868: \"685ca515-56b2-444d-946c-bd481ac01b19\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8868412
+        "gn:id":8868412,
+        "ovtr:id":"685ca515-56b2-444d-946c-bd481ac01b19"
     },
     "wof:country":"MX",
     "wof:geomhash":"8313d29d61bd33c82ece17d81d8ceada",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1209677007,
-    "wof:lastmodified":1566626642,
+    "wof:lastmodified":1796066469,
     "wof:name":"Corralillo 2da. Seccion (La Princesa)",
     "wof:parent_id":85633293,
     "wof:placetype":"locality",

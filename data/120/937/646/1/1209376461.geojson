@@ -27,6 +27,12 @@
     "lbl:bbox":"-95.89565,17.00601,-95.85565,17.04601",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8808831581284: \"3b903544-be1e-40fe-9a04-30b8e5e49982\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3762757
+        "gn:id":3762757,
+        "ovtr:id":"3b903544-be1e-40fe-9a04-30b8e5e49982"
     },
     "wof:country":"MX",
     "wof:geomhash":"21be76de1a2bf2a95d1b2417595bbade",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1209376461,
-    "wof:lastmodified":1566625638,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Isidro Huayapan",
     "wof:parent_id":85633293,
     "wof:placetype":"locality",

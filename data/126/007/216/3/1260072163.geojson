@@ -27,6 +27,12 @@
     "lbl:bbox":"-108.5077,27.50847,-108.4677,27.54847",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8682191518786: \"ddb6eb08-380b-438f-a645-8dc94fb95abd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -147,7 +153,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4005376
+        "gn:id":4005376,
+        "ovtr:id":"ddb6eb08-380b-438f-a645-8dc94fb95abd"
     },
     "wof:country":"MX",
     "wof:geomhash":"df1d5a7dedfb2d8c02e91fedbc054ce6",
@@ -161,7 +168,7 @@
         }
     ],
     "wof:id":1260072163,
-    "wof:lastmodified":1566628839,
+    "wof:lastmodified":1796066469,
     "wof:name":"Guadalupe Victoria",
     "wof:parent_id":102075235,
     "wof:placetype":"locality",

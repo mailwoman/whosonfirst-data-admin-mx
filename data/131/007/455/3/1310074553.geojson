@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.56444,18.90972,-98.52444,18.94972",
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8493687641137: \"b110a2fa-e025-4039-89d9-cc149a7c4a22\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8858777
+        "gn:id":8858777,
+        "ovtr:id":"b110a2fa-e025-4039-89d9-cc149a7c4a22"
     },
     "wof:country":"MX",
     "wof:geomhash":"213fc4cb60bd224d7727cdccc98d8302",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310074553,
-    "wof:lastmodified":1566630040,
+    "wof:lastmodified":1796066469,
     "wof:name":"Colonia Agricola de Ocotepec (Colonia San Jose)",
     "wof:parent_id":102078035,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-101.78,19.255,-101.74,19.295",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8199508404423: \"124bc0bd-bddb-42fe-8739-26fca67d503e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8861863
+        "gn:id":8861863,
+        "ovtr:id":"124bc0bd-bddb-42fe-8739-26fca67d503e"
     },
     "wof:country":"MX",
     "wof:geomhash":"8e031a04765dda122bbcd4c1010ecb6f",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1326611443,
-    "wof:lastmodified":1566613626,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Jose de Chuen",
     "wof:parent_id":102074927,
     "wof:placetype":"locality",

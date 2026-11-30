@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.11322,16.96826,-99.07322,17.00826",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8268905212599: \"a4e13559-be89-4968-b7a1-c0db2f2f08f1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8869294
+        "gn:id":8869294,
+        "ovtr:id":"a4e13559-be89-4968-b7a1-c0db2f2f08f1"
     },
     "wof:country":"MX",
     "wof:geomhash":"1ec56cd61c58375d82d8db7c2fc7d86f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343748363,
-    "wof:lastmodified":1566619189,
+    "wof:lastmodified":1796066469,
     "wof:name":"Unidad Habitacional Magisterial",
     "wof:parent_id":102073823,
     "wof:placetype":"locality",

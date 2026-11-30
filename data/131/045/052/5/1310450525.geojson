@@ -27,6 +27,12 @@
     "lbl:bbox":"-103.49307,23.67533,-103.45307,23.71533",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8024229572939: \"8f016c61-24b0-46af-8c63-5b3e3c33c4a1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4004133
+        "gn:id":4004133,
+        "ovtr:id":"8f016c61-24b0-46af-8c63-5b3e3c33c4a1"
     },
     "wof:country":"MX",
     "wof:geomhash":"8774531e5320a21c82f755c5931f918a",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310450525,
-    "wof:lastmodified":1566630500,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jaltomate",
     "wof:parent_id":102075415,
     "wof:placetype":"locality",

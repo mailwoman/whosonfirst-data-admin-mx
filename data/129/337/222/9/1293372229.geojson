@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.95325,19.07205,-99.91325,19.11205",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8941535770031: \"5e7ee979-abc6-45a4-a7c2-ec0ddd8f9b96\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3826864
+        "gn:id":3826864,
+        "ovtr:id":"5e7ee979-abc6-45a4-a7c2-ec0ddd8f9b96"
     },
     "wof:country":"MX",
     "wof:geomhash":"32010ddd4e13512c9970f01ffb7a09ce",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293372229,
-    "wof:lastmodified":1566620072,
+    "wof:lastmodified":1796066469,
     "wof:name":"Estancia de Tequesquipan",
     "wof:parent_id":102074051,
     "wof:placetype":"locality",

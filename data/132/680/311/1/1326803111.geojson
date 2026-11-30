@@ -27,6 +27,12 @@
     "lbl:bbox":"-100.04977,18.93197,-100.00977,18.97197",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8843976274543: \"b2d73227-9036-44b5-8f72-5dc1089a2d5b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4026470
+        "gn:id":4026470,
+        "ovtr:id":"b2d73227-9036-44b5-8f72-5dc1089a2d5b"
     },
     "wof:country":"MX",
     "wof:geomhash":"97e694ae6d06caf293e86a0cd6f4497d",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1326803111,
-    "wof:lastmodified":1566613269,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pena Redonda",
     "wof:parent_id":102074069,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-105.34853,21.66083,-105.30853,21.70083",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8273798485066: \"efb70574-01a9-4839-bdae-43c6516ab97b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3996931
+        "gn:id":3996931,
+        "ovtr:id":"efb70574-01a9-4839-bdae-43c6516ab97b"
     },
     "wof:country":"MX",
     "wof:geomhash":"2e1d038c392f72e407cda43a0ba67817",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1259646203,
-    "wof:lastmodified":1566637562,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Madrigaleno",
     "wof:parent_id":102074591,
     "wof:placetype":"locality",

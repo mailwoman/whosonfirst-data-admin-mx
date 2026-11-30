@@ -27,6 +27,12 @@
     "lbl:bbox":"-105.25935,21.33298,-105.21935,21.37298",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8825847323478: \"31f4951e-6936-4a60-89d0-04c1b8eab249\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3992332
+        "gn:id":3992332,
+        "ovtr:id":"31f4951e-6936-4a60-89d0-04c1b8eab249"
     },
     "wof:country":"MX",
     "wof:geomhash":"00d30a9763eceee445184eeca06e94fe",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1259458743,
-    "wof:lastmodified":1566638798,
+    "wof:lastmodified":1796066469,
     "wof:name":"Platanitos",
     "wof:parent_id":102074585,
     "wof:placetype":"locality",

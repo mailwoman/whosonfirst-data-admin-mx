@@ -26,6 +26,12 @@
     "lbl:bbox":"-98.00455,21.96634,-97.96455,22.00634",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8432086824422: \"2e54eaa5-3bb6-4a5c-9996-443acb5e414a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11210063
+        "gn:id":11210063,
+        "ovtr:id":"2e54eaa5-3bb6-4a5c-9996-443acb5e414a"
     },
     "wof:country":"MX",
     "wof:geomhash":"bf3e3f25b138c01a87858780edcca199",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276173373,
-    "wof:lastmodified":1566622885,
+    "wof:lastmodified":1796066469,
     "wof:name":"Estacion Quebrache",
     "wof:parent_id":102077711,
     "wof:placetype":"locality",

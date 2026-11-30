@@ -27,6 +27,12 @@
     "lbl:bbox":"-105.9758,26.67908,-105.9358,26.71908",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8066791734414: \"94f1691d-88ac-4e98-9a8e-02e563bc5382\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3991631
+        "gn:id":3991631,
+        "ovtr:id":"94f1691d-88ac-4e98-9a8e-02e563bc5382"
     },
     "wof:country":"MX",
     "wof:geomhash":"a25ac3af60560d4378c958ea8af29a37",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1344245577,
-    "wof:lastmodified":1566617429,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Providencia",
     "wof:parent_id":102075211,
     "wof:placetype":"locality",

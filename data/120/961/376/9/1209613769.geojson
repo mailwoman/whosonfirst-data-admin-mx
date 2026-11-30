@@ -27,6 +27,12 @@
     "lbl:bbox":"-92.49556,17.00639,-92.45556,17.04639",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8311524524546: \"8bf0ce54-8a70-477e-81f7-bc0a3a6cce35\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8876867
+        "gn:id":8876867,
+        "ovtr:id":"8bf0ce54-8a70-477e-81f7-bc0a3a6cce35"
     },
     "wof:country":"MX",
     "wof:geomhash":"11f989496f0f500768877121bc75798d",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1209613769,
-    "wof:lastmodified":1566626513,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Martin Caballero",
     "wof:parent_id":85633293,
     "wof:placetype":"locality",

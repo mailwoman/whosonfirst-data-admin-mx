@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.98466,19.11275,-99.94466,19.15275",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8660391325740: \"304e62fb-42c9-4fa9-93d7-e38e38f88a79\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3826868
+        "gn:id":3826868,
+        "ovtr:id":"304e62fb-42c9-4fa9-93d7-e38e38f88a79"
     },
     "wof:country":"MX",
     "wof:geomhash":"3f5bb2eaad83920137e012afbf71b254",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293853691,
-    "wof:lastmodified":1566620776,
+    "wof:lastmodified":1796066469,
     "wof:name":"Potrero de San Jose",
     "wof:parent_id":102074051,
     "wof:placetype":"locality",

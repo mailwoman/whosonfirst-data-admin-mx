@@ -27,6 +27,12 @@
     "lbl:bbox":"-105.52694,22.77694,-105.48694,22.81694",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8827075256062: \"40b1d3bb-a61f-4e83-ae97-95a9ab3bc56e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8891930
+        "gn:id":8891930,
+        "ovtr:id":"40b1d3bb-a61f-4e83-ae97-95a9ab3bc56e"
     },
     "wof:country":"MX",
     "wof:geomhash":"2bccbd0c071c467f2f1b807a872c5515",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259855303,
-    "wof:lastmodified":1566637993,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Vallecito",
     "wof:parent_id":102074557,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-108.77398,26.29714,-108.73398,26.33714",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8917001181313: \"499aebbb-fe60-40ec-b1f4-94b8e05604d0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4016988
+        "gn:id":4016988,
+        "ovtr:id":"499aebbb-fe60-40ec-b1f4-94b8e05604d0"
     },
     "wof:country":"MX",
     "wof:geomhash":"bd9ea9bcbad19d6e1c52dc7f3e499439",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1260148145,
-    "wof:lastmodified":1566628724,
+    "wof:lastmodified":1796066469,
     "wof:name":"Boca de Arroyo",
     "wof:parent_id":102074323,
     "wof:placetype":"locality",

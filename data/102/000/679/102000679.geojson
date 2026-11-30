@@ -17,6 +17,28 @@
     "lbl:longitude":-100.315238,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":6.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=102000679 name=Nueva Espa\u00f1a language=spa privateuse=variant: \"Nueva Espa\u00f1a is the colonial viceroyalty and the other rows are English descriptions, so none is a name of Monterrey.\"",
+            "property":"name:spa_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=102000679 name=Nueva Espana language=spa privateuse=colloquial: \"Nueva Espa\u00f1a is the colonial viceroyalty and the other rows are English descriptions, so none is a name of Monterrey.\"",
+            "property":"name:spa_x_colloquial"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=102000679 name=Cabrito city language=eng privateuse=colloquial: \"Nueva Espa\u00f1a is the colonial viceroyalty and the other rows are English descriptions, so none is a name of Monterrey.\"",
+            "property":"name:eng_x_colloquial"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=102000679 name=The City of the Mountains language=eng privateuse=colloquial: \"Nueva Espa\u00f1a is the colonial viceroyalty and the other rows are English descriptions, so none is a name of Monterrey.\"",
+            "property":"name:eng_x_colloquial"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=102000679 name=The Sultaness of the North language=eng privateuse=colloquial: \"Nueva Espa\u00f1a is the colonial viceroyalty and the other rows are English descriptions, so none is a name of Monterrey.\"",
+            "property":"name:eng_x_colloquial"
+        }
+    ],
     "mps:latitude":25.685163,
     "mps:longitude":-100.315238,
     "mz:hierarchy_label":1,
@@ -108,10 +130,7 @@
     ],
     "name:eng_x_colloquial":[
         "La Sultana del Norte",
-        "The Sultaness of the North",
-        "La Ciudad de las Monta\u00f1as",
-        "The City of the Mountains",
-        "Cabrito city"
+        "La Ciudad de las Monta\u00f1as"
     ],
     "name:eng_x_preferred":[
         "Monterrey"
@@ -308,15 +327,11 @@
     "name:slv_x_preferred":[
         "Monterrey"
     ],
-    "name:spa_x_colloquial":[
-        "Nueva Espana"
-    ],
     "name:spa_x_preferred":[
         "Monterrey"
     ],
     "name:spa_x_variant":[
-        "Monterrey City",
-        "Nueva Espa\u00f1a"
+        "Monterrey City"
     ],
     "name:srp_x_preferred":[
         "\u041c\u043e\u043d\u0442\u0435\u0440\u0435\u0458"
@@ -535,7 +550,7 @@
     "wof:lang":[
         "spa"
     ],
-    "wof:lastmodified":1690846940,
+    "wof:lastmodified":1796066469,
     "wof:megacity":1,
     "wof:name":"Monterrey",
     "wof:parent_id":102078687,

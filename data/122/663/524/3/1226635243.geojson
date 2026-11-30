@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.06994,19.18864,-99.02994,19.22864",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8991549391730: \"44214e16-6aa2-4e17-a903-22b6783e3d8a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8888532
+        "gn:id":8888532,
+        "ovtr:id":"44214e16-6aa2-4e17-a903-22b6783e3d8a"
     },
     "wof:country":"MX",
     "wof:geomhash":"71495e4319c5a7783b78d2d2261ee060",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226635243,
-    "wof:lastmodified":1566641418,
+    "wof:lastmodified":1796066469,
     "wof:name":"Natlahuacaloca",
     "wof:parent_id":102073763,
     "wof:placetype":"locality",

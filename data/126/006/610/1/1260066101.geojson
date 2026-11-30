@@ -27,6 +27,12 @@
     "lbl:bbox":"-103.35554,25.42092,-103.31554,25.46092",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8128608158163: \"90116da3-cfae-4a63-bf9e-ff0a12bad1ee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3994601
+        "gn:id":3994601,
+        "ovtr:id":"90116da3-cfae-4a63-bf9e-ff0a12bad1ee"
     },
     "wof:country":"MX",
     "wof:geomhash":"feda1c8359192c64539976f5996f2eae",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1260066101,
-    "wof:lastmodified":1566628997,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nuevo Mieleras",
     "wof:parent_id":102078793,
     "wof:placetype":"locality",

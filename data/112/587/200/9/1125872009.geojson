@@ -18,6 +18,12 @@
     "lbl:longitude":-104.66976,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8397739277557: \"bfff4adb-22ef-475c-9c37-0e81b991b36d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -58,6 +64,7 @@
     "wof:concordances":{
         "gn:id":4016027,
         "gp:id":114303,
+        "ovtr:id":"bfff4adb-22ef-475c-9c37-0e81b991b36d",
         "qs_pg:id":180044
     },
     "wof:country":"MX",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1125872009,
-    "wof:lastmodified":1566634009,
+    "wof:lastmodified":1796066469,
     "wof:name":"Camotl\u00e1n",
     "wof:parent_id":102074551,
     "wof:placetype":"locality",

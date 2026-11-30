@@ -27,6 +27,12 @@
     "lbl:bbox":"-108.3412,27.38322,-108.3012,27.42322",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8277984967327: \"0b63a54c-0ad9-4e85-90fd-76026797203a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4017264
+        "gn:id":4017264,
+        "ovtr:id":"0b63a54c-0ad9-4e85-90fd-76026797203a"
     },
     "wof:country":"MX",
     "wof:geomhash":"11c8faec06484097e18d7e129ba3da22",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293387685,
-    "wof:lastmodified":1566619785,
+    "wof:lastmodified":1796066469,
     "wof:name":"Batosegachic",
     "wof:parent_id":102075243,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-100.26697,26.06981,-100.22697,26.10981",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8899972794291: \"2566cb60-c9d5-42ce-99be-51de8264ecd3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4022768
+        "gn:id":4022768,
+        "ovtr:id":"2566cb60-c9d5-42ce-99be-51de8264ecd3"
     },
     "wof:country":"MX",
     "wof:geomhash":"28a2cbac9de98ae74d59c0f44e058f1f",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1343623461,
-    "wof:lastmodified":1566616493,
+    "wof:lastmodified":1796066469,
     "wof:name":"Punta de la Loma",
     "wof:parent_id":102078697,
     "wof:placetype":"locality",

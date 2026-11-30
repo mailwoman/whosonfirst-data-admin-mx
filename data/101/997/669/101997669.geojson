@@ -14,6 +14,13 @@
     "lbl:longitude":-103.379595,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 8858085: \"Hacienda Santa Fe\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/8858085"
+        }
+    ],
     "mps:latitude":20.521333,
     "mps:longitude":-103.379595,
     "mz:hierarchy_label":1,
@@ -70,6 +77,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":8858085,
         "gp:id":117185,
         "wd:id":"Q20244286"
     },
@@ -85,7 +93,7 @@
         }
     ],
     "wof:id":101997669,
-    "wof:lastmodified":1690847571,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hacienda Santa Fe",
     "wof:parent_id":102074775,
     "wof:placetype":"locality",

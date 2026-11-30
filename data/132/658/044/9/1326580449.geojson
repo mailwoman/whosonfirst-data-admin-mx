@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.47901,22.81404,-99.43901,22.85404",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8034599462161: \"c9122370-ca6b-4934-ae99-e512410a567d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8712349
+        "gn:id":8712349,
+        "ovtr:id":"c9122370-ca6b-4934-ae99-e512410a567d"
     },
     "wof:country":"MX",
     "wof:geomhash":"82283a6ca8f70ca7786b023ce7491bc3",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1326580449,
-    "wof:lastmodified":1566613475,
+    "wof:lastmodified":1796066469,
     "wof:name":"Protacio F. Guerra",
     "wof:parent_id":102078907,
     "wof:placetype":"locality",

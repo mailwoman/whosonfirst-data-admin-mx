@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.10467,17.52498,-99.06467,17.56498",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8373979833357: \"46db9573-7996-415c-a089-1eee0a85fb10\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3821862
+        "gn:id":3821862,
+        "ovtr:id":"46db9573-7996-415c-a089-1eee0a85fb10"
     },
     "wof:country":"MX",
     "wof:geomhash":"429faac2a1c0190f50a08e3c3db13b14",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1343641039,
-    "wof:lastmodified":1566616982,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ahuehueitic",
     "wof:parent_id":102073771,
     "wof:placetype":"locality",

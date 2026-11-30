@@ -27,6 +27,12 @@
     "lbl:bbox":"-96.96825,16.58167,-96.92825,16.62167",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8724708664707: \"e4b8ea7d-458e-4c41-86ff-948b686a09e5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3800757
+        "gn:id":3800757,
+        "ovtr:id":"e4b8ea7d-458e-4c41-86ff-948b686a09e5"
     },
     "wof:country":"MX",
     "wof:geomhash":"ac5da88372b14369d9eef85779f137e7",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276521835,
-    "wof:lastmodified":1566624603,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Idelfonso el Viejo",
     "wof:parent_id":102075905,
     "wof:placetype":"locality",

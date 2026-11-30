@@ -26,6 +26,12 @@
     "lbl:bbox":"-88.63666,20.11166,-88.59666,20.15166",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8975307746280: \"3aef3b00-6e45-40ea-9c64-a31d48836d34\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3822869
+        "gn:id":3822869,
+        "ovtr:id":"3aef3b00-6e45-40ea-9c64-a31d48836d34"
     },
     "wof:country":"MX",
     "wof:geomhash":"df2ec88faa295f31a7fe28a0fac706b4",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209347605,
-    "wof:lastmodified":1566626919,
+    "wof:lastmodified":1796066469,
     "wof:name":"X-Querol",
     "wof:parent_id":85633293,
     "wof:placetype":"locality",

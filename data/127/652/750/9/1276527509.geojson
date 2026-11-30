@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.98779,17.36582,-98.94779,17.40582",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8084512085285: \"e2c5248a-f14b-4e73-8bcd-2897230b5f82\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8887369
+        "gn:id":8887369,
+        "ovtr:id":"e2c5248a-f14b-4e73-8bcd-2897230b5f82"
     },
     "wof:country":"MX",
     "wof:geomhash":"7dd4079a1ccaf5267108af95a712c8ed",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276527509,
-    "wof:lastmodified":1566624591,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Barzamo",
     "wof:parent_id":102073873,
     "wof:placetype":"locality",

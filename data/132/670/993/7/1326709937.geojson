@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.27143,17.58598,-99.23143,17.62598",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8240412311041: \"d2e77888-a3c0-495d-9d15-8069791fef6b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3821847
+        "gn:id":3821847,
+        "ovtr:id":"d2e77888-a3c0-495d-9d15-8069791fef6b"
     },
     "wof:country":"MX",
     "wof:geomhash":"ed1d1b60fcf5c5117720281d06da6c8f",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1326709937,
-    "wof:lastmodified":1566614465,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tepehuisco",
     "wof:parent_id":102073771,
     "wof:placetype":"locality",

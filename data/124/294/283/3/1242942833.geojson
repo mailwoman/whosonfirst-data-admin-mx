@@ -27,6 +27,12 @@
     "lbl:bbox":"-100.17717,19.68557,-100.13717,19.72557",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8229176542449: \"bf7678dd-5967-4f53-a325-c3401f1caa2a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4026693
+        "gn:id":4026693,
+        "ovtr:id":"bf7678dd-5967-4f53-a325-c3401f1caa2a"
     },
     "wof:country":"MX",
     "wof:geomhash":"eec8fa61bbf2e68565d9a0f45145776a",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1242942833,
-    "wof:lastmodified":1566635103,
+    "wof:lastmodified":1796066469,
     "wof:name":"Guarda San Antonio Buenavista",
     "wof:parent_id":102073969,
     "wof:placetype":"locality",

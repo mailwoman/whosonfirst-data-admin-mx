@@ -27,6 +27,12 @@
     "lbl:bbox":"-100.62832,23.13688,-100.58832,23.17688",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8041817043187: \"fd664846-f902-4a98-84c1-a64f205c464c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3974183
+        "gn:id":3974183,
+        "ovtr:id":"fd664846-f902-4a98-84c1-a64f205c464c"
     },
     "wof:country":"MX",
     "wof:geomhash":"2b16721cf0a27e022bc89822c9b6481e",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1344013597,
-    "wof:lastmodified":1566617539,
+    "wof:lastmodified":1796066469,
     "wof:name":"Santa Rosa La Masita",
     "wof:parent_id":102077151,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-92.36861,16.45917,-92.32861,16.49917",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8928856030321: \"0685cc95-480f-4078-9657-ec5742003b09\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8895790
+        "gn:id":8895790,
+        "ovtr:id":"0685cc95-480f-4078-9657-ec5742003b09"
     },
     "wof:country":"MX",
     "wof:geomhash":"b4f55001e43f6af0379757a5a22d9be1",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1209099259,
-    "wof:lastmodified":1566625111,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nuevo Jerusalen",
     "wof:parent_id":85633293,
     "wof:placetype":"locality",

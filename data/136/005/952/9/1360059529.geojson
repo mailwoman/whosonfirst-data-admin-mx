@@ -27,6 +27,12 @@
     "lbl:bbox":"-97.15978,16.82137,-97.11978,16.86137",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8196322675757: \"469603f5-2935-4ac3-b55c-a70fe05a52a3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3517950
+        "gn:id":3517950,
+        "ovtr:id":"469603f5-2935-4ac3-b55c-a70fe05a52a3"
     },
     "wof:country":"MX",
     "wof:geomhash":"34a16cc5e60f8d07f13f7027d875b511",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1360059529,
-    "wof:lastmodified":1566632169,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Pedro Totomachapan",
     "wof:parent_id":102077067,
     "wof:placetype":"locality",

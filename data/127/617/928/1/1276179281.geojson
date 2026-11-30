@@ -27,6 +27,12 @@
     "lbl:bbox":"-107.64847,24.78337,-107.60847,24.82337",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8794010310930: \"fcc5b9d9-6b4c-4f92-b718-2df2ddcdba00\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8908780
+        "gn:id":8908780,
+        "ovtr:id":"fcc5b9d9-6b4c-4f92-b718-2df2ddcdba00"
     },
     "wof:country":"MX",
     "wof:geomhash":"b7f4000aa1f9005074ae433d8396e4cf",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276179281,
-    "wof:lastmodified":1566622915,
+    "wof:lastmodified":1796066469,
     "wof:name":"Los Mascarenos",
     "wof:parent_id":102074309,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-91.57865,17.74415,-91.53865,17.78415",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8391536837724: \"209cb9bc-ad31-4362-8c92-30462b580142\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3802941
+        "gn:id":3802941,
+        "ovtr:id":"209cb9bc-ad31-4362-8c92-30462b580142"
     },
     "wof:country":"MX",
     "wof:geomhash":"50067e98223727f1e1ef24959361f511",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1193239781,
-    "wof:lastmodified":1566627923,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chacabita",
     "wof:parent_id":102075797,
     "wof:placetype":"locality",

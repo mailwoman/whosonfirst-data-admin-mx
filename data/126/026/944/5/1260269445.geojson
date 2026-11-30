@@ -27,6 +27,12 @@
     "lbl:bbox":"-101.84385,18.04864,-101.80385,18.08864",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8097347647551: \"493a0fb1-bbd0-4180-ab2d-052e339c51b7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4009426
+        "gn:id":4009426,
+        "ovtr:id":"493a0fb1-bbd0-4180-ab2d-052e339c51b7"
     },
     "wof:country":"MX",
     "wof:geomhash":"4b53fe439cdaf4c795409b3c88e34dc9",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1260269445,
-    "wof:lastmodified":1566629248,
+    "wof:lastmodified":1796066469,
     "wof:name":"Limoncito",
     "wof:parent_id":102073925,
     "wof:placetype":"locality",

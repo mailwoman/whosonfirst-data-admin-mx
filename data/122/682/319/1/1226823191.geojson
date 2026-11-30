@@ -27,6 +27,12 @@
     "lbl:bbox":"-97.52746,17.04831,-97.48746,17.08831",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8677312218135: \"77e66a38-cf4a-4e80-924b-88763ab03792\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3800822
+        "gn:id":3800822,
+        "ovtr:id":"77e66a38-cf4a-4e80-924b-88763ab03792"
     },
     "wof:country":"MX",
     "wof:geomhash":"be04572daf03d851945d507e8007cc3a",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226823191,
-    "wof:lastmodified":1566640872,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buenavista la Paz",
     "wof:parent_id":102076861,
     "wof:placetype":"locality",

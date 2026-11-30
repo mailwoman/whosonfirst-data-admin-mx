@@ -27,6 +27,12 @@
     "lbl:bbox":"-94.74111,17.72167,-94.70111,17.76167",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8975586876112: \"d77cbc01-3c82-4349-ae00-5200e284f939\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8899155
+        "gn:id":8899155,
+        "ovtr:id":"d77cbc01-3c82-4349-ae00-5200e284f939"
     },
     "wof:country":"MX",
     "wof:geomhash":"b20071ac24e3d8b2a120595d7c74aaf5",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1327283531,
-    "wof:lastmodified":1566614958,
+    "wof:lastmodified":1796066469,
     "wof:name":"Colonia los Martinez",
     "wof:parent_id":102077575,
     "wof:placetype":"locality",

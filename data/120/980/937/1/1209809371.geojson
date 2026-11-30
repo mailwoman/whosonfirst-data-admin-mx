@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.04054,19.18315,-99.00054,19.22315",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8585196210430: \"e945748b-1fc1-41e7-8dcc-0bce644e8fa5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8875864
+        "gn:id":8875864,
+        "ovtr:id":"e945748b-1fc1-41e7-8dcc-0bce644e8fa5"
     },
     "wof:country":"MX",
     "wof:geomhash":"4f1461265fb80482b080b16c204515f0",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209809371,
-    "wof:lastmodified":1566627177,
+    "wof:lastmodified":1796066469,
     "wof:name":"Corrantitla",
     "wof:parent_id":102073763,
     "wof:placetype":"locality",

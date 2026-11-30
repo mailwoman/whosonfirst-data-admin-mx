@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.66732,22.62949,-99.62732,22.66949",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8940774319115: \"c3c39bee-91f8-4954-ae23-c973b1128348\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3484021
+        "gn:id":3484021,
+        "ovtr:id":"c3c39bee-91f8-4954-ae23-c973b1128348"
     },
     "wof:country":"MX",
     "wof:geomhash":"ec9cf0825d140e7de4c4c5893b34b7bf",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1343925767,
-    "wof:lastmodified":1566618259,
+    "wof:lastmodified":1796066469,
     "wof:name":"Puerto de Samandoque",
     "wof:parent_id":102077233,
     "wof:placetype":"locality",

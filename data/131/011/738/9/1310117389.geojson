@@ -27,6 +27,12 @@
     "lbl:bbox":"-110.9427,24.14043,-110.9027,24.18043",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8209569000194: \"d3712d52-43c7-4354-8346-4a6654b3ad49\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8916715
+        "gn:id":8916715,
+        "ovtr:id":"d3712d52-43c7-4354-8346-4a6654b3ad49"
     },
     "wof:country":"MX",
     "wof:geomhash":"b729dfc817bb11c1bc700f066ef8e003",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310117389,
-    "wof:lastmodified":1566630624,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Agustin",
     "wof:parent_id":102074519,
     "wof:placetype":"locality",

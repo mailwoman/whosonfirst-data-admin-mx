@@ -14,6 +14,13 @@
     "lbl:longitude":-99.598614,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 8858097: \"San Jos\u00e9 Guadalupe Otzacatipan\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/8858097"
+        }
+    ],
     "mps:latitude":19.346017,
     "mps:longitude":-99.598614,
     "mz:hierarchy_label":1,
@@ -43,6 +50,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":8858097,
         "gp:id":55903443
     },
     "wof:country":"MX",
@@ -57,7 +65,7 @@
         }
     ],
     "wof:id":101991679,
-    "wof:lastmodified":1566632337,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Jos\u00e9 Guadalupe Otzacatipan",
     "wof:parent_id":102074009,
     "wof:placetype":"locality",

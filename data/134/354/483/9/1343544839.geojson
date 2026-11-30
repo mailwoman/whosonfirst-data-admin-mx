@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.83392,20.80241,-98.79392,20.84241",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8058657137805: \"d8235dde-10b9-40ad-b21d-8fee886e7c87\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3526740
+        "gn:id":3526740,
+        "ovtr:id":"d8235dde-10b9-40ad-b21d-8fee886e7c87"
     },
     "wof:country":"MX",
     "wof:geomhash":"85f8195d7c6e731ac748079cb73af7fd",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1343544839,
-    "wof:lastmodified":1566616575,
+    "wof:lastmodified":1796066469,
     "wof:name":"Itztacoyotla",
     "wof:parent_id":102078517,
     "wof:placetype":"locality",

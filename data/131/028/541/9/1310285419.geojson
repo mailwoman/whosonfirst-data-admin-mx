@@ -27,6 +27,12 @@
     "lbl:bbox":"-100.43972,20.03639,-100.39972,20.07639",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8617297632826: \"8b7311bd-27e6-400a-adad-dada3d9a7440\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8873069
+        "gn:id":8873069,
+        "ovtr:id":"8b7311bd-27e6-400a-adad-dada3d9a7440"
     },
     "wof:country":"MX",
     "wof:geomhash":"ab304511026c2fa1fbf89c2ba1a0be5c",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310285419,
-    "wof:lastmodified":1566630810,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Cueva (La Cueva de Puruagua)",
     "wof:parent_id":102077297,
     "wof:placetype":"locality",

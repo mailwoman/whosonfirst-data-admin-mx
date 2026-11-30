@@ -27,6 +27,12 @@
     "lbl:bbox":"-105.53177,25.78081,-105.49177,25.82081",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8525529126174: \"a6d832d6-0779-4d41-88d7-85ff17b3b0ba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8905976
+        "gn:id":8905976,
+        "ovtr:id":"a6d832d6-0779-4d41-88d7-85ff17b3b0ba"
     },
     "wof:country":"MX",
     "wof:geomhash":"9f977fb73138917a28aa5ba9519a570c",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259968195,
-    "wof:lastmodified":1566637372,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Posta del Vergel",
     "wof:parent_id":102075177,
     "wof:placetype":"locality",

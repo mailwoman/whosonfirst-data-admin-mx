@@ -26,6 +26,12 @@
     "lbl:bbox":"-99.05845,19.98612,-99.01845,20.02612",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8900624969175: \"753de9a7-d8e1-43e3-ae69-286bcdf36df1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3817825
+        "gn:id":3817825,
+        "ovtr:id":"753de9a7-d8e1-43e3-ae69-286bcdf36df1"
     },
     "wof:country":"MX",
     "wof:geomhash":"fd55ba7a16555222e1dfae61406c97ec",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226208797,
-    "wof:lastmodified":1566639722,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tianguistongo",
     "wof:parent_id":102074149,
     "wof:placetype":"locality",

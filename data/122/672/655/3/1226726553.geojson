@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.96416,17.72906,-98.92416,17.76906",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8863529694304: \"363e5283-98bc-4479-9a54-9e8d65cea0d3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3821838
+        "gn:id":3821838,
+        "ovtr:id":"363e5283-98bc-4479-9a54-9e8d65cea0d3"
     },
     "wof:country":"MX",
     "wof:geomhash":"bbfc4f51e291e28f27a25d6150911ff3",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226726553,
-    "wof:lastmodified":1566639192,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Guamuchil",
     "wof:parent_id":102073893,
     "wof:placetype":"locality",

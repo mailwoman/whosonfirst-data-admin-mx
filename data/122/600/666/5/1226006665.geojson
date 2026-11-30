@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.77333,24.59972,-99.73333,24.63972",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8813307607309: \"6fc35ca7-1339-4614-857c-486d6fa7b003\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8874748
+        "gn:id":8874748,
+        "ovtr:id":"6fc35ca7-1339-4614-857c-486d6fa7b003"
     },
     "wof:concordances_alt":{
         "gn:id":[
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1226006665,
-    "wof:lastmodified":1706240450,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rancho Viejo y la Palma",
     "wof:parent_id":102078727,
     "wof:placetype":"locality",

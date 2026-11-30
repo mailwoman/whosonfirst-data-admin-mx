@@ -27,6 +27,12 @@
     "lbl:bbox":"-103.05639,20.38183,-103.01639,20.42183",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8629309182242: \"f5581c94-5015-45d5-a170-3ab202e1a33d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -351,7 +357,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4015168
+        "gn:id":4015168,
+        "ovtr:id":"f5581c94-5015-45d5-a170-3ab202e1a33d"
     },
     "wof:country":"MX",
     "wof:geomhash":"07441f42b2450db665a21ad09fb3e063",
@@ -365,7 +372,7 @@
         }
     ],
     "wof:id":1310388491,
-    "wof:lastmodified":1566630015,
+    "wof:lastmodified":1796066469,
     "wof:name":"Casablanca",
     "wof:parent_id":102074829,
     "wof:placetype":"locality",

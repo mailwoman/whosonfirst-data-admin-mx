@@ -27,6 +27,12 @@
     "lbl:bbox":"-88.49218,21.10388,-88.45218,21.14388",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8341323077479: \"c146c109-1ddb-4811-bd6c-0736d4484128\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3822359
+        "gn:id":3822359,
+        "ovtr:id":"c146c109-1ddb-4811-bd6c-0736d4484128"
     },
     "wof:country":"MX",
     "wof:geomhash":"5d4a015f8c3c95087304a67c4f8c1587",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209134461,
-    "wof:lastmodified":1566626354,
+    "wof:lastmodified":1796066469,
     "wof:name":"Xualtez",
     "wof:parent_id":85633293,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-110.79563,30.33194,-110.75563,30.37194",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8027388817987: \"c21e4128-e107-4ce4-8df8-7277d4bacd75\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8687903
+        "gn:id":8687903,
+        "ovtr:id":"c21e4128-e107-4ce4-8df8-7277d4bacd75"
     },
     "wof:country":"MX",
     "wof:geomhash":"e22283b273fded3a0b41bf1fb64bbbe3",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1192985713,
-    "wof:lastmodified":1566628173,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jirahui",
     "wof:parent_id":102074407,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-95.40194,16.775,-95.36194,16.815",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8608871407482: \"a7ba3636-4972-4ff0-b1e3-6d0d715ecd1d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8877488
+        "gn:id":8877488,
+        "ovtr:id":"a7ba3636-4972-4ff0-b1e3-6d0d715ecd1d"
     },
     "wof:country":"MX",
     "wof:geomhash":"7625342a2e8b715ef54034965933d41d",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1327208141,
-    "wof:lastmodified":1566615208,
+    "wof:lastmodified":1796066469,
     "wof:name":"Xicalpextle",
     "wof:parent_id":102077083,
     "wof:placetype":"locality",

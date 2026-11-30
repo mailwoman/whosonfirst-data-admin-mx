@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.30124,20.11823,-98.26124,20.15823",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8112796792957: \"161b0165-4b0d-4b98-8a49-defaf59b6c90\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3814292
+        "gn:id":3814292,
+        "ovtr:id":"161b0165-4b0d-4b98-8a49-defaf59b6c90"
     },
     "wof:country":"MX",
     "wof:geomhash":"b508807f39be3df974f748e7737f576e",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1310485325,
-    "wof:lastmodified":1566629689,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tepaltzingo",
     "wof:parent_id":102078569,
     "wof:placetype":"locality",

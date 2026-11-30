@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.67415,18.33715,-99.63415,18.37715",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8992446158363: \"cf9aff36-1972-482b-ad4c-7abb9570418e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11090117
+        "gn:id":11090117,
+        "ovtr:id":"cf9aff36-1972-482b-ad4c-7abb9570418e"
     },
     "wof:country":"MX",
     "wof:geomhash":"a8f910601eb5b3a5e83885c02f5ab42c",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293860407,
-    "wof:lastmodified":1566622394,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Antionio Ahuehuepan",
     "wof:parent_id":102073799,
     "wof:placetype":"locality",

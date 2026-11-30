@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.77227,17.12415,-98.73227,17.16415",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8573108093629: \"93feb0f0-2a63-4124-b724-68d1df92d43c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3821929
+        "gn:id":3821929,
+        "ovtr:id":"93feb0f0-2a63-4124-b724-68d1df92d43c"
     },
     "wof:country":"MX",
     "wof:geomhash":"7b621c90d0753a7c36f9bf2d518f83e1",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1259856031,
-    "wof:lastmodified":1566637984,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Miguel Progreso",
     "wof:parent_id":102073845,
     "wof:placetype":"locality",

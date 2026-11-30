@@ -27,6 +27,12 @@
     "lbl:bbox":"-91.66062,17.19335,-91.62062,17.23335",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8088549715107: \"7ff796e2-8685-4b26-9fe8-6749f5e370a2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3815639
+        "gn:id":3815639,
+        "ovtr:id":"7ff796e2-8685-4b26-9fe8-6749f5e370a2"
     },
     "wof:country":"MX",
     "wof:geomhash":"5be510affc7d6e0e1c749ad3384be438",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1260078781,
-    "wof:lastmodified":1566628865,
+    "wof:lastmodified":1796066469,
     "wof:name":"Agusto Gomez Villanueva",
     "wof:parent_id":102075717,
     "wof:placetype":"locality",

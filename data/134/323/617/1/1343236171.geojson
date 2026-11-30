@@ -27,6 +27,12 @@
     "lbl:bbox":"-97.69236,18.12021,-97.65236,18.16021",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8933924785253: \"a6d77287-0b91-4e1a-8b62-3484bb5e0e34\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3519270
+        "gn:id":3519270,
+        "ovtr:id":"a6d77287-0b91-4e1a-8b62-3484bb5e0e34"
     },
     "wof:country":"MX",
     "wof:geomhash":"924db8fe4e26328929a76048fc1aec1a",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1343236171,
-    "wof:lastmodified":1566617829,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Francisco Huapanapan",
     "wof:parent_id":102076895,
     "wof:placetype":"locality",

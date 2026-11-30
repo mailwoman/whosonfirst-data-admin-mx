@@ -27,6 +27,12 @@
     "lbl:bbox":"-101.45938,24.45775,-101.41938,24.49775",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8746360828910: \"828e3937-d450-452b-8179-1286508f58a6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3986260
+        "gn:id":3986260,
+        "ovtr:id":"828e3937-d450-452b-8179-1286508f58a6"
     },
     "wof:country":"MX",
     "wof:geomhash":"94fc6023b4505cdc92d28b6d23ef4374",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293932353,
-    "wof:lastmodified":1566621390,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Jose Carbonerillas",
     "wof:parent_id":102075395,
     "wof:placetype":"locality",

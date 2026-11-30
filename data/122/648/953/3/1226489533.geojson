@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.99194,22.90389,-98.95194,22.94389",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8441557047145: \"b2803262-4e65-42cd-848f-78a9f5c646f9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8710897
+        "gn:id":8710897,
+        "ovtr:id":"b2803262-4e65-42cd-848f-78a9f5c646f9"
     },
     "wof:country":"MX",
     "wof:geomhash":"83c96ec5d31da9c9c3f442fb3654e424",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226489533,
-    "wof:lastmodified":1566641279,
+    "wof:lastmodified":1796066469,
     "wof:name":"Doctor Norberto Trevino Zapata",
     "wof:parent_id":102078951,
     "wof:placetype":"locality",

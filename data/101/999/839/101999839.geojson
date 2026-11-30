@@ -15,6 +15,12 @@
     "lbl:longitude":-97.396542,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":8.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101999839 name=Puebla language=spa privateuse=preferred: \"Puebla is the state and its capital city 115 km away, not a name of Tehuac\u00e1n.\"",
+            "property":"name:spa_x_preferred"
+        }
+    ],
     "mps:latitude":18.464501,
     "mps:longitude":-97.396542,
     "mz:hierarchy_label":1,
@@ -114,7 +120,6 @@
         "Tehuac\u00e1n"
     ],
     "name:spa_x_preferred":[
-        "Puebla",
         "Tehuac\u00e1n"
     ],
     "name:srp_x_preferred":[
@@ -288,7 +293,7 @@
     "wof:lang":[
         "spa"
     ],
-    "wof:lastmodified":1690847659,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tehuac\u00e1n",
     "wof:parent_id":102078327,
     "wof:placetype":"locality",

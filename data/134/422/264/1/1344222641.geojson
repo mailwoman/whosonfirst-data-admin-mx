@@ -27,6 +27,12 @@
     "lbl:bbox":"-105.23105,21.11589,-105.19105,21.15589",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8731101523781: \"616073ad-29b1-422b-9316-656c049f8702\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4009998
+        "gn:id":4009998,
+        "ovtr:id":"616073ad-29b1-422b-9316-656c049f8702"
     },
     "wof:country":"MX",
     "wof:geomhash":"f787fd45172d185fc55075fad5cb011d",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1344222641,
-    "wof:lastmodified":1566617144,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Divisadero",
     "wof:parent_id":102074585,
     "wof:placetype":"locality",

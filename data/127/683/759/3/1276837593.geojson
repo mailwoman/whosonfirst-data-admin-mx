@@ -27,6 +27,12 @@
     "lbl:bbox":"-106.84777,24.70843,-106.80777,24.74843",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8252316857994: \"e6c030fd-460f-46dd-8206-0376fac84b72\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8887684
+        "gn:id":8887684,
+        "ovtr:id":"e6c030fd-460f-46dd-8206-0376fac84b72"
     },
     "wof:country":"MX",
     "wof:geomhash":"687e4d2e62dba7526d48553c1db4b5fb",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276837593,
-    "wof:lastmodified":1566624526,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Culacha",
     "wof:parent_id":102074331,
     "wof:placetype":"locality",

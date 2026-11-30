@@ -27,6 +27,12 @@
     "lbl:bbox":"-109.03139,25.92444,-108.99139,25.96444",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8843085661471: \"7c92932a-0ba0-4da7-8cb7-b5a1fed5e40b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8863452
+        "gn:id":8863452,
+        "ovtr:id":"7c92932a-0ba0-4da7-8cb7-b5a1fed5e40b"
     },
     "wof:country":"MX",
     "wof:geomhash":"2c82dba9901287ab3563bfb99aa1f359",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326887423,
-    "wof:lastmodified":1566613171,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bajada de San Miguel",
     "wof:parent_id":102074339,
     "wof:placetype":"locality",

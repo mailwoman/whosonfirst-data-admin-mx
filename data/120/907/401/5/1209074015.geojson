@@ -27,6 +27,12 @@
     "lbl:bbox":"-100.28722,22.42611,-100.24722,22.46611",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8776456075639: \"c4e1bc6a-027b-4db3-820c-c3f211a42fba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8877804
+        "gn:id":8877804,
+        "ovtr:id":"c4e1bc6a-027b-4db3-820c-c3f211a42fba"
     },
     "wof:country":"MX",
     "wof:geomhash":"8ab405191a387c854e77d5a7b5dd9853",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1209074015,
-    "wof:lastmodified":1566625262,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Jose de Turrubiartes (El Zamandoque)",
     "wof:parent_id":85633293,
     "wof:placetype":"locality",

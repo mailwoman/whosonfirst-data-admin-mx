@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.87723,23.55155,-99.83723,23.59155",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8778260770556: \"9571595b-702e-4a51-83f5-b560e52a544f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3527697
+        "gn:id":3527697,
+        "ovtr:id":"9571595b-702e-4a51-83f5-b560e52a544f"
     },
     "wof:country":"MX",
     "wof:geomhash":"f45b8697399593bcb17befe2d928ed42",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1292948133,
-    "wof:lastmodified":1566620400,
+    "wof:lastmodified":1796066469,
     "wof:name":"Estanque de los Walle",
     "wof:parent_id":102078921,
     "wof:placetype":"locality",

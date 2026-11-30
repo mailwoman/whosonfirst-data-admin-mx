@@ -27,6 +27,12 @@
     "lbl:bbox":"-100.90011,22.40867,-100.86011,22.44867",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8940136917217: \"ed22a173-621b-41f1-85c1-df61dd1e6d69\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4001465
+        "gn:id":4001465,
+        "ovtr:id":"ed22a173-621b-41f1-85c1-df61dd1e6d69"
     },
     "wof:country":"MX",
     "wof:geomhash":"636910ffddf2ef79057bd7cebbceb70c",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226097529,
-    "wof:lastmodified":1566641821,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mantequilla",
     "wof:parent_id":102077193,
     "wof:placetype":"locality",

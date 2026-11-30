@@ -27,6 +27,12 @@
     "lbl:bbox":"-105.5713,23.85097,-105.5313,23.89097",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8018471901635: \"bf1f7eb2-97b9-4b91-b164-fde25d9d623f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4007385
+        "gn:id":4007385,
+        "ovtr:id":"bf1f7eb2-97b9-4b91-b164-fde25d9d623f"
     },
     "wof:country":"MX",
     "wof:geomhash":"3958db78c0259409a017d053d8f320d9",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293872033,
-    "wof:lastmodified":1566622062,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Tapextle",
     "wof:parent_id":102075189,
     "wof:placetype":"locality",

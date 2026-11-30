@@ -27,6 +27,12 @@
     "lbl:bbox":"-97.22438,16.09012,-97.18438,16.13012",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8152013500945: \"2cf604e2-e708-42fe-a136-9ad35c2cad43\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3800506
+        "gn:id":3800506,
+        "ovtr:id":"2cf604e2-e708-42fe-a136-9ad35c2cad43"
     },
     "wof:country":"MX",
     "wof:geomhash":"dc8dace8f17bd03b4a8d285f329fe6b9",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1209273451,
-    "wof:lastmodified":1566627074,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cerro del Aire",
     "wof:parent_id":85633293,
     "wof:placetype":"locality",

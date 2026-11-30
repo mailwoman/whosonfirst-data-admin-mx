@@ -27,6 +27,12 @@
     "lbl:bbox":"-94.515,17.35889,-94.475,17.39889",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8400087125694: \"9b970dca-b86e-4993-a931-604d2ab98639\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8883479
+        "gn:id":8883479,
+        "ovtr:id":"9b970dca-b86e-4993-a931-604d2ab98639"
     },
     "wof:country":"MX",
     "wof:geomhash":"d08f8268b9252373cf8fcba93014ba20",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293336087,
-    "wof:lastmodified":1566621495,
+    "wof:lastmodified":1796066469,
     "wof:name":"Luis Echeverria Alvarez",
     "wof:parent_id":102077839,
     "wof:placetype":"locality",

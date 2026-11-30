@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.4425,19.4025,-99.4025,19.4425",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8785163919973: \"4adf41e9-1945-46f1-9607-24be52d7e42b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8862123
+        "gn:id":8862123,
+        "ovtr:id":"4adf41e9-1945-46f1-9607-24be52d7e42b"
     },
     "wof:country":"MX",
     "wof:geomhash":"e365d547ba30813a35de55828f82f23e",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1360257833,
-    "wof:lastmodified":1566631672,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Lupita (Casas Viejas)",
     "wof:parent_id":102074119,
     "wof:placetype":"locality",

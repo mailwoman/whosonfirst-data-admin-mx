@@ -27,6 +27,12 @@
     "lbl:bbox":"-101.54141,23.32464,-101.50141,23.36464",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8491883425276: \"cf4c2201-9f28-4e5e-ad71-65243d490641\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3979903
+        "gn:id":3979903,
+        "ovtr:id":"cf4c2201-9f28-4e5e-ad71-65243d490641"
     },
     "wof:country":"MX",
     "wof:geomhash":"d8e5e5c61505c4fb50e00f7c8e798bd9",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1344214679,
-    "wof:lastmodified":1566618692,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Yerbabuena",
     "wof:parent_id":102077183,
     "wof:placetype":"locality",

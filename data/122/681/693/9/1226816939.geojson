@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.94667,21.59722,-98.90667,21.63722",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8506245958792: \"02b40134-770c-4dce-b5f1-6c3f5b835fad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8866276
+        "gn:id":8866276,
+        "ovtr:id":"02b40134-770c-4dce-b5f1-6c3f5b835fad"
     },
     "wof:country":"MX",
     "wof:geomhash":"5d79c01fc7871fdffb48dd29deb4f373",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226816939,
-    "wof:lastmodified":1566639233,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aldzulup",
     "wof:parent_id":102077229,
     "wof:placetype":"locality",

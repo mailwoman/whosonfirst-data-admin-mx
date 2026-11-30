@@ -27,6 +27,12 @@
     "lbl:bbox":"-103.25232,20.86826,-103.21232,20.90826",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8042188888889: \"8ef81dbf-670d-4f21-8759-72bb6e8f5d48\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3981801
+        "gn:id":3981801,
+        "ovtr:id":"8ef81dbf-670d-4f21-8759-72bb6e8f5d48"
     },
     "wof:country":"MX",
     "wof:geomhash":"49c55b7dfb972b9f4ce60f0356453fd3",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1293372975,
-    "wof:lastmodified":1566620076,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tescaltitan",
     "wof:parent_id":102074695,
     "wof:placetype":"locality",

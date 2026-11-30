@@ -27,6 +27,12 @@
     "lbl:bbox":"-105.77244,25.31104,-105.73244,25.35104",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8885739104792: \"fc7edc92-4b2d-4fc4-a618-fce6256103f0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9816829
+        "gn:id":9816829,
+        "ovtr:id":"fc7edc92-4b2d-4fc4-a618-fce6256103f0"
     },
     "wof:country":"MX",
     "wof:geomhash":"4dd53e46387cdc1411fc8296915191f8",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1209302797,
-    "wof:lastmodified":1566625549,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Playa",
     "wof:parent_id":85633293,
     "wof:placetype":"locality",

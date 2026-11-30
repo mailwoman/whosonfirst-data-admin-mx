@@ -27,6 +27,12 @@
     "lbl:bbox":"-91.55667,17.63639,-91.51667,17.67639",
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8585186012368: \"7cf0651e-3ce4-48a9-85e0-ba00dd2f6a96\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8859821
+        "gn:id":8859821,
+        "ovtr:id":"7cf0651e-3ce4-48a9-85e0-ba00dd2f6a96"
     },
     "wof:country":"MX",
     "wof:geomhash":"0f45b97de0e9ba360c95ee483be37696",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310562727,
-    "wof:lastmodified":1566631245,
+    "wof:lastmodified":1796066469,
     "wof:name":"General Luis Felipe Dominguez Suarez",
     "wof:parent_id":102075797,
     "wof:placetype":"locality",

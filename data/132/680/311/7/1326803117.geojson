@@ -27,6 +27,12 @@
     "lbl:bbox":"-100.25775,18.60839,-100.21775,18.64839",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8296372897645: \"46dad0e1-687b-4c52-95ef-3e37310214ae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8875207
+        "gn:id":8875207,
+        "ovtr:id":"46dad0e1-687b-4c52-95ef-3e37310214ae"
     },
     "wof:country":"MX",
     "wof:geomhash":"b46c32e97357f962acac7dddbcaf4edf",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1326803117,
-    "wof:lastmodified":1566613269,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cuadrilla del Cirian (Cirian Grande)",
     "wof:parent_id":102074011,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.83222,21.08528,-99.79222,21.12528",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8774297010232: \"77cad600-4959-416e-ba96-a71eda9a16bb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8904548
+        "gn:id":8904548,
+        "ovtr:id":"77cad600-4959-416e-ba96-a71eda9a16bb"
     },
     "wof:country":"MX",
     "wof:geomhash":"e92e61bfc494f7ff93d9a27f924f55f2",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1260048563,
-    "wof:lastmodified":1566629314,
+    "wof:lastmodified":1796066469,
     "wof:name":"Puerto del Ojo de Agua",
     "wof:parent_id":102077099,
     "wof:placetype":"locality",

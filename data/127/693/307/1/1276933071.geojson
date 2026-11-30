@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.54,21.00778,-99.5,21.04778",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8163563155558: \"cdb5e5c4-edf2-4d82-91fc-ea5221f5b44a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8871157
+        "gn:id":8871157,
+        "ovtr:id":"cdb5e5c4-edf2-4d82-91fc-ea5221f5b44a"
     },
     "wof:country":"MX",
     "wof:geomhash":"354e7cd279654415f648f682089e185b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276933071,
-    "wof:lastmodified":1566623503,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Timbre de Guadalupe",
     "wof:parent_id":102077093,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-92.58444,16.94778,-92.54444,16.98778",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8466827981287: \"fc826940-c877-46ed-af91-8b59b929f509\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8887736
+        "gn:id":8887736,
+        "ovtr:id":"fc826940-c877-46ed-af91-8b59b929f509"
     },
     "wof:country":"MX",
     "wof:geomhash":"ff2b6669c5a2caf7214f5d4ab249aac9",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1225843549,
-    "wof:lastmodified":1566641936,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ch'Enmut",
     "wof:parent_id":102075593,
     "wof:placetype":"locality",

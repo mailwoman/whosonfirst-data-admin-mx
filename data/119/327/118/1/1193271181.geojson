@@ -27,6 +27,12 @@
     "lbl:bbox":"-92.53361,16.56806,-92.49361,16.60806",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8457465633907: \"011d3f2d-1f1d-41e7-8cfb-838ccd717ccb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8865064
+        "gn:id":8865064,
+        "ovtr:id":"011d3f2d-1f1d-41e7-8cfb-838ccd717ccb"
     },
     "wof:country":"MX",
     "wof:geomhash":"9fb6e969e3729318db9a5b378ee36954",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1193271181,
-    "wof:lastmodified":1566628323,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nuevo Belem",
     "wof:parent_id":102075671,
     "wof:placetype":"locality",

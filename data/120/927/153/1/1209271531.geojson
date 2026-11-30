@@ -27,6 +27,12 @@
     "lbl:bbox":"-108.58472,26.69333,-108.54472,26.73333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8274966306085: \"9ff977eb-dff6-443e-acfd-d3ab8308316a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8885026
+        "gn:id":8885026,
+        "ovtr:id":"9ff977eb-dff6-443e-acfd-d3ab8308316a"
     },
     "wof:country":"MX",
     "wof:geomhash":"06ac6da542593389bc398f4d69db08cc",
@@ -48,7 +55,7 @@
         }
     ],
     "wof:id":1209271531,
-    "wof:lastmodified":1566627054,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Tepehuaje (Caballihuaza)",
     "wof:parent_id":85633293,
     "wof:placetype":"locality",

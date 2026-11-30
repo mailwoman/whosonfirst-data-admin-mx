@@ -27,6 +27,12 @@
     "lbl:bbox":"-93.44239,17.13045,-93.40239,17.17045",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8345373290966: \"6acb2620-18c1-4cbf-b841-d770d3e1e78a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3815816
+        "gn:id":3815816,
+        "ovtr:id":"6acb2620-18c1-4cbf-b841-d770d3e1e78a"
     },
     "wof:country":"MX",
     "wof:geomhash":"f215b0b8e9afa5082d1414e825852e2b",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1260387777,
-    "wof:lastmodified":1566628810,
+    "wof:lastmodified":1796066469,
     "wof:name":"Luis Espinoza",
     "wof:parent_id":102075531,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-110.1507,27.53765,-110.1107,27.57765",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8326422000392: \"f15b1f27-e354-4be1-adc6-fd2c9056d639\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4017317
+        "gn:id":4017317,
+        "ovtr:id":"f15b1f27-e354-4be1-adc6-fd2c9056d639"
     },
     "wof:country":"MX",
     "wof:geomhash":"348aa16cf7e5ce5b340b84028dccce42",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1260343103,
-    "wof:lastmodified":1566629443,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bataconcica",
     "wof:parent_id":102074347,
     "wof:placetype":"locality",

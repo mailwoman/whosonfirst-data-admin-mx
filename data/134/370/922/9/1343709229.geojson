@@ -27,6 +27,12 @@
     "lbl:bbox":"-93.57619,18.23491,-93.53619,18.27491",
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8474788986638: \"15cd1a48-4ade-4a7b-aa2b-62937bb88337\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8859059
+        "gn:id":8859059,
+        "ovtr:id":"15cd1a48-4ade-4a7b-aa2b-62937bb88337"
     },
     "wof:country":"MX",
     "wof:geomhash":"edcd3fe7235b52baa9602db4dfde342c",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343709229,
-    "wof:lastmodified":1566617742,
+    "wof:lastmodified":1796066469,
     "wof:name":"Encrucijada 3ra. Seccion (Las Calzadas)",
     "wof:parent_id":102075779,
     "wof:placetype":"locality",

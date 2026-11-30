@@ -27,6 +27,12 @@
     "lbl:bbox":"-100.10278,23.33667,-100.06278,23.37667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8221811891379: \"dfaa71c2-5f87-42f3-818a-a628ecdd2112\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8885227
+        "gn:id":8885227,
+        "ovtr:id":"dfaa71c2-5f87-42f3-818a-a628ecdd2112"
     },
     "wof:country":"MX",
     "wof:geomhash":"567118c739570029e9e2649b17a01acf",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1327494545,
-    "wof:lastmodified":1566613906,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Francisco (San Francisco de Padua)",
     "wof:parent_id":102078933,
     "wof:placetype":"locality",

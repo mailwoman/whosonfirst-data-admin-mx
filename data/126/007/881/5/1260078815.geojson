@@ -27,6 +27,12 @@
     "lbl:bbox":"-92.39861,15.71806,-92.35861,15.75806",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8696707491378: \"afa0537e-e904-4de9-96b9-b646eb393f54\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8862950
+        "gn:id":8862950,
+        "ovtr:id":"afa0537e-e904-4de9-96b9-b646eb393f54"
     },
     "wof:country":"MX",
     "wof:geomhash":"9f77c958574652a184cc15ff1baef4e4",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1260078815,
-    "wof:lastmodified":1566628849,
+    "wof:lastmodified":1796066469,
     "wof:name":"20 de Noviembre",
     "wof:parent_id":102075581,
     "wof:placetype":"locality",

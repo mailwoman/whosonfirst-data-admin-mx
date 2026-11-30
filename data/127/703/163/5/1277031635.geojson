@@ -27,6 +27,12 @@
     "lbl:bbox":"-108.01919,25.69833,-107.97919,25.73833",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8703969212239: \"ca108618-8da0-4adf-8b57-fc1441170740\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8891096
+        "gn:id":8891096,
+        "ovtr:id":"ca108618-8da0-4adf-8b57-fc1441170740"
     },
     "wof:country":"MX",
     "wof:geomhash":"12777736ee11fb942ca703634931d260",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1277031635,
-    "wof:lastmodified":1566624045,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tezcalama (Tescalama de Arriba)",
     "wof:parent_id":102074305,
     "wof:placetype":"locality",

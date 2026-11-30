@@ -27,6 +27,12 @@
     "lbl:bbox":"-103.03972,19.91917,-102.99972,19.95917",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8949941929174: \"8af89e56-137e-4f08-806b-070a40240a95\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8861167
+        "gn:id":8861167,
+        "ovtr:id":"8af89e56-137e-4f08-806b-070a40240a95"
     },
     "wof:country":"MX",
     "wof:geomhash":"043693144ff858001404d28c67951bba",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226115803,
-    "wof:lastmodified":1566639814,
+    "wof:lastmodified":1796066469,
     "wof:name":"Epeche Chico (Penche Chico)",
     "wof:parent_id":102074779,
     "wof:placetype":"locality",

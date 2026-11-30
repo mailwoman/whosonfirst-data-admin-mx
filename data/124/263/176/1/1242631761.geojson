@@ -27,6 +27,12 @@
     "lbl:bbox":"-109.65667,26.91028,-109.61667,26.95028",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8703987624472: \"24ecbd01-60c6-4380-b890-0fd4ae96eda9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8876159
+        "gn:id":8876159,
+        "ovtr:id":"24ecbd01-60c6-4380-b890-0fd4ae96eda9"
     },
     "wof:country":"MX",
     "wof:geomhash":"b0b89b1e64ed26d7b4c06b9203bfe089",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242631761,
-    "wof:lastmodified":1566636742,
+    "wof:lastmodified":1796066469,
     "wof:name":"Guayabitas (La Sabila)",
     "wof:parent_id":102074343,
     "wof:placetype":"locality",

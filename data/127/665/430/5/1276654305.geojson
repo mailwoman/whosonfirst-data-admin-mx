@@ -27,6 +27,12 @@
     "lbl:bbox":"-106.39543,28.3057,-106.35543,28.3457",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8785550634553: \"3acb1e7a-0c1f-4c53-8ca7-73bad4a93235\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3993900
+        "gn:id":3993900,
+        "ovtr:id":"3acb1e7a-0c1f-4c53-8ca7-73bad4a93235"
     },
     "wof:country":"MX",
     "wof:geomhash":"62d2ad8480c8424184e8df1192b35efe",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276654305,
-    "wof:lastmodified":1566624891,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rancho Palacios",
     "wof:parent_id":102075325,
     "wof:placetype":"locality",

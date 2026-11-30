@@ -27,6 +27,12 @@
     "lbl:bbox":"-108.47865,25.34769,-108.43865,25.38769",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8302830872107: \"3e3e05ff-c34c-4786-935f-9da56dfaad47\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4015307
+        "gn:id":4015307,
+        "ovtr:id":"3e3e05ff-c34c-4786-935f-9da56dfaad47"
     },
     "wof:country":"MX",
     "wof:geomhash":"6cfac4af582b2e7d3ac0610853b4ac23",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1293644181,
-    "wof:lastmodified":1566620292,
+    "wof:lastmodified":1796066469,
     "wof:name":"Carricito",
     "wof:parent_id":102074321,
     "wof:placetype":"locality",

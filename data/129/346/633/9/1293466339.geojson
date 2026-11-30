@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.28583,17.50722,-99.24583,17.54722",
     "lbl:max_zoom":16.0,
     "lbl:min_zoom":12.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8367643806165: \"d7e3667a-42cf-4baa-90f2-38201580a346\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8858942
+        "gn:id":8858942,
+        "ovtr:id":"d7e3667a-42cf-4baa-90f2-38201580a346"
     },
     "wof:country":"MX",
     "wof:geomhash":"54801460e92b0afbdd161a752e843607",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293466339,
-    "wof:lastmodified":1566620420,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cuonetzingo",
     "wof:parent_id":102073771,
     "wof:placetype":"locality",

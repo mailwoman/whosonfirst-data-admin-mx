@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.16161,19.20962,-99.12161,19.24962",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8727853783952: \"535d8dfa-20d3-49c4-a824-1e02e9ab7dad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8884520
+        "gn:id":8884520,
+        "ovtr:id":"535d8dfa-20d3-49c4-a824-1e02e9ab7dad"
     },
     "wof:country":"MX",
     "wof:geomhash":"e39709aa939d81e777ab653be5d167a4",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326614129,
-    "wof:lastmodified":1566613616,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cuahuticotitla",
     "wof:parent_id":102073731,
     "wof:placetype":"locality",

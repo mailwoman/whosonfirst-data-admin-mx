@@ -27,6 +27,12 @@
     "lbl:bbox":"-92.64333,14.89944,-92.60333,14.93944",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8907978375406: \"5c2f9388-ab0a-4fc9-ab50-db0044bd4f10\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8860953
+        "gn:id":8860953,
+        "ovtr:id":"5c2f9388-ab0a-4fc9-ab50-db0044bd4f10"
     },
     "wof:country":"MX",
     "wof:geomhash":"75295808738d8831695a9d4d922ccad0",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226141473,
-    "wof:lastmodified":1566640752,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Jose el Hueyate (Barra de San Jose)",
     "wof:parent_id":102075731,
     "wof:placetype":"locality",

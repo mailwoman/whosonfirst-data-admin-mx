@@ -27,6 +27,12 @@
     "lbl:bbox":"-104.23008,19.57936,-104.19008,19.61936",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8903386484454: \"274687be-9f5e-4c3a-bd8b-6574bbb0fd23\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3996765
+        "gn:id":3996765,
+        "ovtr:id":"274687be-9f5e-4c3a-bd8b-6574bbb0fd23"
     },
     "wof:country":"MX",
     "wof:geomhash":"553479637ccbdd9e5b21766f10aea24a",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1209798541,
-    "wof:lastmodified":1566625990,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mamantlan",
     "wof:parent_id":102074839,
     "wof:placetype":"locality",

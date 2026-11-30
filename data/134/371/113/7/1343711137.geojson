@@ -27,6 +27,12 @@
     "lbl:bbox":"-94.74389,17.19083,-94.70389,17.23083",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8652179288565: \"9367982d-3f53-4d15-99d8-27d06c273311\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8863537
+        "gn:id":8863537,
+        "ovtr:id":"9367982d-3f53-4d15-99d8-27d06c273311"
     },
     "wof:country":"MX",
     "wof:geomhash":"6f2938780ccad6a67a27209580f20956",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343711137,
-    "wof:lastmodified":1566617953,
+    "wof:lastmodified":1796066469,
     "wof:name":"Carolino Anaya Uno (Poblado Uno)",
     "wof:parent_id":102077839,
     "wof:placetype":"locality",

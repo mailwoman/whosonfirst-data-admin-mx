@@ -18,6 +18,12 @@
     "lbl:longitude":-100.54652,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8853631417292: \"b668c6d8-35d1-4e80-9667-709731e942c8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -87,6 +93,7 @@
     "wof:concordances":{
         "gn:id":3980598,
         "gp:id":150544,
+        "ovtr:id":"b668c6d8-35d1-4e80-9667-709731e942c8",
         "qs_pg:id":1212878
     },
     "wof:country":"MX",
@@ -102,7 +109,7 @@
         }
     ],
     "wof:id":1125813341,
-    "wof:lastmodified":1566633984,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vallejo",
     "wof:parent_id":102077151,
     "wof:placetype":"locality",

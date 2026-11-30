@@ -27,6 +27,12 @@
     "lbl:bbox":"-105.32571,25.37418,-105.28571,25.41418",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8378229309242: \"8cee9308-e06e-4252-b854-d20023fd6311\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3992037
+        "gn:id":3992037,
+        "ovtr:id":"8cee9308-e06e-4252-b854-d20023fd6311"
     },
     "wof:concordances_alt":{
         "gn:id":[
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343750379,
-    "wof:lastmodified":1706240533,
+    "wof:lastmodified":1796066469,
     "wof:name":"Potrero de Campa",
     "wof:parent_id":102075177,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-106.61345,25.93052,-106.57345,25.97052",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8808467073311: \"7c36d11e-b2e9-4a80-9841-9540b810ec7e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8908021
+        "gn:id":8908021,
+        "ovtr:id":"7c36d11e-b2e9-4a80-9841-9540b810ec7e"
     },
     "wof:country":"MX",
     "wof:geomhash":"58f0187631732f75c29491365845788d",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276756429,
-    "wof:lastmodified":1566622721,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hiela Mucho de Abajo",
     "wof:parent_id":102075263,
     "wof:placetype":"locality",

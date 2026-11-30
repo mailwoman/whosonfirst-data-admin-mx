@@ -28,6 +28,12 @@
     "lbl:bbox":"-100.43222,21.96194,-100.39222,22.00194",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8996061304799: \"a028db1c-ee4a-4e39-837d-f93448ab2dc4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3984427
+        "gn:id":3984427,
+        "ovtr:id":"a028db1c-ee4a-4e39-837d-f93448ab2dc4"
     },
     "wof:country":"MX",
     "wof:geomhash":"5af742ff1c5084cef71df3f865a6efa7",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1343925735,
-    "wof:lastmodified":1566618239,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Ventilla",
     "wof:parent_id":102077231,
     "wof:placetype":"locality",

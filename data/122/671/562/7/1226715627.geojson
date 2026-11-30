@@ -27,6 +27,12 @@
     "lbl:bbox":"-105.43899,21.7839,-105.39899,21.8239",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8146297121599: \"0e4e5952-f36c-4e86-ba2f-0d7ddaa69d3a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4015844
+        "gn:id":4015844,
+        "ovtr:id":"0e4e5952-f36c-4e86-ba2f-0d7ddaa69d3a"
     },
     "wof:country":"MX",
     "wof:geomhash":"bce9a0ece6955b0bf3812016d7f3a301",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226715627,
-    "wof:lastmodified":1566640948,
+    "wof:lastmodified":1796066469,
     "wof:name":"Campos de los Limones",
     "wof:parent_id":102074587,
     "wof:placetype":"locality",

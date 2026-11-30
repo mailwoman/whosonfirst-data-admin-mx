@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.59935,21.96012,-99.55935,22.00012",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8340326976745: \"8841596a-0622-4142-a9aa-e5fb59b6df17\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3483798
+        "gn:id":3483798,
+        "ovtr:id":"8841596a-0622-4142-a9aa-e5fb59b6df17"
     },
     "wof:country":"MX",
     "wof:geomhash":"36719272044b71f92caeeded8e00ceae",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293739427,
-    "wof:lastmodified":1566622044,
+    "wof:lastmodified":1796066469,
     "wof:name":"Higinio Olivo",
     "wof:parent_id":102077245,
     "wof:placetype":"locality",

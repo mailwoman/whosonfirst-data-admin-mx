@@ -27,6 +27,12 @@
     "lbl:bbox":"-100.60975,18.89335,-100.56975,18.93335",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8604566108545: \"57beec5a-8f01-4f98-89bf-c782fb4df86c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9517893
+        "gn:id":9517893,
+        "ovtr:id":"57beec5a-8f01-4f98-89bf-c782fb4df86c"
     },
     "wof:country":"MX",
     "wof:geomhash":"fa34763682af5d790718c1858c20a9ad",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293170669,
-    "wof:lastmodified":1566622215,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tremesino",
     "wof:parent_id":102073971,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-92.09778,16.78611,-92.05778,16.82611",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8774900468796: \"632b7dbf-e015-4f6b-a128-bfdbb14789b1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8878363
+        "gn:id":8878363,
+        "ovtr:id":"632b7dbf-e015-4f6b-a128-bfdbb14789b1"
     },
     "wof:country":"MX",
     "wof:geomhash":"50a20c8a847983a83943c95f697f5028",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343554405,
-    "wof:lastmodified":1566616849,
+    "wof:lastmodified":1796066469,
     "wof:name":"Benito Juarez Bulua",
     "wof:parent_id":102075509,
     "wof:placetype":"locality",

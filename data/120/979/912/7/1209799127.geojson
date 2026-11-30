@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.47513,21.09415,-98.43513,21.13415",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8138606421226: \"d0fca14c-d4f0-49c7-82af-8e9cfe301a20\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8722490
+        "gn:id":8722490,
+        "ovtr:id":"d0fca14c-d4f0-49c7-82af-8e9cfe301a20"
     },
     "wof:country":"MX",
     "wof:geomhash":"d1a323d51ee7e1a30e3cef972dc7d5c7",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209799127,
-    "wof:lastmodified":1566625978,
+    "wof:lastmodified":1796066469,
     "wof:name":"Huisquilititla",
     "wof:parent_id":102078507,
     "wof:placetype":"locality",

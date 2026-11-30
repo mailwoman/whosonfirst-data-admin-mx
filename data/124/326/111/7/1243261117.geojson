@@ -27,6 +27,12 @@
     "lbl:bbox":"-107.27466,27.94948,-107.23466,27.98948",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8857188984046: \"3f5d6839-5e8b-4035-899b-675ead5eb268\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3996855
+        "gn:id":3996855,
+        "ovtr:id":"3f5d6839-5e8b-4035-899b-675ead5eb268"
     },
     "wof:country":"MX",
     "wof:geomhash":"17d0f3f5778be1f2c67e7eb2aac083b5",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243261117,
-    "wof:lastmodified":1566636992,
+    "wof:lastmodified":1796066469,
     "wof:name":"Magullachi",
     "wof:parent_id":102075313,
     "wof:placetype":"locality",

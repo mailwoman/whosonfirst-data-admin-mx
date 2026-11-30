@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.005,18.72333,-98.965,18.76333",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8891127793907: \"d8d83476-d454-4c0f-99a1-28c46e174f98\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8862990
+        "gn:id":8862990,
+        "ovtr:id":"d8d83476-d454-4c0f-99a1-28c46e174f98"
     },
     "wof:country":"MX",
     "wof:geomhash":"1bbb97a9452e1693cbc068abc309fd4a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276308679,
-    "wof:lastmodified":1566624740,
+    "wof:lastmodified":1796066469,
     "wof:name":"Colonia Ejidal Rafael Merino",
     "wof:parent_id":102074269,
     "wof:placetype":"locality",

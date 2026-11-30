@@ -27,6 +27,12 @@
     "lbl:bbox":"-96.22292,17.21181,-96.18292,17.25181",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8912973355459: \"b3bca128-e350-4606-b640-66b81655712e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3517174
+        "gn:id":3517174,
+        "ovtr:id":"b3bca128-e350-4606-b640-66b81655712e"
     },
     "wof:country":"MX",
     "wof:geomhash":"ebaad60e5d9bd5adc9f18cfcbd2e240e",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1326504241,
-    "wof:lastmodified":1566613723,
+    "wof:lastmodified":1796066469,
     "wof:name":"Xochixtepec",
     "wof:parent_id":102076357,
     "wof:placetype":"locality",

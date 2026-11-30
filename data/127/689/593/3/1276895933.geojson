@@ -27,6 +27,12 @@
     "lbl:bbox":"-108.21573,27.82225,-108.17573,27.86225",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8011695771426: \"f1ce5078-87d8-4fc8-a621-369e25cfded9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8754368
+        "gn:id":8754368,
+        "ovtr:id":"f1ce5078-87d8-4fc8-a621-369e25cfded9"
     },
     "wof:country":"MX",
     "wof:geomhash":"d667cfffe922302de4a5ceff36afc344",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276895933,
-    "wof:lastmodified":1566623026,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Trigo",
     "wof:parent_id":102075261,
     "wof:placetype":"locality",

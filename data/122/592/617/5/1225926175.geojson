@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.84459,18.60979,-99.80459,18.64979",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8914342087173: \"fdd94407-4f08-41cf-95a5-c9547c7e0eef\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8878199
+        "gn:id":8878199,
+        "ovtr:id":"fdd94407-4f08-41cf-95a5-c9547c7e0eef"
     },
     "wof:country":"MX",
     "wof:geomhash":"4ee320ea06b22d63c4182a1c7e28865d",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1225926175,
-    "wof:lastmodified":1566639118,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cruz de Quiote",
     "wof:parent_id":102073985,
     "wof:placetype":"locality",

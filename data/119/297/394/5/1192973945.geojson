@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.86317,21.67143,-99.82317,21.71143",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8268094919349: \"c6816714-cea3-4cad-b7e8-490601075930\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3519334
+        "gn:id":3519334,
+        "ovtr:id":"c6816714-cea3-4cad-b7e8-490601075930"
     },
     "wof:country":"MX",
     "wof:geomhash":"70ef73291124a4f3dcaad852417713f8",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1192973945,
-    "wof:lastmodified":1566628229,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Francisco de la Puebla",
     "wof:parent_id":102077203,
     "wof:placetype":"locality",

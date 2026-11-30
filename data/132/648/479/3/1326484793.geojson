@@ -27,6 +27,12 @@
     "lbl:bbox":"-110.28235,27.25822,-110.24235,27.29822",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8085647303913: \"6eefb368-27b2-4cc3-b3f0-e32f427eb4ea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4010976
+        "gn:id":4010976,
+        "ovtr:id":"6eefb368-27b2-4cc3-b3f0-e32f427eb4ea"
     },
     "wof:country":"MX",
     "wof:geomhash":"42b0c56fd8b3ae58925462e02fb0757b",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1326484793,
-    "wof:lastmodified":1566614531,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ejido el Bateve",
     "wof:parent_id":102074453,
     "wof:placetype":"locality",

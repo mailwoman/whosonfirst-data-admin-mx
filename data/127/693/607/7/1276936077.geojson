@@ -27,6 +27,12 @@
     "lbl:bbox":"-102.86361,21.42472,-102.82361,21.46472",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8995257056014: \"3820cda3-d343-4242-b6ef-acba14136a02\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3971778
+        "gn:id":3971778,
+        "ovtr:id":"3820cda3-d343-4242-b6ef-acba14136a02"
     },
     "wof:country":"MX",
     "wof:geomhash":"22accdc3e5f99b8473ed39a3d28f9897",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276936077,
-    "wof:lastmodified":1566623545,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Jagueey",
     "wof:parent_id":102075461,
     "wof:placetype":"locality",

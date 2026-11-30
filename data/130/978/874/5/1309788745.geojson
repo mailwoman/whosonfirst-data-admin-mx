@@ -27,6 +27,12 @@
     "lbl:bbox":"-104.30566,19.82525,-104.26566,19.86525",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8830732277000: \"5af910e6-0704-4160-b886-9a45404f7b5f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4012896
+        "gn:id":4012896,
+        "ovtr:id":"5af910e6-0704-4160-b886-9a45404f7b5f"
     },
     "wof:country":"MX",
     "wof:geomhash":"ca6236001202fa093b59e3e0d429ef5d",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1309788745,
-    "wof:lastmodified":1566633258,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Corcovado",
     "wof:parent_id":102074839,
     "wof:placetype":"locality",

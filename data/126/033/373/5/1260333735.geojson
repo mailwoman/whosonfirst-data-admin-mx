@@ -27,6 +27,12 @@
     "lbl:bbox":"-95.32777,18.4114,-95.28777,18.4514",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8388152361257: \"6430f872-c2bd-4bd5-877b-2798c94b0a81\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9101610
+        "gn:id":9101610,
+        "ovtr:id":"6430f872-c2bd-4bd5-877b-2798c94b0a81"
     },
     "wof:country":"MX",
     "wof:geomhash":"4c52daf1aa9c4d39df4b52a59fe75dfb",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1260333735,
-    "wof:lastmodified":1566629475,
+    "wof:lastmodified":1796066469,
     "wof:name":"Texcochoapan de Arriba",
     "wof:parent_id":102077695,
     "wof:placetype":"locality",

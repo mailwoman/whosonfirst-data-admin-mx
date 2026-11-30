@@ -29,6 +29,12 @@
     "lbl:longitude":-99.816572,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8641631169408: \"54b7ad05-e454-492d-9d8c-ab4821f1fc97\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":19.751339,
     "mps:longitude":-99.816572,
     "mz:hierarchy_label":1,
@@ -81,6 +87,7 @@
     "wof:concordances":{
         "gn:id":3827038,
         "gp:id":55900376,
+        "ovtr:id":"54b7ad05-e454-492d-9d8c-ab4821f1fc97",
         "qs_pg:id":983765,
         "wd:id":"Q20134601"
     },
@@ -104,7 +111,7 @@
         }
     ],
     "wof:id":101993133,
-    "wof:lastmodified":1706240392,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Antonio Enchisi",
     "wof:parent_id":102074199,
     "wof:placetype":"locality",

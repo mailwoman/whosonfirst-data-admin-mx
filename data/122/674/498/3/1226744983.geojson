@@ -28,6 +28,12 @@
     "lbl:bbox":"-106.33667,28.74667,-106.29667,28.78667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8557609945756: \"a768ae1f-ed01-4ebd-b922-94b8c1e2fce4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3986658
+        "gn:id":3986658,
+        "ovtr:id":"a768ae1f-ed01-4ebd-b922-94b8c1e2fce4"
     },
     "wof:country":"MX",
     "wof:geomhash":"2f9278afff7463b65fcf5cf6ac7fd56a",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226744983,
-    "wof:lastmodified":1566639593,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Isidro Calzoncillos",
     "wof:parent_id":102075217,
     "wof:placetype":"locality",

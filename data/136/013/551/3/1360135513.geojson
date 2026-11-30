@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.37944,25.56861,-98.33944,25.60861",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8011604586371: \"e81b48ab-7345-4233-a89c-3530a969f018\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8927364
+        "gn:id":8927364,
+        "ovtr:id":"e81b48ab-7345-4233-a89c-3530a969f018"
     },
     "wof:country":"MX",
     "wof:geomhash":"2a0844ffabf3892b501d63a33f4705ff",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1360135513,
-    "wof:lastmodified":1566631556,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ingeniero Francisco Paulin Walle",
     "wof:parent_id":102078965,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-94.5904,18.07895,-94.5504,18.11895",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8344001839676: \"8fbceb01-491e-4aae-a13a-5a911847ac37\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3524911
+        "gn:id":3524911,
+        "ovtr:id":"8fbceb01-491e-4aae-a13a-5a911847ac37"
     },
     "wof:country":"MX",
     "wof:geomhash":"95b75ba21452724410d43bad05f24ca3",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1360134075,
-    "wof:lastmodified":1566631570,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Cantica",
     "wof:parent_id":102077489,
     "wof:placetype":"locality",

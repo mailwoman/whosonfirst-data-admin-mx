@@ -27,6 +27,12 @@
     "lbl:bbox":"-94.12787,18.16235,-94.08787,18.20235",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8732752490660: \"3cc51363-7225-44ee-862b-a136cfb6afcf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3802192
+        "gn:id":3802192,
+        "ovtr:id":"3cc51363-7225-44ee-862b-a136cfb6afcf"
     },
     "wof:country":"MX",
     "wof:geomhash":"1b3e65a223ae391d8f7bd3345d6741c8",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1259737359,
-    "wof:lastmodified":1566638689,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ejido Aquiles Serdan Segunda Seccion la Florida",
     "wof:parent_id":102075769,
     "wof:placetype":"locality",

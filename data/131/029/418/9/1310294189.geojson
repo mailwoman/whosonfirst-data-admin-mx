@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.12124,19.17047,-99.08124,19.21047",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8666793808282: \"ebc4c61c-97a2-4082-9752-2a4d8bf0766d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8889032
+        "gn:id":8889032,
+        "ovtr:id":"ebc4c61c-97a2-4082-9752-2a4d8bf0766d"
     },
     "wof:country":"MX",
     "wof:geomhash":"f5b4efe9098bb98292e800bf7ade8098",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310294189,
-    "wof:lastmodified":1566630703,
+    "wof:lastmodified":1796066469,
     "wof:name":"Quepilco",
     "wof:parent_id":102073763,
     "wof:placetype":"locality",

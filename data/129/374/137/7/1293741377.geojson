@@ -27,6 +27,12 @@
     "lbl:bbox":"-100.28422,22.66891,-100.24422,22.70891",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8063147438149: \"16ead695-febe-487a-a141-81f2c4577ad2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3973939
+        "gn:id":3973939,
+        "ovtr:id":"16ead695-febe-487a-a141-81f2c4577ad2"
     },
     "wof:country":"MX",
     "wof:geomhash":"dca21a5399351c6f05e6ddfa13ab7516",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293741377,
-    "wof:lastmodified":1566622127,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Potrero de los Sanchez",
     "wof:parent_id":102077219,
     "wof:placetype":"locality",

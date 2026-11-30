@@ -28,6 +28,12 @@
     "lbl:bbox":"-107.76583,25.57889,-107.72583,25.61889",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8086988445337: \"05332e6a-2073-46f3-9965-aa37f97e68a9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3993833
+        "gn:id":3993833,
+        "ovtr:id":"05332e6a-2073-46f3-9965-aa37f97e68a9"
     },
     "wof:country":"MX",
     "wof:geomhash":"e2be6a4bcba5666be5659139234e6312",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209169273,
-    "wof:lastmodified":1566626962,
+    "wof:lastmodified":1796066469,
     "wof:name":"Palmarito de la Sierra",
     "wof:parent_id":85633293,
     "wof:placetype":"locality",

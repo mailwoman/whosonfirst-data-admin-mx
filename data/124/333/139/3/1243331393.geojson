@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.71404,21.57026,-98.67404,21.61026",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8995089559904: \"7ff9a066-8f7b-4aeb-b733-5cb73dcd2b33\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3483545
+        "gn:id":3483545,
+        "ovtr:id":"7ff9a066-8f7b-4aeb-b733-5cb73dcd2b33"
     },
     "wof:country":"MX",
     "wof:geomhash":"cca4a56f1dbc2bba25a394ce34851720",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1243331393,
-    "wof:lastmodified":1566636103,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Gavial",
     "wof:parent_id":102077161,
     "wof:placetype":"locality",

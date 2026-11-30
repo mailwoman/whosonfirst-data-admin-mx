@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.07294,21.50109,-99.03294,21.54109",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8538512265809: \"796dbbcf-9ff7-4812-a66a-6d78405641d8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3516367
+        "gn:id":3516367,
+        "ovtr:id":"796dbbcf-9ff7-4812-a66a-6d78405641d8"
     },
     "wof:country":"MX",
     "wof:geomhash":"1814c3d3f1167c8347b8fb806d813d42",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1310161201,
-    "wof:lastmodified":1566630656,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tampajal",
     "wof:parent_id":102077249,
     "wof:placetype":"locality",

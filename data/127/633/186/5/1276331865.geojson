@@ -27,6 +27,12 @@
     "lbl:bbox":"-107.89821,28.85673,-107.85821,28.89673",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8433585383569: \"efca38dd-bb69-40e2-8258-91a01f7dfc0f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4017115
+        "gn:id":4017115,
+        "ovtr:id":"efca38dd-bb69-40e2-8258-91a01f7dfc0f"
     },
     "wof:country":"MX",
     "wof:geomhash":"dbd8fba9eaf485c02139583e80f91563",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276331865,
-    "wof:lastmodified":1566623339,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bichiguare",
     "wof:parent_id":102075257,
     "wof:placetype":"locality",

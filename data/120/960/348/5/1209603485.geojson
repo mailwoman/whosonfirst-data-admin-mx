@@ -26,6 +26,12 @@
     "lbl:bbox":"-105.48802,24.21518,-105.44802,24.25518",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8341689600639: \"d5c1465d-45d2-4eb4-b057-0e80f39cccd7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11317956
+        "gn:id":11317956,
+        "ovtr:id":"d5c1465d-45d2-4eb4-b057-0e80f39cccd7"
     },
     "wof:country":"MX",
     "wof:geomhash":"a6996bc52e2ae26e2d2f64400a9f4df0",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1209603485,
-    "wof:lastmodified":1566626742,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Lobera",
     "wof:parent_id":85633293,
     "wof:placetype":"locality",

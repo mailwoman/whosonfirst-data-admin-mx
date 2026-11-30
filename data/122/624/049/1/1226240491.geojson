@@ -27,6 +27,12 @@
     "lbl:bbox":"-92.73329,16.86392,-92.69329,16.90392",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8088929956712: \"ca55ecfc-27fd-4958-90a0-6b062d6bace1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":3525004,
+        "ovtr:id":"ca55ecfc-27fd-4958-90a0-6b062d6bace1",
         "wk:page":"San_Andr%C3%A9s_Larr%C3%A1inzar"
     },
     "wof:country":"MX",
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":1226240491,
-    "wof:lastmodified":1566641060,
+    "wof:lastmodified":1796066469,
     "wof:name":"Larrainzar",
     "wof:parent_id":102075739,
     "wof:placetype":"locality",

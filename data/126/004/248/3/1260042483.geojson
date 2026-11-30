@@ -27,6 +27,12 @@
     "lbl:bbox":"-104.63925,22.06571,-104.59925,22.10571",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8224935404292: \"c69f70d0-68d9-4ae5-b669-2d227c1ae329\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":4028743
+        "gn:id":4028743,
+        "ovtr:id":"c69f70d0-68d9-4ae5-b669-2d227c1ae329"
     },
     "wof:country":"MX",
     "wof:geomhash":"77360dd9c89f64d7162b82aa24517177",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1260042483,
-    "wof:lastmodified":1566629332,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Cienaga",
     "wof:parent_id":102074565,
     "wof:placetype":"locality",

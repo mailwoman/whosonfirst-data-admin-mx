@@ -27,6 +27,12 @@
     "lbl:bbox":"-92.23944,16.24194,-92.19944,16.28194",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8535916614082: \"4b25defa-1368-46da-b824-fb1d764b8854\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8877139
+        "gn:id":8877139,
+        "ovtr:id":"4b25defa-1368-46da-b824-fb1d764b8854"
     },
     "wof:country":"MX",
     "wof:geomhash":"baa8c2a62a7b1b843dc30da371c29e37",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276649573,
-    "wof:lastmodified":1566624620,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buenavista (Gracias a Dios)",
     "wof:parent_id":102075599,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-103.72416,19.95365,-103.68416,19.99365",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8000894652176: \"e4e7bb80-b65d-4c80-bdcd-992777c49030\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9813273
+        "gn:id":9813273,
+        "ovtr:id":"e4e7bb80-b65d-4c80-bdcd-992777c49030"
     },
     "wof:country":"MX",
     "wof:geomhash":"b95fbfa5b641608385d1b5a512dfc529",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1225818757,
-    "wof:lastmodified":1566640407,
+    "wof:lastmodified":1796066469,
     "wof:name":"Loma de los Comelios",
     "wof:parent_id":102074741,
     "wof:placetype":"locality",

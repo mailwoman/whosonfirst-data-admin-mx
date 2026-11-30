@@ -14,6 +14,12 @@
     "lbl:longitude":-101.632256,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8342561116826: \"aaebebb2-bb4f-4992-a1b8-89e3a5601601\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":19.6691,
     "mps:longitude":-101.632256,
     "mz:hierarchy_label":1,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gp:id":55920741
+        "gp:id":55920741,
+        "ovtr:id":"aaebebb2-bb4f-4992-a1b8-89e3a5601601"
     },
     "wof:country":"MX",
     "wof:geomhash":"4a728f7fb20f9c1c4f866b91245c543f",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":101997285,
-    "wof:lastmodified":1566632487,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Andr\u00e9s Zir\u00f3ndaro",
     "wof:parent_id":102074997,
     "wof:placetype":"locality",

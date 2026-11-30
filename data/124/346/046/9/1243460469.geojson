@@ -27,6 +27,12 @@
     "lbl:bbox":"-90.38472,19.19833,-90.34472,19.23833",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8007033439046: \"b39ebf6c-e11a-43f3-bc10-52c44dfa002c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8883486
+        "gn:id":8883486,
+        "ovtr:id":"b39ebf6c-e11a-43f3-bc10-52c44dfa002c"
     },
     "wof:country":"MX",
     "wof:geomhash":"39dbf8b511c514640a5f333c62b56a59",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243460469,
-    "wof:lastmodified":1566635249,
+    "wof:lastmodified":1796066469,
     "wof:name":"Coronel Ortiz Avila",
     "wof:parent_id":102079231,
     "wof:placetype":"locality",

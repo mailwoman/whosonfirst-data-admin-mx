@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.26371,16.75542,-98.22371,16.79542",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8996069882535: \"8a82afda-74e7-4572-924c-09170db87fea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9621038
+        "gn:id":9621038,
+        "ovtr:id":"8a82afda-74e7-4572-924c-09170db87fea"
     },
     "wof:country":"MX",
     "wof:geomhash":"bb75e393058a0c49dc305d6858c910c1",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1242851011,
-    "wof:lastmodified":1566636452,
+    "wof:lastmodified":1796066469,
     "wof:name":"Plan del Maguey",
     "wof:parent_id":102073863,
     "wof:placetype":"locality",

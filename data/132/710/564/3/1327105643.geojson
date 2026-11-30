@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.51814,21.10848,-98.47814,21.14848",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8388925174662: \"fb9218dd-142a-45b1-9e1e-5dae2db98f16\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8722413
+        "gn:id":8722413,
+        "ovtr:id":"fb9218dd-142a-45b1-9e1e-5dae2db98f16"
     },
     "wof:country":"MX",
     "wof:geomhash":"e826b029fa704559052710db424b85aa",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1327105643,
-    "wof:lastmodified":1566615017,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tezohuatl",
     "wof:parent_id":102078507,
     "wof:placetype":"locality",

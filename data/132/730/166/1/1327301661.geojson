@@ -27,6 +27,12 @@
     "lbl:bbox":"-107.754,25.37102,-107.714,25.41102",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8190109802481: \"3e484bd3-6f67-482b-9056-f91186367667\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -66,7 +72,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3991439
+        "gn:id":3991439,
+        "ovtr:id":"3e484bd3-6f67-482b-9056-f91186367667"
     },
     "wof:country":"MX",
     "wof:geomhash":"e310ad514b610ed80bac9cd0bd81b907",
@@ -80,7 +87,7 @@
         }
     ],
     "wof:id":1327301661,
-    "wof:lastmodified":1566612797,
+    "wof:lastmodified":1796066469,
     "wof:name":"Puerto",
     "wof:parent_id":102074317,
     "wof:placetype":"locality",

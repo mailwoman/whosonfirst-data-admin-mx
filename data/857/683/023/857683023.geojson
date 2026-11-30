@@ -14,6 +14,17 @@
     "lbl:longitude":-99.150344,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3530597: \"Cdmx\"",
+            "property":"name:spa_x_colloquial",
+            "url":"https://www.geonames.org/3530597"
+        },
+        {
+            "citation":"Mailwoman gazetteer row spr id=85686515 name=Ciudad de M\u00e9xico: \"The whole city is parented to one of its sixteen boroughs, Benito Ju\u00e1rez, which is a part of the city and not its container.\"",
+            "property":"wof:parent_id"
+        }
+    ],
     "mps:latitude":19.254767,
     "mps:longitude":-99.142535,
     "mz:hierarchy_label":1,
@@ -595,6 +606,9 @@
     "name:sna_x_preferred":[
         "Mexico City"
     ],
+    "name:spa_x_colloquial":[
+        "CDMX"
+    ],
     "name:spa_x_preferred":[
         "Ciudad de M\u00e9xico"
     ],
@@ -851,10 +865,9 @@
     "src:population_date":"2015-01-01",
     "unlc:subdivision":"MX-DIF",
     "wof:belongsto":[
-        102191575,
         85633293,
         85686515,
-        102073737
+        102191575
     ],
     "wof:breaches":[],
     "wof:capital_of":[
@@ -878,16 +891,15 @@
         {
             "continent_id":102191575,
             "country_id":85633293,
-            "county_id":102073737,
             "locality_id":857683023,
             "region_id":85686515
         }
     ],
     "wof:id":857683023,
-    "wof:lastmodified":1690847258,
+    "wof:lastmodified":1796066469,
     "wof:megacity":1,
     "wof:name":"Mexico City",
-    "wof:parent_id":102073737,
+    "wof:parent_id":85686515,
     "wof:placetype":"locality",
     "wof:population":8918653,
     "wof:population_rank":13,

@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.5771,19.00857,-99.5371,19.04857",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8638487891398: \"b970b41e-f311-4924-8231-d4cb9e340883\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3817570
+        "gn:id":3817570,
+        "ovtr:id":"b970b41e-f311-4924-8231-d4cb9e340883"
     },
     "wof:concordances_alt":{
         "gn:id":[
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1226812471,
-    "wof:lastmodified":1706240464,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maxtleca de Galeana",
     "wof:parent_id":102073957,
     "wof:placetype":"locality",

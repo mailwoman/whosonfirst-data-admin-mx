@@ -27,6 +27,12 @@
     "lbl:bbox":"-90.5125,18.21139,-90.4725,18.25139",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8191330573141: \"60f4286e-d570-4bc7-a8d3-fd41c8538dc9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8877726
+        "gn:id":8877726,
+        "ovtr:id":"60f4286e-d570-4bc7-a8d3-fd41c8538dc9"
     },
     "wof:country":"MX",
     "wof:geomhash":"d8ff30c1f0bb0aac16e6c58344dcfc50",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242897251,
-    "wof:lastmodified":1566634762,
+    "wof:lastmodified":1796066469,
     "wof:name":"Licenciado Jose Antonio Gonzalez Curi",
     "wof:parent_id":102079221,
     "wof:placetype":"locality",

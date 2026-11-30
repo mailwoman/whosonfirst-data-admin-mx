@@ -27,6 +27,12 @@
     "lbl:bbox":"-105.7454,26.93121,-105.7054,26.97121",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8681421414983: \"4878415d-e171-49aa-a81b-9d11d18bf3cd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8879070
+        "gn:id":8879070,
+        "ovtr:id":"4878415d-e171-49aa-a81b-9d11d18bf3cd"
     },
     "wof:country":"MX",
     "wof:geomhash":"91338bff70cb3e11ad16a8fa2d7884a5",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1209028227,
-    "wof:lastmodified":1566626917,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Posadeno",
     "wof:parent_id":85633293,
     "wof:placetype":"locality",

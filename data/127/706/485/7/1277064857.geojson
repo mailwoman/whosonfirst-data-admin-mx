@@ -27,6 +27,12 @@
     "lbl:bbox":"-105.00022,24.89071,-104.96022,24.93071",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8856230103780: \"dca6c990-7c72-4251-b2fa-b0078391b7f6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3994678
+        "gn:id":3994678,
+        "ovtr:id":"dca6c990-7c72-4251-b2fa-b0078391b7f6"
     },
     "wof:country":"MX",
     "wof:geomhash":"f7ef104c8edf3af73af83fa0d4251b27",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1277064857,
-    "wof:lastmodified":1566622547,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nueva Esperanza",
     "wof:parent_id":102075139,
     "wof:placetype":"locality",

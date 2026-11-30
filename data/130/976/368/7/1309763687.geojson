@@ -27,6 +27,12 @@
     "lbl:bbox":"-99.03077,21.58137,-98.99077,21.62137",
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8307681874360: \"3c6bf446-c6b6-4141-9f5c-8e4902404fa7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3483637
+        "gn:id":3483637,
+        "ovtr:id":"3c6bf446-c6b6-4141-9f5c-8e4902404fa7"
     },
     "wof:country":"MX",
     "wof:geomhash":"953b35b11488fd3ffd59b83490c146e6",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1309763687,
-    "wof:lastmodified":1566633391,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tamcuime",
     "wof:parent_id":102077249,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-107.80333,28.88,-107.76333,28.92",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8772826256128: \"6258f901-7bd7-4706-b558-553f125b2bac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3986648
+        "gn:id":3986648,
+        "ovtr:id":"6258f901-7bd7-4706-b558-553f125b2bac"
     },
     "wof:country":"MX",
     "wof:geomhash":"918f49c1150d2b344d2ec1f0ab0a4cce",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226240121,
-    "wof:lastmodified":1566641057,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Isidro de Loma",
     "wof:parent_id":102075257,
     "wof:placetype":"locality",

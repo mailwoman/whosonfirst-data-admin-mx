@@ -27,6 +27,12 @@
     "lbl:bbox":"-97.50639,17.65167,-97.46639,17.69167",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8824087579746: \"010a4d12-4a48-43d1-a184-8275620ad11e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8866254
+        "gn:id":8866254,
+        "ovtr:id":"010a4d12-4a48-43d1-a184-8275620ad11e"
     },
     "wof:country":"MX",
     "wof:geomhash":"4e24d548eb7198b30e6b8b1b52ffd037",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226403961,
-    "wof:lastmodified":1566640978,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yuyusa (Yuyuza)",
     "wof:parent_id":102076177,
     "wof:placetype":"locality",

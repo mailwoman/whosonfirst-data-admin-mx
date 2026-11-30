@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.50056,17.59139,-98.46056,17.63139",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8129342656048: \"db68dbcc-b418-43f3-a279-29666654b106\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8864669
+        "gn:id":8864669,
+        "ovtr:id":"db68dbcc-b418-43f3-a279-29666654b106"
     },
     "wof:country":"MX",
     "wof:geomhash":"3819b9f505201c0990e5f8eaf0d10f67",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242952723,
-    "wof:lastmodified":1566635042,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cannan Ciudad de la Luz",
     "wof:parent_id":102073883,
     "wof:placetype":"locality",

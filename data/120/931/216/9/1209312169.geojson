@@ -27,6 +27,12 @@
     "lbl:bbox":"-106.98859,26.19848,-106.94859,26.23848",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8019367719586: \"16999a09-64ac-4c25-97ea-c0bfb1f77f1b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -36,7 +42,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3995194
+        "gn:id":3995194,
+        "ovtr:id":"16999a09-64ac-4c25-97ea-c0bfb1f77f1b"
     },
     "wof:country":"MX",
     "wof:geomhash":"e812499f0a6e7b3aa7d3b51538931a83",
@@ -47,7 +54,7 @@
         }
     ],
     "wof:id":1209312169,
-    "wof:lastmodified":1566625170,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nabogame",
     "wof:parent_id":85633293,
     "wof:placetype":"locality",

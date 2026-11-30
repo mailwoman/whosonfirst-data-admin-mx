@@ -27,6 +27,12 @@
     "lbl:bbox":"-106.98389,24.38111,-106.94389,24.42111",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8404097700306: \"176dd93b-accc-41dc-b034-f04a6b0c5481\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8871915
+        "gn:id":8871915,
+        "ovtr:id":"176dd93b-accc-41dc-b034-f04a6b0c5481"
     },
     "wof:country":"MX",
     "wof:geomhash":"952ca4384d43f37c54e90eaf3252f18f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1309873405,
-    "wof:lastmodified":1566633610,
+    "wof:lastmodified":1796066469,
     "wof:name":"Las Habas",
     "wof:parent_id":102074331,
     "wof:placetype":"locality",

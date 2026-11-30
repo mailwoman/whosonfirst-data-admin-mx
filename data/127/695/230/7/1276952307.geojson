@@ -27,6 +27,12 @@
     "lbl:bbox":"-94.68863,16.34937,-94.64863,16.38937",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8832264093541: \"22022cba-0d2f-4743-8432-1f9b5782506c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3801980
+        "gn:id":3801980,
+        "ovtr:id":"22022cba-0d2f-4743-8432-1f9b5782506c"
     },
     "wof:country":"MX",
     "wof:geomhash":"2ac87537bc8d04870ee2809b90fba151",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276952307,
-    "wof:lastmodified":1566623715,
+    "wof:lastmodified":1796066469,
     "wof:name":"Guamuchil",
     "wof:parent_id":102076373,
     "wof:placetype":"locality",

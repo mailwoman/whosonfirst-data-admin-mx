@@ -27,6 +27,12 @@
     "lbl:bbox":"-98.50889,16.51278,-98.46889,16.55278",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8599631886521: \"8b742563-4320-4e0a-8c04-099f35eecf19\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8861933
+        "gn:id":8861933,
+        "ovtr:id":"8b742563-4320-4e0a-8c04-099f35eecf19"
     },
     "wof:country":"MX",
     "wof:geomhash":"80d96a4e05d24846bc5bbb97d9bbd51d",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1327009395,
-    "wof:lastmodified":1566613016,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cerro del Indio (El Indio)",
     "wof:parent_id":102073879,
     "wof:placetype":"locality",

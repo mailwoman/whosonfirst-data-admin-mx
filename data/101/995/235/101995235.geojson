@@ -30,6 +30,13 @@
     "lbl:longitude":-96.706563,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3526138: \"San Antonio de la Cal\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/3526138"
+        }
+    ],
     "mps:latitude":17.023515,
     "mps:longitude":-96.706563,
     "mz:hierarchy_label":1,
@@ -101,7 +108,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3762770,
+        "gn:id":3526138,
         "gp:id":26802963,
         "qs_pg:id":150298,
         "wd:id":"Q1193761",
@@ -127,7 +134,7 @@
         }
     ],
     "wof:id":101995235,
-    "wof:lastmodified":1706240401,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Antonio de la Cal",
     "wof:parent_id":102075995,
     "wof:placetype":"locality",
