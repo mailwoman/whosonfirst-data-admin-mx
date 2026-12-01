@@ -43,14 +43,8 @@
     "name:eng_x_preferred":[
         "Aquiles Serd\u00e1n"
     ],
-    "name:eng_x_variant":[
-        "Aquiles Serd\u00e1n Alatriste"
-    ],
     "name:fra_x_preferred":[
         "Aquiles Serd\u00e1n"
-    ],
-    "name:gle_x_preferred":[
-        "Aquiles Serd\u00e1n Alatriste"
     ],
     "name:hun_x_preferred":[
         "Aquiles Serd\u00e1n"
@@ -70,17 +64,8 @@
     "name:por_x_preferred":[
         "Aquiles Serd\u00e1n"
     ],
-    "name:slv_x_preferred":[
-        "Aquiles Cerd\u00e1n"
-    ],
     "name:spa_x_preferred":[
         "Aquiles Serd\u00e1n"
-    ],
-    "name:spa_x_variant":[
-        "Aquiles Cerd\u00e1n"
-    ],
-    "name:sqi_x_preferred":[
-        "Aquiles Serdan Alatriste"
     ],
     "name:swe_x_preferred":[
         "Aquiles Serd\u00e1n"
@@ -140,7 +125,7 @@
         }
     ],
     "wof:id":102075221,
-    "wof:lastmodified":1796128360,
+    "wof:lastmodified":1796128652,
     "wof:name":"Aquiles Serd\u00e1n",
     "wof:parent_id":85686581,
     "wof:placetype":"county",

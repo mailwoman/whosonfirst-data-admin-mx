@@ -31,12 +31,6 @@
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":6.0,
-    "name:arz_x_preferred":[
-        "\u0686\u064a\u0633\u0648\u0633 \u0643\u0627\u0631\u0627\u0646\u0632\u0627"
-    ],
-    "name:cat_x_preferred":[
-        "Jes\u00fas Carranza Neira"
-    ],
     "name:dan_x_preferred":[
         "Jes\u00fas Carranza"
     ],
@@ -49,26 +43,11 @@
     "name:epo_x_preferred":[
         "Jes\u00fas Carranza"
     ],
-    "name:fra_x_preferred":[
-        "Jes\u00fas Carranza Neira"
-    ],
     "name:gle_x_preferred":[
         "Jes\u00fas Carranza"
     ],
-    "name:ita_x_preferred":[
-        "Jes\u00fas Carranza Neira"
-    ],
     "name:nld_x_preferred":[
         "Jes\u00fas Carranza"
-    ],
-    "name:por_x_preferred":[
-        "Jes\u00fas Carranza Neira"
-    ],
-    "name:slv_x_preferred":[
-        "Jes\u00fas Carranza Neira"
-    ],
-    "name:spa_x_preferred":[
-        "Jes\u00fas Carranza Neira"
     ],
     "name:sqi_x_preferred":[
         "Jesus Carranza"
@@ -128,7 +107,7 @@
         }
     ],
     "wof:id":102077581,
-    "wof:lastmodified":1796128360,
+    "wof:lastmodified":1796128652,
     "wof:name":"Jes\u00fas Carranza",
     "wof:parent_id":85686671,
     "wof:placetype":"county",

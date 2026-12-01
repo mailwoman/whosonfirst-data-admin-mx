@@ -49,9 +49,6 @@
     "name:ang_x_preferred":[
         "L\u00f3pez"
     ],
-    "name:ara_x_preferred":[
-        "\u0644\u0648\u0628\u064a\u0632"
-    ],
     "name:arg_x_preferred":[
         "Apellito L\u00f3pez"
     ],
@@ -250,9 +247,6 @@
     "name:haw_x_preferred":[
         "L\u00f3pez"
     ],
-    "name:heb_x_preferred":[
-        "\u05dc\u05d5\u05e4\u05e1"
-    ],
     "name:her_x_preferred":[
         "L\u00f3pez"
     ],
@@ -316,9 +310,6 @@
     "name:jbo_x_preferred":[
         "L\u00f3pez"
     ],
-    "name:jpn_x_preferred":[
-        "\u30ed\u30da\u30b9"
-    ],
     "name:jut_x_preferred":[
         "L\u00f3pez"
     ],
@@ -369,9 +360,6 @@
     ],
     "name:lat_x_preferred":[
         "L\u00f3pez"
-    ],
-    "name:lav_x_preferred":[
-        "Lopess"
     ],
     "name:lfn_x_preferred":[
         "L\u00f3pez"
@@ -709,9 +697,6 @@
     "name:zea_x_preferred":[
         "L\u00f3pez"
     ],
-    "name:zho_x_preferred":[
-        "\u6d1b\u4f69\u65af"
-    ],
     "name:zul_x_preferred":[
         "L\u00f3pez"
     ],
@@ -767,7 +752,7 @@
         }
     ],
     "wof:id":102075339,
-    "wof:lastmodified":1796128360,
+    "wof:lastmodified":1796128652,
     "wof:name":"L\u00f3pez",
     "wof:parent_id":85686581,
     "wof:placetype":"county",

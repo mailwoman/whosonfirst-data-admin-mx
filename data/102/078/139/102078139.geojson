@@ -34,17 +34,11 @@
     "name:ara_x_preferred":[
         "\u063a\u0648\u0627\u062f\u0627\u0644\u0648\u0628\u064a \u0641\u064a\u0643\u062a\u0648\u0631\u064a\u0627"
     ],
-    "name:arz_x_preferred":[
-        "\u062c\u0648\u0627\u062f\u0627\u0644\u0648\u0628\u0649 \u0641\u064a\u0643\u062a\u0648\u0631\u064a\u0627"
-    ],
     "name:ast_x_preferred":[
         "Guadalupe Victoria"
     ],
     "name:aym_x_preferred":[
         "Guadalupe Victoria"
-    ],
-    "name:bel_x_preferred":[
-        "\u0413\u0443\u0430\u0434\u0430\u043b\u0443\u043f\u044d \u0412\u0456\u043a\u0442\u043e\u0440\u044b\u044f"
     ],
     "name:bre_x_preferred":[
         "Guadalupe Victoria"
@@ -73,17 +67,11 @@
     "name:eus_x_preferred":[
         "Guadalupe Victoria"
     ],
-    "name:fas_x_preferred":[
-        "\u06af\u0648\u0627\u062f\u0644\u0648\u067e \u0648\u06cc\u06a9\u062a\u0648\u0631\u06cc\u0627"
-    ],
     "name:fra_x_preferred":[
         "Guadalupe Victoria"
     ],
     "name:gle_x_preferred":[
         "Guadalupe Victoria"
-    ],
-    "name:heb_x_preferred":[
-        "\u05d2\u05d5\u05d0\u05d3\u05dc\u05d5\u05e4\u05d4 \u05d5\u05d9\u05e7\u05d8\u05d5\u05e8\u05d9\u05d4"
     ],
     "name:hun_x_preferred":[
         "Guadalupe Victoria"
@@ -97,26 +85,11 @@
     "name:ita_x_preferred":[
         "Guadalupe Victoria"
     ],
-    "name:jpn_x_preferred":[
-        "\u30b0\u30a2\u30c0\u30eb\u30fc\u30da\u30fb\u30d3\u30af\u30c8\u30ea\u30a2"
-    ],
-    "name:kat_x_preferred":[
-        "\u10d2\u10d5\u10d0\u10d3\u10d0\u10da\u10e3\u10de\u10d4 \u10d5\u10d8\u10e5\u10e2\u10dd\u10e0\u10d8\u10d0"
-    ],
-    "name:kaz_x_preferred":[
-        "\u0413\u0443\u0430\u0434\u0430\u043b\u0443\u043f\u0435 \u0412\u0438\u043a\u0442\u043e\u0440\u0438\u044f"
-    ],
-    "name:kor_x_preferred":[
-        "\uacfc\ub2ec\ub8e8\ud398 \ube45\ud1a0\ub9ac\uc544"
-    ],
     "name:lat_x_preferred":[
         "Guadalupe Victoria"
     ],
     "name:lit_x_preferred":[
         "Guadalupe Victoria"
-    ],
-    "name:mar_x_preferred":[
-        "\u0917\u094d\u0935\u093e\u0926\u093e\u0932\u0941\u092a\u0947 \u0935\u094d\u0939\u093f\u0915\u094d\u091f\u094b\u0930\u093f\u092f\u093e"
     ],
     "name:msa_x_preferred":[
         "Guadalupe Victoria"
@@ -151,9 +124,6 @@
     "name:rus_x_preferred":[
         "\u0412\u0438\u043a\u0442\u043e\u0440\u0438\u044f"
     ],
-    "name:rus_x_variant":[
-        "\u0413\u0443\u0430\u0434\u0430\u043b\u0443\u043f\u0435 \u0412\u0438\u043a\u0442\u043e\u0440\u0438\u044f"
-    ],
     "name:slv_x_preferred":[
         "Guadalupe Victoria"
     ],
@@ -162,9 +132,6 @@
     ],
     "name:sqi_x_preferred":[
         "Guadalupe Victoria"
-    ],
-    "name:srp_x_preferred":[
-        "\u0413\u0432\u0430\u0434\u0430\u043b\u0443\u043f\u0435 \u0412\u0438\u043a\u0442\u043e\u0440\u0438\u0458\u0430"
     ],
     "name:swe_x_preferred":[
         "Guadalupe Victoria"
@@ -175,9 +142,6 @@
     "name:tur_x_preferred":[
         "Guadalupe Victoria"
     ],
-    "name:ukr_x_preferred":[
-        "\u0413\u0443\u0430\u0434\u0430\u043b\u0443\u043f\u0435 \u0412\u0456\u043a\u0442\u043e\u0440\u0456\u044f"
-    ],
     "name:vie_x_preferred":[
         "Guadalupe Victoria"
     ],
@@ -186,9 +150,6 @@
     ],
     "name:yor_x_preferred":[
         "Guadalupe Victoria"
-    ],
-    "name:zho_x_preferred":[
-        "\u74dc\u8fbe\u5362\u4f69\u00b7\u7ef4\u591a\u5229\u4e9a"
     ],
     "qs:a0":"Mexico",
     "qs:a1":"Puebla",
@@ -242,7 +203,7 @@
         }
     ],
     "wof:id":102078139,
-    "wof:lastmodified":1796128360,
+    "wof:lastmodified":1796128652,
     "wof:name":"Guadalupe Victoria",
     "wof:parent_id":85686657,
     "wof:placetype":"county",

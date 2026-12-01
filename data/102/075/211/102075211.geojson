@@ -187,9 +187,6 @@
     "name:ron_x_preferred":[
         "Ocampo"
     ],
-    "name:rus_x_preferred":[
-        "\u041e\u043a\u0430\u043c\u043f\u043e"
-    ],
     "name:scn_x_preferred":[
         "Ocampo"
     ],
@@ -208,9 +205,6 @@
     "name:srd_x_preferred":[
         "Ocampo"
     ],
-    "name:srp_x_preferred":[
-        "\u041e\u043a\u0430\u043c\u043f\u043e"
-    ],
     "name:swa_x_preferred":[
         "Ocampo"
     ],
@@ -219,9 +213,6 @@
     ],
     "name:tgl_x_preferred":[
         "Ocampo"
-    ],
-    "name:ukr_x_preferred":[
-        "\u041e\u043a\u0430\u043c\u043f\u043e"
     ],
     "name:vec_x_preferred":[
         "Ocampo"
@@ -300,7 +291,7 @@
         }
     ],
     "wof:id":102075211,
-    "wof:lastmodified":1796128360,
+    "wof:lastmodified":1796128652,
     "wof:name":"Ocampo",
     "wof:parent_id":85686573,
     "wof:placetype":"county",
