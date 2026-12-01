@@ -14,12 +14,6 @@
     "lbl:latitude":19.481139,
     "lbl:longitude":-99.099276,
     "lbl:max_zoom":13.0,
-    "mailwoman:sources":[
-        {
-            "citation":"Mailwoman gazetteer row spr id=102073745 name=Gustavo A. Madero: \"Gustavo A. Madero is its own Mexico City demarcation in the north of the city and is not inside Benito Ju\u00e1rez; county 102073745 Gustavo A. Madero exists at the same point.\"",
-            "property":"wof:parent_id"
-        }
-    ],
     "mps:latitude":19.481139,
     "mps:longitude":-99.099276,
     "mz:hierarchy_label":1,
@@ -66,10 +60,11 @@
     "src:lbl_centroid":"mapshaper",
     "src:population":"geonames",
     "wof:belongsto":[
-        85633293,
         85686515,
-        102073745,
-        102191575
+        102191575,
+        85633293,
+        857683023,
+        102073737
     ],
     "wof:breaches":[],
     "wof:concordances":{
@@ -89,7 +84,8 @@
             "borough_id":890535763,
             "continent_id":102191575,
             "country_id":85633293,
-            "county_id":102073745,
+            "county_id":102073737,
+            "locality_id":857683023,
             "region_id":85686515
         }
     ],
@@ -99,7 +95,7 @@
     ],
     "wof:lastmodified":1796066469,
     "wof:name":"Gustavo A. Madero",
-    "wof:parent_id":102073745,
+    "wof:parent_id":857683023,
     "wof:placetype":"borough",
     "wof:population":1193161,
     "wof:population_rank":12,
