@@ -167,7 +167,7 @@
     "wof:concordances":{
         "hasc:id":"MX.GJ.VC",
         "inegi:id":"11043",
-        "wd:id":"Q2651591"
+        "wd:id":"Q20209211"
     },
     "wof:concordances_official":"inegi:id",
     "wof:concordances_official_alt":[
@@ -184,7 +184,7 @@
         }
     ],
     "wof:id":102077277,
-    "wof:lastmodified":1794999722,
+    "wof:lastmodified":1796128360,
     "wof:name":"Victoria",
     "wof:parent_id":85686629,
     "wof:placetype":"county",

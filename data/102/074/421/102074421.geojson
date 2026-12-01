@@ -159,7 +159,7 @@
     "wof:concordances":{
         "hasc:id":"MX.SO.BS",
         "inegi:id":"26015",
-        "wd:id":"Q2919569"
+        "wd:id":"Q4873718"
     },
     "wof:concordances_official":"inegi:id",
     "wof:concordances_official_alt":[
@@ -176,7 +176,7 @@
         }
     ],
     "wof:id":102074421,
-    "wof:lastmodified":1794999722,
+    "wof:lastmodified":1796128360,
     "wof:name":"Bavispe",
     "wof:parent_id":85686549,
     "wof:placetype":"county",
